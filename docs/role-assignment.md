@@ -1,11 +1,17 @@
-# Role Assignment Sheet — draf
+# Role Assignment Sheet — Kelompok 04, 24SI3
 
-Dokumen ini belum disetujui tim. Nama panggilan berasal dari percakapan; nama lengkap, NIM dan pembagian aktual masih memerlukan konfirmasi tim.
+Pembagian tanggung jawab disusun 26 November 2026 berdasarkan arahan koordinator. Nama lengkap dan NIM masih perlu dilengkapi. Penanggung jawab modul bertugas meninjau, menguji, mendokumentasikan dan menjelaskan bagiannya; pembagian ini tidak menyatakan seluruh kode ditulis oleh penanggung jawab tersebut.
 
-| Anggota | Nama | Peran pada tugas | Modul kepemilikan | Status |
-|---|---|---|---|---|
-| 1 | Florencia (nama lengkap/NIM belum dikonfirmasi) | Product Owner, Project Manager, Business Analyst | Sales + CRM; Accounting/Invoicing bersama Anggota 2 | Draf |
-| 2 | Roger | Lead AI Developer | Purchase + Inventory; Accounting/Invoicing bersama Anggota 1 | Draf |
-| 3 | Fanny | UI/UX, QA, Deployment Lead | Point of Sale; Sales + CRM bersama Anggota 1 | Draf |
+| Anggota | Peran | Tanggung jawab utama | Keluaran yang harus disiapkan |
+|---|---|---|---|
+| Florencia | Project Coordinator & Business Analyst | Analisis kebutuhan, koordinasi, Sales/CRM, Customer Invoice/Payment, integrasi aplikasi | Analisis proses, keputusan bisnis, bukti Sales dan pembayaran, integrasi serta penggabungan paket akhir |
+| Roger | Procurement & Inventory Lead | RFQ/PO, Receipt, Vendor Bill/Payment, Inventory dan Transfer | Bukti Purchase sampai pembayaran, stok sebelum/sesudah, jurnal terkait dan penjelasan rekonsiliasi |
+| Fanny | POS & Quality Assurance Lead | POS Session, Hold, tender, Return Inspection bersama Finance, pemeriksaan tampilan dan akses | Bukti POS/retur, daftar temuan UI, dokumentasi screenshot dan penjelasan kontrol role |
 
-Modul dan tanggung jawab mengikuti pembagian pada PDF. Pembagian di atas mengikuti rancangan tugas, bukan bukti seluruh kontribusi aktual. Lihat pengumpulan/kontribusi.csv dan histori Git. Ketiadaan author tertentu tidak membuktikan anggota tersebut tidak bekerja; kontribusi presentasi, analisis, review dan pengujian perlu bukti tambahan.
+## Bagian bersama
+
+Semua anggota meninjau Decision Log, memahami Accounting dan Reporting, memeriksa Test Results, menyusun materi dan mengikuti latihan presentasi. Anggota tetap perlu memahami hubungan modul lain, tidak hanya bagian yang dipresentasikan.
+
+Implementasi dan integrasi yang dikerjakan Florencia dicatat sebagai kontribusi Florencia berdasarkan keterangan koordinator. Histori Git menjadi bukti tambahan, bukan satu-satunya ukuran kontribusi. Hasil review, pengujian dan dokumentasi Roger/Fanny dicatat setelah dilakukan; jangan mengisi hasil atau persetujuan yang belum terjadi.
+
+Lihat [rencana kerja per anggota](pengumpulan/tugas-anggota.md), [tabel kontribusi](pengumpulan/kontribusi.csv), dan [histori Git](pengumpulan/histori-git.csv).

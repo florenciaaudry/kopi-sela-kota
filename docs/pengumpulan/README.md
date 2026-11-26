@@ -25,6 +25,10 @@ Tanggal penataan: 26 November 2026. Dokumen ini menjadi indeks pengumpulan; doku
 | Slide dan Decision Defense | [Presentasi](./presentasi/) | Salinan v6 tersedia; finalisasi Canva/tim belum dikonfirmasi |
 | Video | Belum ada tautan final yang diterima | Belum lengkap |
 
+## Pembagian tanggung jawab
+
+Lihat [tugas per anggota](tugas-anggota.md). Pembagian sudah disusun; hasil aktual dan persetujuan tim tetap dicatat setelah dilaksanakan.
+
 ## Batas bukti
 
 Hasil backend/RPC, pemeriksaan akses HTTP/RLS, screenshot visual dan pengujian klik browser merupakan jenis bukti berbeda. Angka PASS pada satu jenis tidak membuktikan seluruh alur T-01–T-36 melalui browser. File bukti disalin sebagaimana tercatat pada 18–19 November; tidak dinyatakan sebagai pengujian ulang 26 November. Pengulangan baseline dilakukan hanya pada QA, bukan database bersama.

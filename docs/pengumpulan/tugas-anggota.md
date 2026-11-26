@@ -1,0 +1,23 @@
+# Pembagian pekerjaan dan bukti per anggota
+
+Status: penugasan, bukan laporan kelulusan baru. F/T di bawah adalah cakupan yang ditinjau dan diuji; bukan klaim semua implementasinya ditulis anggota tersebut.
+
+| Anggota | Fitur yang ditinjau | Skenario utama | Langkah dan keluaran |
+|---|---|---|---|
+| Florencia | F-02, F-04–F-06, F-09–F-10; F-14–F-15 untuk Sales | T-03–T-04, T-07–T-10, T-19–T-20, T-23–T-26 untuk Sales | Periksa Customer/CRM; jalankan Quotation, approval, SO, Invoice dan Customer Payment; cocokkan eksposur, sisa tagihan dan jurnal. Catat dokumen, harapan, aktual, hasil dan tautan bukti. |
+| Roger | F-03, F-07–F-08, F-11–F-13, F-19; F-14–F-15 untuk Purchase | T-05–T-06, T-11–T-18, T-21–T-26 untuk Purchase | Periksa SKU/harga; uji Delivery/Backorder, Transfer, RFQ/PO, Receipt, Bill dan Vendor Payment. Buktikan kuantitas accepted/rejected, stok, GRNI, utang dan penolakan berlebih. |
+| Fanny | F-01, F-16–F-18, F-20 | T-01–T-02, T-27–T-36 | Periksa akses role, POS/Hold, expiry, tender, selisih kas, retur, Reporting/drilldown dan tampilan. Catat stok/saldo/jurnal sebelum-sesudah serta penolakan. Bedakan bukti backend dan klik browser. |
+
+## Cara mencatat pekerjaan
+
+1. Gunakan QA yang terpisah dan pastikan database yang terhubung sebelum transaksi. Jangan reset database bersama.
+2. Ikuti fixture dan hasil yang diminta PDF; jangan mengganti langkah dengan contoh yang hanya mirip.
+3. Simpan screenshot di folder pasangan skenario yang sesuai, sertakan nomor dokumen dan kondisi sebelum/sesudah.
+4. Tambahkan tanggal, nama penguji, hasil aktual, PASS/FAIL/NOT TESTED dan tautan bukti. Jika belum selesai, tulis batasnya.
+5. Setelah selesai, perbarui kontribusi.csv dengan perubahan utama yang benar-benar dibuat, referensi F/T dan bukti review/commit.
+
+## Penyelesaian paket
+
+Florencia menggabungkan dokumen dan tautan final. Roger memeriksa ketepatan stok dan alur Purchase. Fanny memeriksa keterbacaan bukti, materi presentasi dan konsistensi navigasi. Ketiganya meninjau keputusan, keterbatasan dan pengungkapan AI sebelum penyerahan.
+
+F-21 ekspor adalah Optional dan tidak diklaim selesai. Tugas bersama tetap dicatat atas pelaksana sebenarnya; tidak perlu membuat commit kosong atau memindahkan identitas commit untuk meratakan histori.
