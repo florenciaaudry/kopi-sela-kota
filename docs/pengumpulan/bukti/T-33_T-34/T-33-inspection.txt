@@ -1,0 +1,87 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Documents
+  - generic: F
+  - generic: Fajar Pratama
+  - generic: Warehouse
+  - button "Keluar"
+- main:
+  - navigation "Document navigation":
+    - link "Back to Return Inspections":
+      - /url: /inspections
+      - generic: ←
+      - text: Return Inspections
+    - generic: /
+    - generic: RI00001
+  - paragraph: Return Inspection
+  - heading "RI00001" [level=1]
+  - generic: Approved
+  - status: Action completed.
+  - navigation "Related Documents":
+    - link "Return Stock Moves (1)":
+      - /url: "#related-0"
+  - heading "Details" [level=2]
+  - term: Original Invoice
+  - definition: INV00001
+  - term: Product
+  - definition:
+    - link "CBW-250":
+      - /url: /documents/product/CBW-250?from=%2Fdocuments%2Freturn-inspection%2FRI00001%3Fsuccess%3DAction%2Bcompleted.
+  - term: Return Quantity
+  - definition: "2"
+  - term: Inspection Condition
+  - definition: sealed
+  - term: Inspected By
+  - definition: Fajar Pratama
+  - term: Inspected On
+  - definition: 19/11/2026, 11.06.51 WIB
+  - term: Credit Value
+  - definition: Rp 66.000
+  - term: Credit Note
+  - definition: —
+  - heading "Return Stock Moves" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Restocked Quantity"
+  - option "Rejected Quantity"
+  - option "Stock Value"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Reference Restocked Quantity Rejected Quantity Stock Value":
+        - columnheader "Reference"
+        - columnheader "Restocked Quantity"
+        - columnheader "Rejected Quantity"
+        - columnheader "Stock Value"
+    - rowgroup:
+      - row "RM-RI00001 2 0 Rp 30.000":
+        - cell "RM-RI00001":
+          - link "RM-RI00001":
+            - /url: /documents/return-move/RM-RI00001?from=%2Fdocuments%2Freturn-inspection%2FRI00001%3Fsuccess%3DAction%2Bcompleted.
+        - cell "2"
+        - cell "0"
+        - cell "Rp 30.000"
+  - heading "Log Notes" [level=2]
+  - paragraph: Catatan internal tersimpan bersama dokumen dan identitas penulis.
+  - paragraph: Belum ada catatan.
+  - generic: New Log Note
+  - textbox "New Log Note":
+    - /placeholder: Tulis catatan terkait dokumen ini…
+  - button "Log Note"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert

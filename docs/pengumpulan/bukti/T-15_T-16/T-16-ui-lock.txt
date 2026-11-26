@@ -1,0 +1,80 @@
+- alert: RFQ00001
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Documents
+  - generic: B
+  - generic: Bima Santoso
+  - generic: Procurement
+  - button "Keluar"
+- main:
+  - navigation "Document navigation":
+    - link "Back to Purchase Order PO00002":
+      - /url: /documents/purchase/PO00002?success=Action+completed.
+      - generic: ←
+      - text: Purchase Order PO00002
+    - generic: /
+    - generic: RFQ00001
+  - paragraph: Request for Quotation
+  - heading "RFQ00001" [level=1]
+  - generic: Confirmed
+  - paragraph: Dokumen Confirmed terkunci. Harga dan kuantitas dokumen asal tetap dipertahankan.
+  - heading "Details" [level=2]
+  - term: Vendor
+  - definition:
+    - link "V01":
+      - /url: /documents/vendor/V01?from=%2Fdocuments%2Frfq%2FRFQ00001%3Ffrom%3D%252Fdocuments%252Fpurchase%252FPO00002%253Fsuccess%253DAction%252Bcompleted.
+  - term: Purchase Tax
+  - definition: BUY0
+  - term: Total
+  - definition: Rp 300.000
+  - term: Revision
+  - definition: "1"
+  - term: Purchase Order
+  - definition:
+    - link "PO00002":
+      - /url: /documents/purchase/PO00002?from=%2Fdocuments%2Frfq%2FRFQ00001%3Ffrom%3D%252Fdocuments%252Fpurchase%252FPO00002%253Fsuccess%253DAction%252Bcompleted.
+  - heading "Order Lines" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Product"
+  - option "Quantity"
+  - option "Unit Price"
+  - option "Untaxed Amount"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Product Quantity Unit Price Untaxed Amount":
+        - columnheader "Product"
+        - columnheader "Quantity"
+        - columnheader "Unit Price"
+        - columnheader "Untaxed Amount"
+    - rowgroup:
+      - row "CBW-250 20 Rp 15.000 Rp 300.000":
+        - cell "CBW-250":
+          - link "CBW-250":
+            - /url: /documents/product/CBW-250?from=%2Fdocuments%2Frfq%2FRFQ00001%3Ffrom%3D%252Fdocuments%252Fpurchase%252FPO00002%253Fsuccess%253DAction%252Bcompleted.
+        - cell "20"
+        - cell "Rp 15.000"
+        - cell "Rp 300.000"
+  - heading "Log Notes" [level=2]
+  - paragraph: Catatan internal tersimpan bersama dokumen dan identitas penulis.
+  - paragraph: Belum ada catatan.
+  - generic: New Log Note
+  - textbox "New Log Note":
+    - /placeholder: Tulis catatan terkait dokumen ini…
+  - button "Log Note"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)

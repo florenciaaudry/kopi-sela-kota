@@ -19,10 +19,14 @@ Vercel dapat mengimpor repository Git dan memakai branch untuk deployment beriku
 
 ## Pemeriksaan sesudah URL tersedia
 
-- Buka `/login` tanpa akun: tidak ada MODE DEMO atau tombol login cepat lokal. Login manual enam role memakai akun yang telah disiapkan; jangan tampilkan password pada video.
+- Buka `/login` tanpa akun: tidak ada MODE DEMO lokal; kartu enam role publik dapat tersedia sesuai konfigurasi server. Login manual enam role memakai akun yang telah disiapkan; jangan tampilkan password pada video.
 - URL internal tanpa sesi diarahkan ke login. Role yang tidak berhak tetap ditolak, termasuk akses URL langsung dan RPC.
 - Periksa Dashboard, Quotation/RFQ multi-line, Source Documents, Save/Discard, dan logout. Periksa satu alur terkontrol yang disepakati sebelum membuat transaksi persisten di database bersama.
 - Periksa History dan RLS; pastikan tidak ada key admin/password dalam HTML atau Git.
 - Pastikan link dapat dibuka dari browser/perangkat lain. Build lokal yang lulus bukan bukti URL publik sudah aktif.
 
 Jangan mematikan RLS, menghapus histori, atau menjalankan seed ulang untuk mengatasi masalah deployment.
+
+## Rilis 19 November 2026
+
+Commit 46022cb menambahkan login enam role publik dengan pemeriksaan host/origin dan kecocokan proyek database. Create Invoice membuka invoice hasil pembuatan; sesudah Payment pengguna kembali ke invoice. Status Paid dibedakan dari Settled melalui Credit Note. Hasil ini bukan bukti ulang seluruh fixture T-01–T-36 pada browser. Nilai akun tetap server-only.

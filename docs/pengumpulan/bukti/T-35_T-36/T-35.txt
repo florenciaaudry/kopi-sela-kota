@@ -1,0 +1,102 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Reporting
+  - generic: D
+  - generic: Dewi Larasati
+  - generic: Finance
+  - button "Keluar"
+- main:
+  - heading "Reporting" [level=1]
+  - paragraph: Telusuri angka laporan sampai ke jurnal dan dokumen sumber.
+  - link "Journal Entries":
+    - /url: /accounting
+  - generic: From
+  - textbox "From": 2026-11-18
+  - generic: To
+  - textbox "To": 2026-11-18
+  - button "Apply Period"
+  - paragraph: Net Sales, PBJT, COGS, dan Margin mengikuti periode. Saldo akun dihitung sampai tanggal akhir, termasuk saldo awal.
+  - region "Ringkasan periode":
+    - link "Net Sales Rp 240.000 Dalam periode · Lihat sumber":
+      - /url: /reporting?from=2026-11-18&to=2026-11-18&metric=sales#sources
+      - generic: Net Sales
+      - strong: Rp 240.000
+      - paragraph: Dalam periode · Lihat sumber
+    - link "PBJT Rp 24.000 Dalam periode · Lihat sumber":
+      - /url: /reporting?from=2026-11-18&to=2026-11-18&metric=pbjt#sources
+      - generic: PBJT
+      - strong: Rp 24.000
+      - paragraph: Dalam periode · Lihat sumber
+    - link "COGS Rp 120.000 Dalam periode · Lihat sumber":
+      - /url: /reporting?from=2026-11-18&to=2026-11-18&metric=cogs#sources
+      - generic: COGS
+      - strong: Rp 120.000
+      - paragraph: Dalam periode · Lihat sumber
+    - link "Margin Rp 120.000 Dalam periode · Lihat sumber":
+      - /url: /reporting?from=2026-11-18&to=2026-11-18&metric=margin#sources
+      - generic: Margin
+      - strong: Rp 120.000
+      - paragraph: Dalam periode · Lihat sumber
+    - link "Accounts Receivable Rp 384.000 Saldo akhir · Lihat sumber":
+      - /url: /reporting?from=2026-11-18&to=2026-11-18&metric=receivable#sources
+      - generic: Accounts Receivable
+      - strong: Rp 384.000
+      - paragraph: Saldo akhir · Lihat sumber
+    - link "Accounts Payable Rp 300.000 Saldo akhir · Lihat sumber":
+      - /url: /reporting?from=2026-11-18&to=2026-11-18&metric=payable#sources
+      - generic: Accounts Payable
+      - strong: Rp 300.000
+      - paragraph: Saldo akhir · Lihat sumber
+    - link "Cash Rp 500.000 Saldo akhir · Lihat sumber":
+      - /url: /reporting?from=2026-11-18&to=2026-11-18&metric=cash#sources
+      - generic: Cash
+      - strong: Rp 500.000
+      - paragraph: Saldo akhir · Lihat sumber
+    - link "Bank Rp 10.100.000 Saldo akhir · Lihat sumber":
+      - /url: /reporting?from=2026-11-18&to=2026-11-18&metric=bank#sources
+      - generic: Bank
+      - strong: Rp 10.100.000
+      - paragraph: Saldo akhir · Lihat sumber
+    - link "Inventory Value Rp 4.170.000 Saldo akhir · Lihat sumber":
+      - /url: /reporting?from=2026-11-18&to=2026-11-18&metric=inventory#sources
+      - generic: Inventory Value
+      - strong: Rp 4.170.000
+      - paragraph: Saldo akhir · Lihat sumber
+  - paragraph: Margin = Net Sales - COGS. PBJT tidak termasuk pendapatan atau margin. Nilai Inventory berasal dari akun persediaan.
+  - heading "Net Sales · Source Documents" [level=2]
+  - paragraph: 1 jurnal · Total Rp 240.000
+  - table:
+    - rowgroup:
+      - row "Date Journal Entry Source Document Contribution Journal Items":
+        - columnheader "Date"
+        - columnheader "Journal Entry"
+        - columnheader "Source Document"
+        - columnheader "Contribution"
+        - columnheader "Journal Items"
+    - rowgroup:
+      - row "2026-11-18 JRN/20261118/00002 INV00001 · Faktur S00002 Rp 240.000":
+        - cell "2026-11-18"
+        - cell "JRN/20261118/00002":
+          - link "JRN/20261118/00002":
+            - /url: /documents/journal/JRN~20261118~00002?from=%2Freporting%3Fmetric%3Dsales%26from%3D2026-11-18%26to%3D2026-11-18
+        - cell "INV00001 · Faktur S00002":
+          - link "INV00001":
+            - /url: /documents/invoice/INV00001?from=%2Freporting%3Fmetric%3Dsales%26from%3D2026-11-18%26to%3D2026-11-18
+          - generic: · Faktur S00002
+        - cell "Rp 240.000"
+        - cell:
+          - generic "View Entries"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert

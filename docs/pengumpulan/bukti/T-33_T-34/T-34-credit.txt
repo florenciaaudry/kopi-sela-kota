@@ -1,0 +1,147 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Documents
+  - generic: D
+  - generic: Dewi Larasati
+  - generic: Finance
+  - button "Keluar"
+- main:
+  - navigation "Document navigation":
+    - link "Back to Return Inspections":
+      - /url: /inspections
+      - generic: ←
+      - text: Return Inspections
+    - generic: /
+    - generic: CN00001
+  - paragraph: Credit Note
+  - heading "CN00001" [level=1]
+  - generic: Posted
+  - status: Action completed.
+  - navigation "Related Documents":
+    - link "Return Inspection (1)":
+      - /url: "#related-1"
+    - link "Journal Entries (1)":
+      - /url: "#related-2"
+  - heading "Details" [level=2]
+  - term: Customer Invoice
+  - definition:
+    - link "INV00001":
+      - /url: /documents/invoice/INV00001?from=%2Fdocuments%2Fcredit-note%2FCN00001%3Fsuccess%3DAction%2Bcompleted.%26from%3D%252Finspections
+  - term: Untaxed Amount
+  - definition: Rp 60.000
+  - term: PBJT
+  - definition: Rp 6.000
+  - term: Total
+  - definition: Rp 66.000
+  - term: Created On
+  - definition: 19/11/2026, 11.09.48 WIB
+  - heading "Order Lines" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Product"
+  - option "Returned Quantity"
+  - option "Condition"
+  - option "Untaxed Amount"
+  - option "PBJT"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Product Returned Quantity Condition Untaxed Amount PBJT":
+        - columnheader "Product"
+        - columnheader "Returned Quantity"
+        - columnheader "Condition"
+        - columnheader "Untaxed Amount"
+        - columnheader "PBJT"
+    - rowgroup:
+      - row "CBW-250 2 damaged Rp 60.000 Rp 6.000":
+        - cell "CBW-250":
+          - link "CBW-250":
+            - /url: /documents/product/CBW-250?from=%2Fdocuments%2Fcredit-note%2FCN00001%3Fsuccess%3DAction%2Bcompleted.%26from%3D%252Finspections
+        - cell "2"
+        - cell "damaged"
+        - cell "Rp 60.000"
+        - cell "Rp 6.000"
+  - heading "Return Inspection" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Semua" [selected]
+  - option "Posted"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Product"
+  - option "Return Quantity"
+  - option "Inspection"
+  - option "Status"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Reference Product Return Quantity Inspection Status":
+        - columnheader "Reference"
+        - columnheader "Product"
+        - columnheader "Return Quantity"
+        - columnheader "Inspection"
+        - columnheader "Status"
+    - rowgroup:
+      - row "RI00001 CBW-250 2 damaged Posted":
+        - cell "RI00001":
+          - link "RI00001":
+            - /url: /documents/return-inspection/RI00001?from=%2Fdocuments%2Fcredit-note%2FCN00001%3Fsuccess%3DAction%2Bcompleted.%26from%3D%252Finspections
+        - cell "CBW-250":
+          - link "CBW-250":
+            - /url: /documents/product/CBW-250?from=%2Fdocuments%2Fcredit-note%2FCN00001%3Fsuccess%3DAction%2Bcompleted.%26from%3D%252Finspections
+        - cell "2"
+        - cell "damaged"
+        - cell "Posted":
+          - generic: Posted
+  - heading "Journal Entries" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Semua" [selected]
+  - option "posted"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Date"
+  - option "Memo"
+  - option "Status"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Reference Date Memo Status":
+        - columnheader "Reference"
+        - columnheader "Date"
+        - columnheader "Memo"
+        - columnheader "Status"
+    - rowgroup:
+      - row "JRN/20261119/00003 2026-11-19 Retur pelanggan INV00001 posted":
+        - cell "JRN/20261119/00003":
+          - link "JRN/20261119/00003":
+            - /url: /documents/journal/JRN~20261119~00003?from=%2Fdocuments%2Fcredit-note%2FCN00001%3Fsuccess%3DAction%2Bcompleted.%26from%3D%252Finspections
+        - cell "2026-11-19"
+        - cell "Retur pelanggan INV00001"
+        - cell "posted":
+          - generic: posted
+  - heading "Log Notes" [level=2]
+  - paragraph: Catatan internal tersimpan bersama dokumen dan identitas penulis.
+  - paragraph: Belum ada catatan.
+  - generic: New Log Note
+  - textbox "New Log Note":
+    - /placeholder: Tulis catatan terkait dokumen ini…
+  - button "Log Note"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert: CN00001

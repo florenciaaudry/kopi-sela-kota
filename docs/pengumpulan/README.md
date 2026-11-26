@@ -1,0 +1,39 @@
+# Pengumpulan Kelompok 04 — 24SI3 — Coffee Shop
+
+Tanggal penataan: 26 November 2026. Dokumen ini menjadi indeks pengumpulan; dokumen audit bertanggal lebih lama tetap merupakan catatan historis, bukan bukti pengujian ulang hari ini.
+
+## Tautan utama
+
+- Aplikasi presentasi: https://kopi-sela-kota.vercel.app
+- Kode sumber: https://github.com/florenciaaudry/kopi-sela-kota
+- Akses uji: buka halaman Login dan pilih Owner, Sales, Warehouse, Procurement, Finance atau Cashier. Konfigurasi akun disimpan di server; password tidak diterbitkan di repositori atau video. Transaksi memakai data bersama dan tersimpan.
+- Video final: **belum diterima untuk dicatat**. Wajib maksimal 10 menit, memperlihatkan Sales dan Purchase sampai pembayaran serta kontrol SR.
+
+## Peta berkas
+
+| Persyaratan halaman 40–41 PDF | Lokasi | Status |
+|---|---|---|
+| Cara menjalankan | [README](../../README.md), [handoff](../handoff.md) | Tersedia |
+| Diagram arsitektur dan data | [Architecture](../architecture.md) | Diperbarui sesuai struktur aplikasi |
+| Keputusan konflik | [Decision Log](../decision-log.md) | Tersedia; lengkapi pembelaan seluruh SR di presentasi |
+| T-01–T-36: harapan, aktual, hasil dan bukti | [Test Results](../test-results.md), [traceability](../requirements-traceability.md), [indeks bukti](./bukti/README.md) | Bukti browser lengkap belum terpenuhi |
+| Defect log | [Defect Log](../defect-log.md) | Tersedia, dibaca sesuai tanggal pengujian |
+| Pengungkapan AI | [AI disclosure](../ai-disclosure.md) | Diperbarui; alat anggota lain perlu konfirmasi |
+| Role Assignment Sheet | [Pembagian peran](../role-assignment.md) | Draf; nama lengkap, NIM dan persetujuan tim diperlukan |
+| Team Agreement | [Kesepakatan](../team-agreement.md) | Belum disetujui; tidak boleh diklaim final |
+| Kontribusi dan histori | [Kontribusi](./kontribusi.csv), [histori Git](./histori-git.csv) | Pemetaan individu perlu konfirmasi; author Git bukan seluruh bukti kontribusi |
+| Slide dan Decision Defense | [Presentasi](./presentasi/) | Salinan v6 tersedia; finalisasi Canva/tim belum dikonfirmasi |
+| Video | Belum ada tautan final yang diterima | Belum lengkap |
+
+## Batas bukti
+
+Hasil backend/RPC, pemeriksaan akses HTTP/RLS, screenshot visual dan pengujian klik browser merupakan jenis bukti berbeda. Angka PASS pada satu jenis tidak membuktikan seluruh alur T-01–T-36 melalui browser. File bukti disalin sebagaimana tercatat pada 18–19 November; tidak dinyatakan sebagai pengujian ulang 26 November. Pengulangan baseline dilakukan hanya pada QA, bukan database bersama.
+
+## Yang harus dilengkapi sebelum diserahkan
+
+1. Nama lengkap/NIM Florencia, Roger dan Fanny, pembagian aktual serta persetujuan Team Agreement.
+2. Link video final dan konfirmasi slide terakhir yang dipakai.
+3. Bukti setiap langkah T-01–T-36 dengan fixture PDF yang tepat, termasuk stok/saldo sebelum dan sesudah, pesan penolakan serta jurnal. Gunakan indeks bukti untuk melihat yang sudah tersedia; keberadaan gambar tidak otomatis berarti satu skenario lengkap.
+4. Periksa ulang tautan aplikasi dan akses role menjelang penyerahan. Verifikasi rilis terakhir yang tercatat bukan jaminan layanan selalu tersedia.
+
+Pola nama tugas: `Kelompok04_24SI3_CoffeeShop_NamaItem`. Kredensial diserahkan privat bersama tautan bila diminta penguji; jangan upload file environment, key admin, atau password ke GitHub.

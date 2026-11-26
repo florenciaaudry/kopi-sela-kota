@@ -1,0 +1,7 @@
+- alert
+- main:
+  - paragraph: 404 / AKSES
+  - heading "Halaman tidak tersedia" [level=1]
+  - paragraph: Halaman tidak ditemukan atau role Anda tidak memiliki izin untuk membukanya.
+  - link "Kembali ke beranda":
+    - /url: /

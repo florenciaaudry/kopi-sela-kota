@@ -1,0 +1,95 @@
+- alert: Dashboard | Kopi Sela Kota | Kopi Sela Kota
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Dashboard
+  - generic: "N"
+  - generic: Nadia Prameswari
+  - generic: Owner
+  - button "Keluar"
+- main:
+  - heading "Dashboard" [level=1]
+  - paragraph: Pilih aplikasi untuk mulai bekerja.
+  - generic: 7 apps available
+  - region "Applications":
+    - heading "Applications" [level=2]
+    - generic: Cari aplikasi
+    - searchbox "Cari aplikasi"
+    - generic "Filter by group"
+    - link "Sales Pesanan pelanggan dan pengiriman barang.":
+      - /url: /sales
+      - generic: ↗
+      - heading "Sales" [level=3]
+      - paragraph: Pesanan pelanggan dan pengiriman barang.
+    - link "CRM Peluang pesanan dan tindak lanjut pelanggan.":
+      - /url: /crm
+      - generic: ↗
+      - heading "CRM" [level=3]
+      - paragraph: Peluang pesanan dan tindak lanjut pelanggan.
+    - link "Purchase Pesanan pemasok dan penerimaan barang.":
+      - /url: /purchase
+      - generic: ↗
+      - heading "Purchase" [level=3]
+      - paragraph: Pesanan pemasok dan penerimaan barang.
+    - link "Inventory Stok tersedia dan perpindahan antar lokasi.":
+      - /url: /inventory
+      - generic: ↗
+      - heading "Inventory" [level=3]
+      - paragraph: Stok tersedia dan perpindahan antar lokasi.
+    - link "Accounting Jurnal transaksi dan saldo keuangan.":
+      - /url: /accounting
+      - generic: ↗
+      - heading "Accounting" [level=3]
+      - paragraph: Jurnal transaksi dan saldo keuangan.
+    - link "Invoicing Tagihan pelanggan, pemasok, dan pelunasannya.":
+      - /url: /invoicing
+      - generic: ↗
+      - heading "Invoicing" [level=3]
+      - paragraph: Tagihan pelanggan, pemasok, dan pelunasannya.
+    - link "Point of Sale Penjualan di kedai, pembayaran, dan struk.":
+      - /url: /pos
+      - generic: ↗
+      - heading "Point of Sale" [level=3]
+      - paragraph: Penjualan di kedai, pembayaran, dan struk.
+  - region "Financial Summary":
+    - heading "Financial Summary" [level=2]
+    - paragraph: Saldo dari transaksi yang sudah dibukukan.
+    - link "Lihat Reporting":
+      - /url: /reporting
+      - text: Lihat Reporting ↗
+    - article:
+      - generic: Accounts Receivable
+      - strong: Rp 220.000
+      - paragraph: Tagihan pelanggan yang belum lunas
+    - article:
+      - generic: Accounts Payable
+      - strong: Rp 300.000
+      - paragraph: Tagihan pemasok yang belum lunas
+    - article:
+      - generic: Cash
+      - strong: Rp 500.000
+      - paragraph: Saldo kas yang tercatat
+    - article:
+      - generic: Bank
+      - strong: Rp 10.000.000
+      - paragraph: Saldo bank yang tercatat
+  - region "Inventory summary":
+    - generic: Available Stock
+    - strong: 470 units
+    - generic: On Hand 480 · Reserved 10
+    - generic: 15 Products · 2 Locations
+    - link "Open Inventory →":
+      - /url: /inventory
+  - generic "Business flow guide"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)

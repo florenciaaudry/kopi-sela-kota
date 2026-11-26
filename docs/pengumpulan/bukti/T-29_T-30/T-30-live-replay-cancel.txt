@@ -1,0 +1,173 @@
+- link "Skip to content":
+  - /url: "#main"
+  - generic: Skip to content
+- banner:
+  - link "Supabase Back to organization home":
+    - /url: /dashboard/org/xkqviqsryljvrlbwyqpp
+    - img "Supabase"
+    - generic: Back to organization home
+  - link "Kelompok 04 Free":
+    - /url: /dashboard/org/xkqviqsryljvrlbwyqpp
+    - generic: Kelompok 04
+    - generic: Free
+  - button "Show organizations":
+  - link "kopi-sela-kota-qa":
+    - /url: /dashboard/project/pokgfkiiomyonpyzvwcn
+    - generic "kopi-sela-kota-qa"
+  - button "Show organization projects":
+  - link "main Production":
+    - /url: /dashboard/project/pokgfkiiomyonpyzvwcn
+    - generic "main"
+    - generic: Production
+  - button "Show project branches":
+  - button "Connect":
+    - generic: Connect
+  - button "Feedback":
+    - generic: Feedback
+  - button "Search...":
+    - paragraph: Search...
+    - generic: Ctrl K
+  - button "Help":
+    - generic: Help
+  - button "Advisor Center":
+    - generic: Advisor Center
+  - button "SQL Editor":
+    - generic: SQL Editor
+  - button "AI Assistant":
+    - generic: AI Assistant
+  - button "florenciaaudry":
+    - img "florenciaaudry"
+- navigation:
+  - list:
+    - link "Project Overview":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn
+      - generic: Project Overview
+    - link "Table Editor":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/editor
+      - generic: Table Editor
+    - link "SQL Editor":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/sql
+      - generic: SQL Editor
+  - list:
+    - link "Database":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/database/schemas
+      - generic: Database
+    - link "Authentication":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/auth/users
+      - generic: Authentication
+    - link "Storage":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/storage/files
+      - generic: Storage
+    - link "Edge Functions":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/functions
+      - generic: Edge Functions
+    - link "Compute New":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/compute
+      - generic: Compute
+      - generic: New
+    - link "Realtime":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/realtime/inspector
+      - generic: Realtime
+  - list:
+    - link "Advisors":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/advisors/health
+      - generic: Advisors
+    - link "Observability":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/observability
+      - generic: Observability
+    - link "Logs":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/logs
+      - generic: Logs
+    - link "Integrations":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/integrations
+      - generic: Integrations
+  - list:
+    - link "Project Settings":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/settings/general
+      - generic: Project Settings
+- button "Sidebar control":
+- main:
+  - heading "SQL Editor" [level=4]
+  - generic: Search queries
+  - textbox "Search queries..."
+  - button:
+  - button "Create a new query":
+  - button "Shared":
+    - generic: Shared
+  - button "Favorites":
+    - generic: Favorites
+  - button "PRIVATE" [expanded]:
+    - generic: PRIVATE
+  - tree "private-snippets":
+    - generic "Untitled query":
+      - generic: Untitled query
+  - button "Logs":
+    - generic: Logs
+  - button "Reference" [expanded]:
+    - generic: Reference
+  - link "templates":
+    - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/sql/templates
+    - text: templates
+  - link "examples":
+    - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/sql/examples
+    - text: examples
+  - link "View running queries":
+    - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/observability/connections
+    - generic: View running queries
+  - separator:
+  - main:
+    - button "Collapse sidebar":
+      - generic: Collapse sidebar
+    - tablist:
+      - tab "Untitled query" [selected]:
+        - generic: Untitled query
+      - button "Close tab":
+      - separator
+      - button:
+    - status
+    - generic: Unsaved edits
+    - button "More actions":
+    - 'button "Query source: Database"':
+      - generic: Database
+    - button "Save":
+      - generic: Save
+      - generic: Ctrl S
+    - button "Run":
+      - generic: Run
+      - generic: Ctrl ↵
+    - code:
+      - generic: "1"
+      - generic: begin;do $$declare k text;ref text;h text;n int;reserved_before int;begin if not exists(select 1 from erp_qa_control.environment where
+      - generic: project_ref='pokgfkiiomyonpyzvwcn') then raise exception 'Wrong project';end if;perform set_config('request.jwt.claim.sub',(select id::text from auth.users
+      - generic: where email='qa-cashier@kopiselakota.test'),true);select idempotency_key into strict k from public.pos_holds where number='HOLD/00001';select count(*) into n
+      - generic: from public.journal_entries;select reserved into reserved_before from public.inventory_availability where sku='CBW-250' and location_code='CAFE-TBT';
+      - generic: "ref:=public.create_pos_hold('[{\"sku\":\"CBW-250\",\"quantity\":2},{\"sku\":\"TEH-250\",\"quantity\":1}]'::jsonb,10,k);if ref<>'HOLD/00001' or reserved_before<>(select"
+      - generic: reserved from public.inventory_availability where sku='CBW-250' and location_code='CAFE-TBT') then raise exception 'Hold replay reserved twice';end if;
+      - generic: "h:=public.create_pos_hold('[{\"sku\":\"CBW-250\",\"quantity\":2},{\"sku\":\"TEH-250\",\"quantity\":1}]'::jsonb,10,'qa-live-second-hold-cancel');perform public."
+      - generic: cancel_pos_hold(h);perform public.cancel_pos_hold(h);if n<>(select count(*) from public.journal_entries) or reserved_before<>(select reserved from public.
+      - generic: inventory_availability where sku='CBW-250' and location_code='CAFE-TBT') or (select sum(on_hand) from public.stock_balances)<>480 then raise exception 'Cancel
+      - generic: replay changed balances';end if;end $$;commit;select 'PASS Hold replay no extra reservation; second Hold cancel twice; first Hold still waiting natural expiry'
+      - generic: as result;
+      - textbox "Editor content" [active]: as result;
+    - separator:
+    - tablist:
+      - tab "Results" [selected]:
+        - generic: Results
+      - tab "Chart":
+        - generic: Chart
+      - button "1 row":
+        - paragraph:
+          - generic: 1 row
+      - button "Export":
+        - generic: Export
+    - grid:
+      - row "result":
+        - columnheader "result":
+          - generic: result
+      - row "PASS Hold replay no extra reservation; second Hold cancel twice; first Hold still waiting natural expiry View full cell content":
+        - gridcell "PASS Hold replay no extra reservation; second Hold cancel twice; first Hold still waiting natural expiry View full cell content":
+          - text: PASS Hold replay no extra reservation; second Hold cancel twice; first Hold still waiting natural expiry
+          - button "View full cell content":
+- region "Notifications alt+T"
+- alert
+- alert

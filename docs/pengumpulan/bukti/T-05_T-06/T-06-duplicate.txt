@@ -1,0 +1,470 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Master Data
+  - generic: "N"
+  - generic: Nadia Prameswari
+  - generic: Owner
+  - button "Keluar"
+- main:
+  - navigation:
+    - link "← Dashboard":
+      - /url: /
+  - heading "Master Data" [level=1]
+  - paragraph: Kelola identitas, syarat kredit, SKU dan harga sesuai tugas akun.
+  - alert: Reference/SKU atau kombinasi Product/Size sudah ada; duplikasi ditolak
+  - heading "New Master" [level=2]
+  - generic "New Customer"
+  - option "Perusahaan" [selected]
+  - option "Perorangan"
+  - option "COD · langsung lunas" [selected]
+  - option "NET7 · 7 hari"
+  - generic "New Vendor"
+  - option "COD · langsung lunas"
+  - option "NET7 · 7 hari" [selected]
+  - generic "New Product"
+  - option "Pilih Vendor…" [selected]
+  - option "V01 · Kedai Seduh Mitra"
+  - option "V02 · Kedai Kopi Pagi"
+  - option "V03 · Kedai Pastri Rumi"
+  - option "V04 · Kedai Teh Embun"
+  - heading "Customers" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Name"
+  - option "City"
+  - option "Credit Limit"
+  - option "Payment Terms"
+  - status: 6 dari 6 data dimuat
+  - table:
+    - rowgroup:
+      - row "Reference Name City Credit Limit Payment Terms":
+        - columnheader "Reference"
+        - columnheader "Name"
+        - columnheader "City"
+        - columnheader "Credit Limit"
+        - columnheader "Payment Terms"
+    - rowgroup:
+      - row "C01 PT Sinar Karsa Jakarta Rp 1.000.000 NET7":
+        - cell "C01":
+          - link "C01":
+            - /url: /documents/customer/C01?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "PT Sinar Karsa"
+        - cell "Jakarta"
+        - cell "Rp 1.000.000"
+        - cell "NET7"
+      - row "C02 CV Bina Citra Jakarta Rp 300.000 NET7":
+        - cell "C02":
+          - link "C02":
+            - /url: /documents/customer/C02?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "CV Bina Citra"
+        - cell "Jakarta"
+        - cell "Rp 300.000"
+        - cell "NET7"
+      - row "C03 Koperasi Tunas Mentari Jakarta Rp 1.000.000 NET7":
+        - cell "C03":
+          - link "C03":
+            - /url: /documents/customer/C03?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Koperasi Tunas Mentari"
+        - cell "Jakarta"
+        - cell "Rp 1.000.000"
+        - cell "NET7"
+      - row "C04 Klinik Harapan Ibu Jakarta Rp 750.000 NET7":
+        - cell "C04":
+          - link "C04":
+            - /url: /documents/customer/C04?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Klinik Harapan Ibu"
+        - cell "Jakarta"
+        - cell "Rp 750.000"
+        - cell "NET7"
+      - row "C05 Yayasan Cendekia Kota Jakarta Rp 500.000 NET7":
+        - cell "C05":
+          - link "C05":
+            - /url: /documents/customer/C05?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Yayasan Cendekia Kota"
+        - cell "Jakarta"
+        - cell "Rp 500.000"
+        - cell "NET7"
+      - row "C06 Pelanggan Tunai Jakarta Rp 0 COD":
+        - cell "C06":
+          - link "C06":
+            - /url: /documents/customer/C06?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Pelanggan Tunai"
+        - cell "Jakarta"
+        - cell "Rp 0"
+        - cell "COD"
+  - heading "Vendors" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Name"
+  - option "City"
+  - option "Payment Terms"
+  - status: 4 dari 4 data dimuat
+  - table:
+    - rowgroup:
+      - row "Reference Name City Payment Terms":
+        - columnheader "Reference"
+        - columnheader "Name"
+        - columnheader "City"
+        - columnheader "Payment Terms"
+    - rowgroup:
+      - row "V01 Kedai Seduh Mitra Jakarta NET7":
+        - cell "V01":
+          - link "V01":
+            - /url: /documents/vendor/V01?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Kedai Seduh Mitra"
+        - cell "Jakarta"
+        - cell "NET7"
+      - row "V02 Kedai Kopi Pagi Jakarta NET7":
+        - cell "V02":
+          - link "V02":
+            - /url: /documents/vendor/V02?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Kedai Kopi Pagi"
+        - cell "Jakarta"
+        - cell "NET7"
+      - row "V03 Kedai Pastri Rumi Jakarta NET7":
+        - cell "V03":
+          - link "V03":
+            - /url: /documents/vendor/V03?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Kedai Pastri Rumi"
+        - cell "Jakarta"
+        - cell "NET7"
+      - row "V04 Kedai Teh Embun Jakarta COD":
+        - cell "V04":
+          - link "V04":
+            - /url: /documents/vendor/V04?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Kedai Teh Embun"
+        - cell "Jakarta"
+        - cell "COD"
+  - heading "Products" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "SKU"
+  - option "Name"
+  - option "Size"
+  - option "Sales Price"
+  - status: 15 dari 15 data dimuat
+  - table:
+    - rowgroup:
+      - row "SKU Name Size Sales Price":
+        - columnheader "SKU"
+        - columnheader "Name"
+        - columnheader "Size"
+        - columnheader "Sales Price"
+    - rowgroup:
+      - row "CBW-250 Cold brew botolan 250 ml Rp 30.000":
+        - cell "CBW-250":
+          - link "CBW-250":
+            - /url: /documents/product/CBW-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Cold brew botolan"
+        - cell "250 ml"
+        - cell "Rp 30.000"
+      - row "KSU-250 Kopi susu aren botolan 250 ml Rp 25.000":
+        - cell "KSU-250":
+          - link "KSU-250":
+            - /url: /documents/product/KSU-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Kopi susu aren botolan"
+        - cell "250 ml"
+        - cell "Rp 25.000"
+      - row "KLT-250 Kopi latte botolan 250 ml Rp 24.000":
+        - cell "KLT-250":
+          - link "KLT-250":
+            - /url: /documents/product/KLT-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Kopi latte botolan"
+        - cell "250 ml"
+        - cell "Rp 24.000"
+      - row "KAP-250 Kapucino botolan 250 ml Rp 22.000":
+        - cell "KAP-250":
+          - link "KAP-250":
+            - /url: /documents/product/KAP-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Kapucino botolan"
+        - cell "250 ml"
+        - cell "Rp 22.000"
+      - row "KFV-250 Kopi vanila botolan 250 ml Rp 28.000":
+        - cell "KFV-250":
+          - link "KFV-250":
+            - /url: /documents/product/KFV-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Kopi vanila botolan"
+        - cell "250 ml"
+        - cell "Rp 28.000"
+      - row "KMC-250 Mokacino botolan 250 ml Rp 32.000":
+        - cell "KMC-250":
+          - link "KMC-250":
+            - /url: /documents/product/KMC-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Mokacino botolan"
+        - cell "250 ml"
+        - cell "Rp 32.000"
+      - row "CKB-PCS Brownies mini 1 buah Rp 8.000":
+        - cell "CKB-PCS":
+          - link "CKB-PCS":
+            - /url: /documents/product/CKB-PCS?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Brownies mini"
+        - cell "1 buah"
+        - cell "Rp 8.000"
+      - row "KUK-PCS Kukis mentega 1 buah Rp 5.000":
+        - cell "KUK-PCS":
+          - link "KUK-PCS":
+            - /url: /documents/product/KUK-PCS?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Kukis mentega"
+        - cell "1 buah"
+        - cell "Rp 5.000"
+      - row "CRO-PCS Croissant mini 1 buah Rp 7.000":
+        - cell "CRO-PCS":
+          - link "CRO-PCS":
+            - /url: /documents/product/CRO-PCS?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Croissant mini"
+        - cell "1 buah"
+        - cell "Rp 7.000"
+      - row "MUF-PCS Muffin mini 1 buah Rp 5.000":
+        - cell "MUF-PCS":
+          - link "MUF-PCS":
+            - /url: /documents/product/MUF-PCS?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Muffin mini"
+        - cell "1 buah"
+        - cell "Rp 5.000"
+      - row "GRN-PCS Granola bite 1 buah Rp 4.000":
+        - cell "GRN-PCS":
+          - link "GRN-PCS":
+            - /url: /documents/product/GRN-PCS?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Granola bite"
+        - cell "1 buah"
+        - cell "Rp 4.000"
+      - row "AIR-250 Air mineral siap saji 250 ml Rp 7.000":
+        - cell "AIR-250":
+          - link "AIR-250":
+            - /url: /documents/product/AIR-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Air mineral siap saji"
+        - cell "250 ml"
+        - cell "Rp 7.000"
+      - row "CBW-500 Cold brew botolan 500 ml Rp 40.000":
+        - cell "CBW-500":
+          - link "CBW-500":
+            - /url: /documents/product/CBW-500?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Cold brew botolan"
+        - cell "500 ml"
+        - cell "Rp 40.000"
+      - row "TEH-250 Teh manis botolan 250 ml Rp 6.000":
+        - cell "TEH-250":
+          - link "TEH-250":
+            - /url: /documents/product/TEH-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Teh manis botolan"
+        - cell "250 ml"
+        - cell "Rp 6.000"
+      - row "LEM-250 Teh lemon botolan 250 ml Rp 10.000":
+        - cell "LEM-250":
+          - link "LEM-250":
+            - /url: /documents/product/LEM-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "Teh lemon botolan"
+        - cell "250 ml"
+        - cell "Rp 10.000"
+  - heading "Vendor Pricelist" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Vendor"
+  - option "Product"
+  - option "Minimum Quantity"
+  - option "Purchase Price"
+  - option "Purchase Tax"
+  - status: 15 dari 15 data dimuat
+  - table:
+    - rowgroup:
+      - row "Vendor Product Minimum Quantity Purchase Price Purchase Tax":
+        - columnheader "Vendor"
+        - columnheader "Product"
+        - columnheader "Minimum Quantity"
+        - columnheader "Purchase Price"
+        - columnheader "Purchase Tax"
+    - rowgroup:
+      - row "V01 CBW-250 1 Rp 15.000 BUY0":
+        - cell "V01":
+          - link "V01":
+            - /url: /documents/vendor/V01?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "CBW-250":
+          - link "CBW-250":
+            - /url: /documents/product/CBW-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "1"
+        - cell "Rp 15.000"
+        - cell "BUY0"
+      - row "V02 KSU-250 1 Rp 13.000 BUY0":
+        - cell "V02":
+          - link "V02":
+            - /url: /documents/vendor/V02?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "KSU-250":
+          - link "KSU-250":
+            - /url: /documents/product/KSU-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "1"
+        - cell "Rp 13.000"
+        - cell "BUY0"
+      - row "V02 KLT-250 1 Rp 12.000 BUY0":
+        - cell "V02":
+          - link "V02":
+            - /url: /documents/vendor/V02?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "KLT-250":
+          - link "KLT-250":
+            - /url: /documents/product/KLT-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "1"
+        - cell "Rp 12.000"
+        - cell "BUY0"
+      - row "V02 KAP-250 1 Rp 11.000 BUY0":
+        - cell "V02":
+          - link "V02":
+            - /url: /documents/vendor/V02?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "KAP-250":
+          - link "KAP-250":
+            - /url: /documents/product/KAP-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "1"
+        - cell "Rp 11.000"
+        - cell "BUY0"
+      - row "V01 KFV-250 1 Rp 16.000 BUY0":
+        - cell "V01":
+          - link "V01":
+            - /url: /documents/vendor/V01?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "KFV-250":
+          - link "KFV-250":
+            - /url: /documents/product/KFV-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "1"
+        - cell "Rp 16.000"
+        - cell "BUY0"
+      - row "V01 KMC-250 1 Rp 18.000 BUY0":
+        - cell "V01":
+          - link "V01":
+            - /url: /documents/vendor/V01?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "KMC-250":
+          - link "KMC-250":
+            - /url: /documents/product/KMC-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "1"
+        - cell "Rp 18.000"
+        - cell "BUY0"
+      - row "V03 CKB-PCS 1 Rp 4.000 BUY0":
+        - cell "V03":
+          - link "V03":
+            - /url: /documents/vendor/V03?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "CKB-PCS":
+          - link "CKB-PCS":
+            - /url: /documents/product/CKB-PCS?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "1"
+        - cell "Rp 4.000"
+        - cell "BUY0"
+      - row "V03 KUK-PCS 1 Rp 2.000 BUY0":
+        - cell "V03":
+          - link "V03":
+            - /url: /documents/vendor/V03?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "KUK-PCS":
+          - link "KUK-PCS":
+            - /url: /documents/product/KUK-PCS?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "1"
+        - cell "Rp 2.000"
+        - cell "BUY0"
+      - row "V03 CRO-PCS 1 Rp 3.000 BUY0":
+        - cell "V03":
+          - link "V03":
+            - /url: /documents/vendor/V03?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "CRO-PCS":
+          - link "CRO-PCS":
+            - /url: /documents/product/CRO-PCS?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "1"
+        - cell "Rp 3.000"
+        - cell "BUY0"
+      - row "V03 MUF-PCS 1 Rp 2.000 BUY0":
+        - cell "V03":
+          - link "V03":
+            - /url: /documents/vendor/V03?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "MUF-PCS":
+          - link "MUF-PCS":
+            - /url: /documents/product/MUF-PCS?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "1"
+        - cell "Rp 2.000"
+        - cell "BUY0"
+      - row "V03 GRN-PCS 1 Rp 1.000 BUY0":
+        - cell "V03":
+          - link "V03":
+            - /url: /documents/vendor/V03?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "GRN-PCS":
+          - link "GRN-PCS":
+            - /url: /documents/product/GRN-PCS?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "1"
+        - cell "Rp 1.000"
+        - cell "BUY0"
+      - row "V03 AIR-250 1 Rp 3.000 BUY0":
+        - cell "V03":
+          - link "V03":
+            - /url: /documents/vendor/V03?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "AIR-250":
+          - link "AIR-250":
+            - /url: /documents/product/AIR-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "1"
+        - cell "Rp 3.000"
+        - cell "BUY0"
+      - row "V01 CBW-500 1 Rp 22.000 BUY0":
+        - cell "V01":
+          - link "V01":
+            - /url: /documents/vendor/V01?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "CBW-500":
+          - link "CBW-500":
+            - /url: /documents/product/CBW-500?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "1"
+        - cell "Rp 22.000"
+        - cell "BUY0"
+      - row "V04 TEH-250 1 Rp 2.000 BUY0":
+        - cell "V04":
+          - link "V04":
+            - /url: /documents/vendor/V04?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "TEH-250":
+          - link "TEH-250":
+            - /url: /documents/product/TEH-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "1"
+        - cell "Rp 2.000"
+        - cell "BUY0"
+      - row "V04 LEM-250 1 Rp 4.000 BUY0":
+        - cell "V04":
+          - link "V04":
+            - /url: /documents/vendor/V04?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "LEM-250":
+          - link "LEM-250":
+            - /url: /documents/product/LEM-250?from=%2Fmaster-data%3Ferror%3DReference%252FSKU%2Batau%2Bkombinasi%2BProduct%252FSize%2Bsudah%2Bada%253B%2Bduplikasi%2Bditolak
+        - cell "1"
+        - cell "Rp 4.000"
+        - cell "BUY0"
+  - generic "Add / Update Vendor Price"
+  - option "V01 · Kedai Seduh Mitra" [selected]
+  - option "V02 · Kedai Kopi Pagi"
+  - option "V03 · Kedai Pastri Rumi"
+  - option "V04 · Kedai Teh Embun"
+  - option "CBW-250 · Cold brew botolan" [selected]
+  - option "KSU-250 · Kopi susu aren botolan"
+  - option "KLT-250 · Kopi latte botolan"
+  - option "KAP-250 · Kapucino botolan"
+  - option "KFV-250 · Kopi vanila botolan"
+  - option "KMC-250 · Mokacino botolan"
+  - option "CKB-PCS · Brownies mini"
+  - option "KUK-PCS · Kukis mentega"
+  - option "CRO-PCS · Croissant mini"
+  - option "MUF-PCS · Muffin mini"
+  - option "GRN-PCS · Granola bite"
+  - option "AIR-250 · Air mineral siap saji"
+  - option "CBW-500 · Cold brew botolan"
+  - option "TEH-250 · Teh manis botolan"
+  - option "LEM-250 · Teh lemon botolan"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert: Master Data

@@ -1,0 +1,104 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: CRM
+  - generic: A
+  - generic: Arif Mahendra
+  - generic: Sales
+  - button "Keluar"
+- main:
+  - heading "CRM" [level=1]
+  - paragraph: Ikuti peluang pelanggan dari kontak awal sampai berhasil.
+  - generic: Data tersimpan online
+  - alert:
+    - strong: Transaksi gagal.
+    - paragraph: Alasan wajib diisi untuk tahap Lost.
+  - region "CRM Summary":
+    - article:
+      - generic: Leads
+      - strong: "1"
+      - generic: Seluruh peluang tercatat
+    - article:
+      - generic: Open Opportunities
+      - strong: "1"
+      - generic: Perlu tindak lanjut
+    - article:
+      - generic: Expected Revenue
+      - strong: Rp 300.000
+      - generic: Termasuk Won, tanpa Lost
+    - article:
+      - generic: Weighted Revenue
+      - strong: Rp 120.000
+      - generic: Peluang terbuka × Probability
+  - navigation "Workflow Links":
+    - link "Quotations":
+      - /url: /quotations
+    - link "Master Data":
+      - /url: /master-data
+  - generic "Aksi dokumen":
+    - button "+ New Lead"
+    - button "Update Stage"
+  - tablist "Tampilan dokumen":
+    - tab "Opportunities" [selected]
+    - tab "Pipeline · Kanban"
+  - tabpanel "Opportunities":
+    - heading "Opportunities" [level=2]
+    - generic: Search
+    - searchbox "Search"
+    - generic "Filters & Group By ▾"
+    - option "Semua" [selected]
+    - option "Qualified"
+    - option "Tanpa pengelompokan" [selected]
+    - option "Reference"
+    - option "Customer"
+    - option "Product"
+    - option "Quantity"
+    - option "Stage"
+    - option "Expected Revenue"
+    - option "Probability"
+    - option "Weighted Revenue"
+    - option "Lost Reason"
+    - status: 1 dari 1 data dimuat
+    - table:
+      - rowgroup:
+        - row "Reference Customer Product Quantity Stage Expected Revenue Probability Weighted Revenue Lost Reason":
+          - columnheader "Reference"
+          - columnheader "Customer"
+          - columnheader "Product"
+          - columnheader "Quantity"
+          - columnheader "Stage"
+          - columnheader "Expected Revenue"
+          - columnheader "Probability"
+          - columnheader "Weighted Revenue"
+          - columnheader "Lost Reason"
+      - rowgroup:
+        - row "L00001 C03 · Koperasi Tunas Mentari CBW-250 · Cold brew botolan 10 Qualified Rp 300.000 40% Rp 120.000 —":
+          - cell "L00001":
+            - link "L00001":
+              - /url: /documents/lead/L00001?from=%2Fcrm%3Ferror%3DAlasan%2Bwajib%2Bdiisi%2Buntuk%2Btahap%2BLost.
+          - cell "C03 · Koperasi Tunas Mentari":
+            - link "C03 · Koperasi Tunas Mentari":
+              - /url: /documents/customer/C03?from=%2Fcrm%3Ferror%3DAlasan%2Bwajib%2Bdiisi%2Buntuk%2Btahap%2BLost.
+          - cell "CBW-250 · Cold brew botolan":
+            - link "CBW-250 · Cold brew botolan":
+              - /url: /documents/product/CBW-250?from=%2Fcrm%3Ferror%3DAlasan%2Bwajib%2Bdiisi%2Buntuk%2Btahap%2BLost.
+          - cell "10"
+          - cell "Qualified":
+            - generic: Qualified
+          - cell "Rp 300.000"
+          - cell "40%"
+          - cell "Rp 120.000"
+          - cell "—"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert: CRM

@@ -1,0 +1,95 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Documents
+  - generic: F
+  - generic: Fajar Pratama
+  - generic: Warehouse
+  - button "Keluar"
+- main:
+  - navigation "Document navigation":
+    - link "Back to Inventory":
+      - /url: /inventory
+      - generic: ←
+      - text: Inventory
+    - generic: /
+    - generic: CBW-500
+  - paragraph: Product
+  - heading "CBW-500" [level=1]
+  - heading "Details" [level=2]
+  - term: Product Name
+  - definition: Cold brew botolan
+  - term: Size
+  - definition: 500 ml
+  - term: Variant
+  - definition: Tidak berlaku
+  - term: Unit of Measure
+  - definition: unit
+  - term: Sales Price
+  - definition: Rp 40.000
+  - term: Default Vendor
+  - definition:
+    - link "V01":
+      - /url: /documents/vendor/V01?from=%2Fdocuments%2Fproduct%2FCBW-500%3Ffrom%3D%252Finventory
+  - heading "Costing" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Standard Cost"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Standard Cost":
+        - columnheader "Standard Cost"
+    - rowgroup:
+      - row "Rp 22.000":
+        - cell "Rp 22.000"
+  - heading "Stock Availability" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Location"
+  - option "On Hand"
+  - option "Reserved"
+  - option "Available"
+  - status: 2 dari 2 data dimuat
+  - table:
+    - rowgroup:
+      - row "Location On Hand Reserved Available":
+        - columnheader "Location"
+        - columnheader "On Hand"
+        - columnheader "Reserved"
+        - columnheader "Available"
+    - rowgroup:
+      - row "WH-TBT 20 0 20":
+        - cell "WH-TBT"
+        - cell "20"
+        - cell "0"
+        - cell "20"
+      - row "CAFE-TBT 10 0 10":
+        - cell "CAFE-TBT"
+        - cell "10"
+        - cell "0"
+        - cell "10"
+  - heading "Log Notes" [level=2]
+  - paragraph: Catatan internal tersimpan bersama dokumen dan identitas penulis.
+  - paragraph: Belum ada catatan.
+  - generic: New Log Note
+  - textbox "New Log Note":
+    - /placeholder: Tulis catatan terkait dokumen ini…
+  - button "Log Note"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert

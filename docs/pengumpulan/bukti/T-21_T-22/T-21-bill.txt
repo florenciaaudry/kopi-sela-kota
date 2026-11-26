@@ -1,0 +1,91 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Invoicing
+  - generic: D
+  - generic: Dewi Larasati
+  - generic: Finance
+  - button "Keluar"
+- main:
+  - heading "Invoicing" [level=1]
+  - paragraph: Terbitkan tagihan dan catat pembayaran sesuai dokumen asal.
+  - generic: Data tersimpan online
+  - status: "Transaksi tersimpan: BILL00001"
+  - navigation "Workflow Links":
+    - link "Master Data":
+      - /url: /master-data
+    - link "Return Inspections":
+      - /url: /inspections
+  - generic "Aksi dokumen":
+    - button "+ Create Invoice"
+    - button "Register Payment"
+    - button "Create Vendor Bill"
+    - button "Register Vendor Payment"
+  - tablist "Tampilan dokumen":
+    - tab "Customer Invoices"
+    - tab "Vendor Bills" [active] [selected]
+    - tab "Payments"
+  - text: ▾
+  - tabpanel "Vendor Bills":
+    - heading "Vendor Bills" [level=2]
+    - generic: Search
+    - searchbox "Search"
+    - generic "Filters & Group By ▾"
+    - option "Tanpa pengelompokan" [selected]
+    - option "Bill"
+    - option "Vendor"
+    - option "Source Document"
+    - option "Due Date"
+    - option "Total"
+    - option "Paid"
+    - option "Amount Due"
+    - status: 2 dari 2 data dimuat
+    - table:
+      - rowgroup:
+        - row "Bill Vendor Source Document Due Date Total Paid Amount Due":
+          - columnheader "Bill"
+          - columnheader "Vendor"
+          - columnheader "Source Document"
+          - columnheader "Due Date"
+          - columnheader "Total"
+          - columnheader "Paid"
+          - columnheader "Amount Due"
+      - rowgroup:
+        - row "OPEN-AP-V02 V02 — 2026-10-19 Rp 300.000 Rp 0 Rp 300.000":
+          - cell "OPEN-AP-V02":
+            - link "OPEN-AP-V02":
+              - /url: /documents/bill/OPEN-AP-V02?from=%2Finvoicing%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BBILL00001
+          - cell "V02":
+            - link "V02":
+              - /url: /documents/vendor/V02?from=%2Finvoicing%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BBILL00001
+          - cell "—"
+          - cell "2026-10-19"
+          - cell "Rp 300.000"
+          - cell "Rp 0"
+          - cell "Rp 300.000"
+        - row "BILL00001 V01 PO00002 2026-11-25 Rp 240.000 Rp 0 Rp 240.000":
+          - cell "BILL00001":
+            - link "BILL00001":
+              - /url: /documents/bill/BILL00001?from=%2Finvoicing%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BBILL00001
+          - cell "V01":
+            - link "V01":
+              - /url: /documents/vendor/V01?from=%2Finvoicing%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BBILL00001
+          - cell "PO00002"
+          - cell "2026-11-25"
+          - cell "Rp 240.000"
+          - cell "Rp 0"
+          - cell "Rp 240.000"
+  - text: ▾
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert: Invoicing

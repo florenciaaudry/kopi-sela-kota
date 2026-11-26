@@ -1,0 +1,102 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Reporting
+  - generic: "N"
+  - generic: Nadia Prameswari
+  - generic: Owner
+  - button "Keluar"
+- main:
+  - heading "Reporting" [level=1]
+  - paragraph: Telusuri angka laporan sampai ke jurnal dan dokumen sumber.
+  - link "Journal Entries":
+    - /url: /accounting
+  - generic: From
+  - textbox "From": 2026-10-01
+  - generic: To
+  - textbox "To": 2026-11-18
+  - button "Apply Period"
+  - paragraph: Net Sales, PBJT, COGS, dan Margin mengikuti periode. Saldo akun dihitung sampai tanggal akhir, termasuk saldo awal.
+  - region "Ringkasan periode":
+    - link "Net Sales Rp 66.000 Dalam periode · Lihat sumber":
+      - /url: /reporting?from=2026-10-01&to=2026-11-18&metric=sales#sources
+      - generic: Net Sales
+      - strong: Rp 66.000
+      - paragraph: Dalam periode · Lihat sumber
+    - link "PBJT Rp 6.600 Dalam periode · Lihat sumber":
+      - /url: /reporting?from=2026-10-01&to=2026-11-18&metric=pbjt#sources
+      - generic: PBJT
+      - strong: Rp 6.600
+      - paragraph: Dalam periode · Lihat sumber
+    - link "COGS Rp 32.000 Dalam periode · Lihat sumber":
+      - /url: /reporting?from=2026-10-01&to=2026-11-18&metric=cogs#sources
+      - generic: COGS
+      - strong: Rp 32.000
+      - paragraph: Dalam periode · Lihat sumber
+    - link "Margin Rp 34.000 Dalam periode · Lihat sumber":
+      - /url: /reporting?from=2026-10-01&to=2026-11-18&metric=margin#sources
+      - generic: Margin
+      - strong: Rp 34.000
+      - paragraph: Dalam periode · Lihat sumber
+    - link "Accounts Receivable Rp 220.000 Saldo akhir · Lihat sumber":
+      - /url: /reporting?from=2026-10-01&to=2026-11-18&metric=receivable#sources
+      - generic: Accounts Receivable
+      - strong: Rp 220.000
+      - paragraph: Saldo akhir · Lihat sumber
+    - link "Accounts Payable Rp 300.000 Saldo akhir · Lihat sumber":
+      - /url: /reporting?from=2026-10-01&to=2026-11-18&metric=payable#sources
+      - generic: Accounts Payable
+      - strong: Rp 300.000
+      - paragraph: Saldo akhir · Lihat sumber
+    - link "Cash Rp 539.600 Saldo akhir · Lihat sumber":
+      - /url: /reporting?from=2026-10-01&to=2026-11-18&metric=cash#sources
+      - generic: Cash
+      - strong: Rp 539.600
+      - paragraph: Saldo akhir · Lihat sumber
+    - link "Bank Rp 10.033.000 Saldo akhir · Lihat sumber":
+      - /url: /reporting?from=2026-10-01&to=2026-11-18&metric=bank#sources
+      - generic: Bank
+      - strong: Rp 10.033.000
+      - paragraph: Saldo akhir · Lihat sumber
+    - link "Inventory Value Rp 4.258.000 Saldo akhir · Lihat sumber":
+      - /url: /reporting?from=2026-10-01&to=2026-11-18&metric=inventory#sources
+      - generic: Inventory Value
+      - strong: Rp 4.258.000
+      - paragraph: Saldo akhir · Lihat sumber
+  - paragraph: Margin = Net Sales - COGS. PBJT tidak termasuk pendapatan atau margin. Nilai Inventory berasal dari akun persediaan.
+  - heading "Net Sales · Source Documents" [level=2]
+  - paragraph: 1 jurnal · Total Rp 66.000
+  - table:
+    - rowgroup:
+      - row "Date Journal Entry Source Document Contribution Journal Items":
+        - columnheader "Date"
+        - columnheader "Journal Entry"
+        - columnheader "Source Document"
+        - columnheader "Contribution"
+        - columnheader "Journal Items"
+    - rowgroup:
+      - row "2026-11-18 JRN/20261118/00001 POSR00001 · Penjualan POS POSR00001 Rp 66.000":
+        - cell "2026-11-18"
+        - cell "JRN/20261118/00001":
+          - link "JRN/20261118/00001":
+            - /url: /documents/journal/JRN~20261118~00001?from=%2Freporting
+        - cell "POSR00001 · Penjualan POS POSR00001":
+          - link "POSR00001":
+            - /url: /pos/receipt/POSR00001?from=%2Freporting
+          - generic: · Penjualan POS POSR00001
+        - cell "Rp 66.000"
+        - cell:
+          - generic "View Entries"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert

@@ -2,6 +2,10 @@
 
 Pondasi aplikasi ERP pembelajaran untuk Sales/CRM, Purchase/Inventory, Accounting/Invoicing, dan Point of Sale. Spesifikasi utama adalah PDF tugas yang diberikan.
 
+## Pengumpulan dan bukti
+
+Mulai dari [indeks pengumpulan](./docs/pengumpulan/README.md): persyaratan PDF, slide, bukti screenshot, kontribusi, serta bagian yang masih perlu dilengkapi.
+
 ## Status
 
 Aplikasi Next.js terhubung ke Supabase Auth dan PostgreSQL. **Web publik: https://kopi-sela-kota.vercel.app**. Deployment dan login Owner melalui browser terverifikasi 18 November 2026; pengujian Auth/HTTP/RLS enam role di URL publik: **180 PASS / 0 FAIL**. Pengujian browser dengan baseline PDF dilanjutkan pada Supabase QA terpisah. Aplikasi **belum dinyatakan lengkap atau siap produksi**: seluruh T-01–T-36 dan state visual belum selesai dibuktikan melalui browser. Lihat [progres](./docs/PROGRESS.md), [hasil akses publik](./docs/public-role-test-results.json), dan [deployment](./docs/deployment.md).
@@ -54,4 +58,4 @@ Validasi keranjang: `npm run test:pos-cart`. Halaman CRM memiliki Kanban, dan no
 
 Buka http://127.0.0.1:3000/login pada development preview. Bagian **Demo Login Accounts** menyediakan Owner, Sales, Warehouse, Procurement, Finance dan Cashier apabila `.env.role-accounts.local` tersedia dan cocok dengan proyek. Klik role untuk masuk memakai QA account yang sudah disiapkan. Akun ini membaca/menulis database bersama; transaksi uji tidak dibuang otomatis.
 
-Password tetap di file lokal yang diabaikan Git. File itu tidak disertakan saat clone; laptop teman dapat memakai login biasa atau menyiapkan akun lokal secara privat. Shortcut tidak tersedia pada build production atau hostname non-lokal. `npm run test:quick-login` menguji sign-in keenam kartu melalui Server Actions pada server development port 3000.
+Password tetap di file lokal yang diabaikan Git. File itu tidak disertakan saat clone; laptop teman dapat memakai login biasa atau menyiapkan akun lokal secara privat. Pada web publik presentasi, shortcut enam role juga tersedia apabila konfigurasi akun server dan hostname yang diizinkan cocok. File lokal tidak ikut saat clone. Pengaturan ini khusus akun demonstrasi, bukan pola akses produksi umum. `npm run test:quick-login` menguji sign-in keenam kartu melalui Server Actions pada server development port 3000.

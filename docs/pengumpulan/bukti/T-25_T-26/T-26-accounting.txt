@@ -1,0 +1,101 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Accounting
+  - generic: D
+  - generic: Dewi Larasati
+  - generic: Finance
+  - button "Keluar"
+- main:
+  - heading "Accounting" [level=1]
+  - paragraph: Telusuri pencatatan dan keseimbangan keuangan usaha.
+  - generic: Data tersimpan online
+  - article:
+    - text: Accounts Receivable
+    - link "Rp 220.000":
+      - /url: /reporting?metric=receivable#sources
+      - strong: Rp 220.000
+  - article:
+    - text: Accounts Payable
+    - link "Rp 540.000":
+      - /url: /reporting?metric=payable#sources
+      - strong: Rp 540.000
+  - article:
+    - text: Cash
+    - link "Rp 500.000":
+      - /url: /reporting?metric=cash#sources
+      - strong: Rp 500.000
+  - article:
+    - text: Bank
+    - link "Rp 10.000.000":
+      - /url: /reporting?metric=bank#sources
+      - strong: Rp 10.000.000
+  - article:
+    - text: Inventory Value
+    - link "Rp 4.530.000":
+      - /url: /reporting?metric=inventory#sources
+      - strong: Rp 4.530.000
+  - article:
+    - text: Unit On Hand
+    - strong: "496"
+  - paragraph: Jurnal dibaca saja dari alur transaksi; pencatatan manual belum dibuka.
+  - tablist "Tampilan dokumen":
+    - tab "Journal Entries" [selected]
+  - tabpanel "Journal Entries":
+    - heading "Journal Entries" [level=2]
+    - generic: Search
+    - searchbox "Search"
+    - generic "Filters & Group By ▾"
+    - option "Tanpa pengelompokan" [selected]
+    - option "Reference"
+    - option "Date"
+    - option "Source Document"
+    - option "Memo"
+    - option "Journal Items"
+    - status: 3 dari 3 data dimuat
+    - table:
+      - rowgroup:
+        - row "Reference Date Source Document Memo Journal Items":
+          - columnheader "Reference"
+          - columnheader "Date"
+          - columnheader "Source Document"
+          - columnheader "Memo"
+          - columnheader "Journal Items"
+      - rowgroup:
+        - 'row "JRN/20261119/00002 2026-11-19 vendor_bill · BILL00001 Tagihan pemasok PO00002 2103 Barang diterima belum ditagih: D Rp 240.000 / K Rp 0 | 2101 Utang usaha: D Rp 0 / K Rp 240.000"':
+          - cell "JRN/20261119/00002":
+            - link "JRN/20261119/00002":
+              - /url: /documents/journal/JRN~20261119~00002?from=%2Faccounting
+          - cell "2026-11-19"
+          - cell "vendor_bill · BILL00001"
+          - cell "Tagihan pemasok PO00002"
+          - 'cell "2103 Barang diterima belum ditagih: D Rp 240.000 / K Rp 0 | 2101 Utang usaha: D Rp 0 / K Rp 240.000"'
+        - 'row "JRN/20261119/00001 2026-11-19 goods_receipt · GR00001 Penerimaan baik PO00002 1301 Persediaan unit siap jual: D Rp 240.000 / K Rp 0 | 2103 Barang diterima belum ditagih: D Rp 0 / K Rp 240.000"':
+          - cell "JRN/20261119/00001":
+            - link "JRN/20261119/00001":
+              - /url: /documents/journal/JRN~20261119~00001?from=%2Faccounting
+          - cell "2026-11-19"
+          - cell "goods_receipt · GR00001"
+          - cell "Penerimaan baik PO00002"
+          - 'cell "1301 Persediaan unit siap jual: D Rp 240.000 / K Rp 0 | 2103 Barang diterima belum ditagih: D Rp 0 / K Rp 240.000"'
+        - 'row "JRN/OPEN/20261020 2026-10-20 opening_balance · OPENING-2026-10-20 Saldo pembuka dataset tugas; dokumen historis tidak diposting ulang 1101 Kas: D Rp 500.000 / K Rp 0 | 1102 Bank: D Rp 10.000.000 / K Rp 0 | 1201 Piutang usaha: D Rp 220.000 / K Rp 0 | 1301 Persediaan unit siap jual: D Rp 4.290.000 / K Rp 0 | 2101 Utang usaha: D Rp 0 / K Rp 300.000 | 3101 Modal/saldo awal: D Rp 0 / K Rp 14.710.000"':
+          - cell "JRN/OPEN/20261020":
+            - link "JRN/OPEN/20261020":
+              - /url: /documents/journal/JRN~OPEN~20261020?from=%2Faccounting
+          - cell "2026-10-20"
+          - cell "opening_balance · OPENING-2026-10-20"
+          - cell "Saldo pembuka dataset tugas; dokumen historis tidak diposting ulang"
+          - 'cell "1101 Kas: D Rp 500.000 / K Rp 0 | 1102 Bank: D Rp 10.000.000 / K Rp 0 | 1201 Piutang usaha: D Rp 220.000 / K Rp 0 | 1301 Persediaan unit siap jual: D Rp 4.290.000 / K Rp 0 | 2101 Utang usaha: D Rp 0 / K Rp 300.000 | 3101 Modal/saldo awal: D Rp 0 / K Rp 14.710.000"'
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert

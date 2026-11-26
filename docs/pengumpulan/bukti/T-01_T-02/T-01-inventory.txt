@@ -1,0 +1,398 @@
+- alert
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Inventory
+  - generic: "N"
+  - generic: Nadia Prameswari
+  - generic: Owner
+  - button "Keluar"
+- main:
+  - heading "Inventory" [level=1]
+  - paragraph: Periksa stok tiap lokasi dan pindahkan barang sesuai ketersediaannya.
+  - generic: Data tersimpan online
+  - region "Ringkasan stok":
+    - generic: Products
+    - strong: 15 SKU
+    - generic: Locations
+    - strong: "2"
+    - generic: Stok fisik · On Hand
+    - strong: 480 unit
+    - generic: Inventory Value
+    - strong: Rp 4.290.000
+  - generic "Aksi dokumen":
+    - button "+ Internal Transfer"
+  - tablist "Tampilan dokumen":
+    - tab "Stock by Location" [selected]
+    - tab "Internal Transfers"
+  - tabpanel "Stock by Location":
+    - heading "Stock Availability" [level=2]
+    - paragraph: On Hand = stok fisik · Reserved = sudah dipesan · Available = stok yang masih bisa digunakan.
+    - generic: Search
+    - searchbox "Search"
+    - generic "Filters & Group By ▾"
+    - option "Tanpa pengelompokan" [selected]
+    - option "SKU"
+    - option "Product"
+    - option "Variant"
+    - option "Location"
+    - option "On Hand"
+    - option "Reserved"
+    - option "Available"
+    - option "Standard Cost"
+    - status: 30 dari 30 data dimuat
+    - table:
+      - rowgroup:
+        - row "SKU Product Variant Location On Hand Reserved Available Standard Cost":
+          - columnheader "SKU"
+          - columnheader "Product"
+          - columnheader "Variant"
+          - columnheader "Location"
+          - columnheader "On Hand"
+          - columnheader "Reserved"
+          - columnheader "Available"
+          - columnheader "Standard Cost"
+      - rowgroup:
+        - row "AIR-250 Air mineral siap saji 250 ml CAFE-TBT 10 0 10 Rp 3.000":
+          - cell "AIR-250":
+            - link "AIR-250":
+              - /url: /documents/product/AIR-250?from=%2Finventory
+          - cell "Air mineral siap saji"
+          - cell "250 ml"
+          - cell "CAFE-TBT"
+          - cell "10"
+          - cell "0"
+          - cell "10"
+          - cell "Rp 3.000"
+        - row "AIR-250 Air mineral siap saji 250 ml WH-TBT 20 0 20 Rp 3.000":
+          - cell "AIR-250":
+            - link "AIR-250":
+              - /url: /documents/product/AIR-250?from=%2Finventory
+          - cell "Air mineral siap saji"
+          - cell "250 ml"
+          - cell "WH-TBT"
+          - cell "20"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 3.000"
+        - row "CBW-250 Cold brew botolan 250 ml CAFE-TBT 20 0 20 Rp 15.000":
+          - cell "CBW-250":
+            - link "CBW-250":
+              - /url: /documents/product/CBW-250?from=%2Finventory
+          - cell "Cold brew botolan"
+          - cell "250 ml"
+          - cell "CAFE-TBT"
+          - cell "20"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 15.000"
+        - row "CBW-250 Cold brew botolan 250 ml WH-TBT 40 10 30 Rp 15.000":
+          - cell "CBW-250":
+            - link "CBW-250":
+              - /url: /documents/product/CBW-250?from=%2Finventory
+          - cell "Cold brew botolan"
+          - cell "250 ml"
+          - cell "WH-TBT"
+          - cell "40"
+          - cell "10"
+          - cell "30"
+          - cell "Rp 15.000"
+        - row "CBW-500 Cold brew botolan 500 ml CAFE-TBT 10 0 10 Rp 22.000":
+          - cell "CBW-500":
+            - link "CBW-500":
+              - /url: /documents/product/CBW-500?from=%2Finventory
+          - cell "Cold brew botolan"
+          - cell "500 ml"
+          - cell "CAFE-TBT"
+          - cell "10"
+          - cell "0"
+          - cell "10"
+          - cell "Rp 22.000"
+        - row "CBW-500 Cold brew botolan 500 ml WH-TBT 20 0 20 Rp 22.000":
+          - cell "CBW-500":
+            - link "CBW-500":
+              - /url: /documents/product/CBW-500?from=%2Finventory
+          - cell "Cold brew botolan"
+          - cell "500 ml"
+          - cell "WH-TBT"
+          - cell "20"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 22.000"
+        - row "CKB-PCS Brownies mini 1 buah CAFE-TBT 10 0 10 Rp 4.000":
+          - cell "CKB-PCS":
+            - link "CKB-PCS":
+              - /url: /documents/product/CKB-PCS?from=%2Finventory
+          - cell "Brownies mini"
+          - cell "1 buah"
+          - cell "CAFE-TBT"
+          - cell "10"
+          - cell "0"
+          - cell "10"
+          - cell "Rp 4.000"
+        - row "CKB-PCS Brownies mini 1 buah WH-TBT 20 0 20 Rp 4.000":
+          - cell "CKB-PCS":
+            - link "CKB-PCS":
+              - /url: /documents/product/CKB-PCS?from=%2Finventory
+          - cell "Brownies mini"
+          - cell "1 buah"
+          - cell "WH-TBT"
+          - cell "20"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 4.000"
+        - row "CRO-PCS Croissant mini 1 buah CAFE-TBT 10 0 10 Rp 3.000":
+          - cell "CRO-PCS":
+            - link "CRO-PCS":
+              - /url: /documents/product/CRO-PCS?from=%2Finventory
+          - cell "Croissant mini"
+          - cell "1 buah"
+          - cell "CAFE-TBT"
+          - cell "10"
+          - cell "0"
+          - cell "10"
+          - cell "Rp 3.000"
+        - row "CRO-PCS Croissant mini 1 buah WH-TBT 20 0 20 Rp 3.000":
+          - cell "CRO-PCS":
+            - link "CRO-PCS":
+              - /url: /documents/product/CRO-PCS?from=%2Finventory
+          - cell "Croissant mini"
+          - cell "1 buah"
+          - cell "WH-TBT"
+          - cell "20"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 3.000"
+        - row "GRN-PCS Granola bite 1 buah CAFE-TBT 10 0 10 Rp 1.000":
+          - cell "GRN-PCS":
+            - link "GRN-PCS":
+              - /url: /documents/product/GRN-PCS?from=%2Finventory
+          - cell "Granola bite"
+          - cell "1 buah"
+          - cell "CAFE-TBT"
+          - cell "10"
+          - cell "0"
+          - cell "10"
+          - cell "Rp 1.000"
+        - row "GRN-PCS Granola bite 1 buah WH-TBT 20 0 20 Rp 1.000":
+          - cell "GRN-PCS":
+            - link "GRN-PCS":
+              - /url: /documents/product/GRN-PCS?from=%2Finventory
+          - cell "Granola bite"
+          - cell "1 buah"
+          - cell "WH-TBT"
+          - cell "20"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 1.000"
+        - row "KAP-250 Kapucino botolan 250 ml CAFE-TBT 10 0 10 Rp 11.000":
+          - cell "KAP-250":
+            - link "KAP-250":
+              - /url: /documents/product/KAP-250?from=%2Finventory
+          - cell "Kapucino botolan"
+          - cell "250 ml"
+          - cell "CAFE-TBT"
+          - cell "10"
+          - cell "0"
+          - cell "10"
+          - cell "Rp 11.000"
+        - row "KAP-250 Kapucino botolan 250 ml WH-TBT 20 0 20 Rp 11.000":
+          - cell "KAP-250":
+            - link "KAP-250":
+              - /url: /documents/product/KAP-250?from=%2Finventory
+          - cell "Kapucino botolan"
+          - cell "250 ml"
+          - cell "WH-TBT"
+          - cell "20"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 11.000"
+        - row "KFV-250 Kopi vanila botolan 250 ml CAFE-TBT 10 0 10 Rp 16.000":
+          - cell "KFV-250":
+            - link "KFV-250":
+              - /url: /documents/product/KFV-250?from=%2Finventory
+          - cell "Kopi vanila botolan"
+          - cell "250 ml"
+          - cell "CAFE-TBT"
+          - cell "10"
+          - cell "0"
+          - cell "10"
+          - cell "Rp 16.000"
+        - row "KFV-250 Kopi vanila botolan 250 ml WH-TBT 20 0 20 Rp 16.000":
+          - cell "KFV-250":
+            - link "KFV-250":
+              - /url: /documents/product/KFV-250?from=%2Finventory
+          - cell "Kopi vanila botolan"
+          - cell "250 ml"
+          - cell "WH-TBT"
+          - cell "20"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 16.000"
+        - row "KLT-250 Kopi latte botolan 250 ml CAFE-TBT 10 0 10 Rp 12.000":
+          - cell "KLT-250":
+            - link "KLT-250":
+              - /url: /documents/product/KLT-250?from=%2Finventory
+          - cell "Kopi latte botolan"
+          - cell "250 ml"
+          - cell "CAFE-TBT"
+          - cell "10"
+          - cell "0"
+          - cell "10"
+          - cell "Rp 12.000"
+        - row "KLT-250 Kopi latte botolan 250 ml WH-TBT 20 0 20 Rp 12.000":
+          - cell "KLT-250":
+            - link "KLT-250":
+              - /url: /documents/product/KLT-250?from=%2Finventory
+          - cell "Kopi latte botolan"
+          - cell "250 ml"
+          - cell "WH-TBT"
+          - cell "20"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 12.000"
+        - row "KMC-250 Mokacino botolan 250 ml CAFE-TBT 10 0 10 Rp 18.000":
+          - cell "KMC-250":
+            - link "KMC-250":
+              - /url: /documents/product/KMC-250?from=%2Finventory
+          - cell "Mokacino botolan"
+          - cell "250 ml"
+          - cell "CAFE-TBT"
+          - cell "10"
+          - cell "0"
+          - cell "10"
+          - cell "Rp 18.000"
+        - row "KMC-250 Mokacino botolan 250 ml WH-TBT 20 0 20 Rp 18.000":
+          - cell "KMC-250":
+            - link "KMC-250":
+              - /url: /documents/product/KMC-250?from=%2Finventory
+          - cell "Mokacino botolan"
+          - cell "250 ml"
+          - cell "WH-TBT"
+          - cell "20"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 18.000"
+        - row "KSU-250 Kopi susu aren botolan 250 ml CAFE-TBT 10 0 10 Rp 13.000":
+          - cell "KSU-250":
+            - link "KSU-250":
+              - /url: /documents/product/KSU-250?from=%2Finventory
+          - cell "Kopi susu aren botolan"
+          - cell "250 ml"
+          - cell "CAFE-TBT"
+          - cell "10"
+          - cell "0"
+          - cell "10"
+          - cell "Rp 13.000"
+        - row "KSU-250 Kopi susu aren botolan 250 ml WH-TBT 20 0 20 Rp 13.000":
+          - cell "KSU-250":
+            - link "KSU-250":
+              - /url: /documents/product/KSU-250?from=%2Finventory
+          - cell "Kopi susu aren botolan"
+          - cell "250 ml"
+          - cell "WH-TBT"
+          - cell "20"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 13.000"
+        - row "KUK-PCS Kukis mentega 1 buah CAFE-TBT 10 0 10 Rp 2.000":
+          - cell "KUK-PCS":
+            - link "KUK-PCS":
+              - /url: /documents/product/KUK-PCS?from=%2Finventory
+          - cell "Kukis mentega"
+          - cell "1 buah"
+          - cell "CAFE-TBT"
+          - cell "10"
+          - cell "0"
+          - cell "10"
+          - cell "Rp 2.000"
+        - row "KUK-PCS Kukis mentega 1 buah WH-TBT 20 0 20 Rp 2.000":
+          - cell "KUK-PCS":
+            - link "KUK-PCS":
+              - /url: /documents/product/KUK-PCS?from=%2Finventory
+          - cell "Kukis mentega"
+          - cell "1 buah"
+          - cell "WH-TBT"
+          - cell "20"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 2.000"
+        - row "LEM-250 Teh lemon botolan 250 ml CAFE-TBT 10 0 10 Rp 4.000":
+          - cell "LEM-250":
+            - link "LEM-250":
+              - /url: /documents/product/LEM-250?from=%2Finventory
+          - cell "Teh lemon botolan"
+          - cell "250 ml"
+          - cell "CAFE-TBT"
+          - cell "10"
+          - cell "0"
+          - cell "10"
+          - cell "Rp 4.000"
+        - row "LEM-250 Teh lemon botolan 250 ml WH-TBT 20 0 20 Rp 4.000":
+          - cell "LEM-250":
+            - link "LEM-250":
+              - /url: /documents/product/LEM-250?from=%2Finventory
+          - cell "Teh lemon botolan"
+          - cell "250 ml"
+          - cell "WH-TBT"
+          - cell "20"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 4.000"
+        - row "MUF-PCS Muffin mini 1 buah CAFE-TBT 10 0 10 Rp 2.000":
+          - cell "MUF-PCS":
+            - link "MUF-PCS":
+              - /url: /documents/product/MUF-PCS?from=%2Finventory
+          - cell "Muffin mini"
+          - cell "1 buah"
+          - cell "CAFE-TBT"
+          - cell "10"
+          - cell "0"
+          - cell "10"
+          - cell "Rp 2.000"
+        - row "MUF-PCS Muffin mini 1 buah WH-TBT 20 0 20 Rp 2.000":
+          - cell "MUF-PCS":
+            - link "MUF-PCS":
+              - /url: /documents/product/MUF-PCS?from=%2Finventory
+          - cell "Muffin mini"
+          - cell "1 buah"
+          - cell "WH-TBT"
+          - cell "20"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 2.000"
+        - row "TEH-250 Teh manis botolan 250 ml CAFE-TBT 10 0 10 Rp 2.000":
+          - cell "TEH-250":
+            - link "TEH-250":
+              - /url: /documents/product/TEH-250?from=%2Finventory
+          - cell "Teh manis botolan"
+          - cell "250 ml"
+          - cell "CAFE-TBT"
+          - cell "10"
+          - cell "0"
+          - cell "10"
+          - cell "Rp 2.000"
+        - row "TEH-250 Teh manis botolan 250 ml WH-TBT 20 0 20 Rp 2.000":
+          - cell "TEH-250":
+            - link "TEH-250":
+              - /url: /documents/product/TEH-250?from=%2Finventory
+          - cell "Teh manis botolan"
+          - cell "250 ml"
+          - cell "WH-TBT"
+          - cell "20"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 2.000"
+  - text: ▾
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)

@@ -1,0 +1,98 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Purchase
+  - generic: F
+  - generic: Fajar Pratama
+  - generic: Warehouse
+  - button "Keluar"
+- main:
+  - heading "Purchase" [level=1]
+  - paragraph: Kelola pesanan pemasok dan penerimaan barang.
+  - generic: Data tersimpan online
+  - status: "Transaksi tersimpan: GR00002"
+  - region "Panduan tugas Purchase":
+    - strong: "Untuk Warehouse:"
+    - text: cocokkan nomor Purchase Order dengan barang fisik. Masukkan jumlah diterima baik dan ditolak sesuai hitungan; waktu penerimaan dicatat otomatis saat kamu posting.
+  - generic "Aksi dokumen":
+    - button "+ Validate Receipt"
+  - tablist "Tampilan dokumen":
+    - tab "Purchase Order" [selected]
+    - tab "Goods Receipt"
+    - tab "Vendors"
+  - tabpanel "Purchase Order":
+    - heading "Purchase Order" [level=2]
+    - generic: Search
+    - searchbox "Search"
+    - generic "Filters & Group By ▾"
+    - option "Semua" [selected]
+    - option "Purchase Order"
+    - option "Received"
+    - option "Tanpa pengelompokan" [selected]
+    - option "Reference"
+    - option "Vendor"
+    - option "Order Date"
+    - option "Status"
+    - option "Ordered Quantity"
+    - option "Accepted Quantity"
+    - option "Rejected Quantity"
+    - option "Remaining Quantity"
+    - option "Total"
+    - status: 2 dari 2 data dimuat
+    - table:
+      - rowgroup:
+        - row "Reference Vendor Order Date Status Ordered Quantity Accepted Quantity Rejected Quantity Remaining Quantity Total":
+          - columnheader "Reference"
+          - columnheader "Vendor"
+          - columnheader "Order Date"
+          - columnheader "Status"
+          - columnheader "Ordered Quantity"
+          - columnheader "Accepted Quantity"
+          - columnheader "Rejected Quantity"
+          - columnheader "Remaining Quantity"
+          - columnheader "Total"
+      - rowgroup:
+        - row "PO00002 V01 · Kedai Seduh Mitra 18 Nov 2026 Received 20 16 4 0 Rp 300.000":
+          - cell "PO00002":
+            - link "PO00002":
+              - /url: /documents/purchase/PO00002?from=%2Fpurchase%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BGR00002
+          - cell "V01 · Kedai Seduh Mitra":
+            - link "V01 · Kedai Seduh Mitra":
+              - /url: /documents/vendor/V01?from=%2Fpurchase%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BGR00002
+          - cell "18 Nov 2026"
+          - cell "Received":
+            - generic: Received
+          - cell "20"
+          - cell "16"
+          - cell "4"
+          - cell "0"
+          - cell "Rp 300.000"
+        - row "PO00001 V01 · Kedai Seduh Mitra 20 Okt 2026 Purchase Order 20 0 0 20 Rp 300.000":
+          - cell "PO00001":
+            - link "PO00001":
+              - /url: /documents/purchase/PO00001?from=%2Fpurchase%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BGR00002
+          - cell "V01 · Kedai Seduh Mitra":
+            - link "V01 · Kedai Seduh Mitra":
+              - /url: /documents/vendor/V01?from=%2Fpurchase%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BGR00002
+          - cell "20 Okt 2026"
+          - cell "Purchase Order":
+            - generic: Purchase Order
+          - cell "20"
+          - cell "0"
+          - cell "0"
+          - cell "20"
+          - cell "Rp 300.000"
+  - text: ▾ ▾
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert: Purchase

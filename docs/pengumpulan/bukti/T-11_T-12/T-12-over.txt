@@ -1,0 +1,196 @@
+- alert: S00002
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Documents
+  - generic: "N"
+  - generic: Nadia Prameswari
+  - generic: Owner
+  - button "Keluar"
+- main:
+  - navigation "Document navigation":
+    - link "Back to Customer Invoice INV00001":
+      - /url: /documents/invoice/INV00001?from=%2Freporting
+      - generic: ←
+      - text: Customer Invoice INV00001
+    - generic: /
+    - generic: S00002
+  - paragraph: Sales Order
+  - heading "S00002" [level=1]
+  - generic: Partial Delivery
+  - region "Document Actions":
+    - heading "Actions" [level=2]
+    - generic "Validate Delivery"
+    - generic: Done Quantity · Remaining 2
+    - spinbutton "Done Quantity · Remaining 2" [active]: "3"
+    - button "Validate Delivery"
+  - navigation "Related Documents":
+    - link "Deliveries (1)":
+      - /url: "#related-1"
+    - link "Customer Invoices (1)":
+      - /url: "#related-2"
+    - link "Journal Entries (0)":
+      - /url: "#related-3"
+  - heading "Details" [level=2]
+  - term: Source Quotation
+  - definition:
+    - link "Q00001":
+      - /url: /documents/quotation/Q00001?from=%2Fdocuments%2Fsales%2FS00002%3Ffrom%3D%252Fdocuments%252Finvoice%252FINV00001%253Ffrom%253D%25252Freporting
+  - term: Customer
+  - definition:
+    - link "C03":
+      - /url: /documents/customer/C03?from=%2Fdocuments%2Fsales%2FS00002%3Ffrom%3D%252Fdocuments%252Finvoice%252FINV00001%253Ffrom%253D%25252Freporting
+  - term: Order Date
+  - definition: 2026-11-18
+  - term: Location
+  - definition: WH-TBT
+  - term: Source Opportunity
+  - definition:
+    - link "L00001":
+      - /url: /documents/lead/L00001?from=%2Fdocuments%2Fsales%2FS00002%3Ffrom%3D%252Fdocuments%252Finvoice%252FINV00001%253Ffrom%253D%25252Freporting
+  - term: Discount (%)
+  - definition: "0"
+  - term: Untaxed Amount
+  - definition: Rp 300.000
+  - term: PBJT
+  - definition: Rp 30.000
+  - term: Total
+  - definition: Rp 330.000
+  - heading "Order Lines" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Product"
+  - option "Ordered Quantity"
+  - option "Unit Price"
+  - option "Discount (%)"
+  - option "Untaxed Amount"
+  - option "PBJT"
+  - option "Delivered Quantity"
+  - option "Remaining Quantity"
+  - option "Invoiced Quantity"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Product Ordered Quantity Unit Price Discount (%) Untaxed Amount PBJT Delivered Quantity Remaining Quantity Invoiced Quantity":
+        - columnheader "Product"
+        - columnheader "Ordered Quantity"
+        - columnheader "Unit Price"
+        - columnheader "Discount (%)"
+        - columnheader "Untaxed Amount"
+        - columnheader "PBJT"
+        - columnheader "Delivered Quantity"
+        - columnheader "Remaining Quantity"
+        - columnheader "Invoiced Quantity"
+    - rowgroup:
+      - row "CBW-250 10 Rp 30.000 0 Rp 300.000 Rp 30.000 8 2 8":
+        - cell "CBW-250":
+          - link "CBW-250":
+            - /url: /documents/product/CBW-250?from=%2Fdocuments%2Fsales%2FS00002%3Ffrom%3D%252Fdocuments%252Finvoice%252FINV00001%253Ffrom%253D%25252Freporting
+        - cell "10"
+        - cell "Rp 30.000"
+        - cell "0"
+        - cell "Rp 300.000"
+        - cell "Rp 30.000"
+        - cell "8"
+        - cell "2"
+        - cell "8"
+  - heading "Deliveries" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Delivered On"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Reference Delivered On":
+        - columnheader "Reference"
+        - columnheader "Delivered On"
+    - rowgroup:
+      - row "DN00001 18/11/2026, 23.18.56 WIB":
+        - cell "DN00001":
+          - link "DN00001":
+            - /url: /documents/delivery/DN00001?from=%2Fdocuments%2Fsales%2FS00002%3Ffrom%3D%252Fdocuments%252Finvoice%252FINV00001%253Ffrom%253D%25252Freporting
+        - cell "18/11/2026, 23.18.56 WIB"
+  - heading "Customer Invoices" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Semua" [selected]
+  - option "Posted"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Status"
+  - option "Total"
+  - option "Paid"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Reference Status Total Paid":
+        - columnheader "Reference"
+        - columnheader "Status"
+        - columnheader "Total"
+        - columnheader "Paid"
+    - rowgroup:
+      - row "INV00001 Posted Rp 264.000 Rp 100.000":
+        - cell "INV00001":
+          - link "INV00001":
+            - /url: /documents/invoice/INV00001?from=%2Fdocuments%2Fsales%2FS00002%3Ffrom%3D%252Fdocuments%252Finvoice%252FINV00001%253Ffrom%253D%25252Freporting
+        - cell "Posted":
+          - generic: Posted
+        - cell "Rp 264.000"
+        - cell "Rp 100.000"
+  - heading "Journal Entries" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Semua" [selected]
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Date"
+  - option "Memo"
+  - option "Status"
+  - status: 0 dari 0 data dimuat
+  - paragraph: Belum ada data.
+  - heading "Audit / History" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "User"
+  - option "Action"
+  - option "Date & Time (WIB)"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "User Action Date & Time (WIB)":
+        - columnheader "User"
+        - columnheader "Action"
+        - columnheader "Date & Time (WIB)"
+    - rowgroup:
+      - row "Arif Mahendra create 18/11/2026, 18.10.16":
+        - cell "Arif Mahendra"
+        - cell "create"
+        - cell "18/11/2026, 18.10.16"
+  - heading "Log Notes" [level=2]
+  - paragraph: Catatan internal tersimpan bersama dokumen dan identitas penulis.
+  - paragraph: Belum ada catatan.
+  - generic: New Log Note
+  - textbox "New Log Note":
+    - /placeholder: Tulis catatan terkait dokumen ini…
+  - button "Log Note"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)

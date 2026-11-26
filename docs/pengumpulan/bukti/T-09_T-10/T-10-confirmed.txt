@@ -1,0 +1,115 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Documents
+  - generic: A
+  - generic: Arif Mahendra
+  - generic: Sales
+  - button "Keluar"
+- main:
+  - navigation "Document navigation":
+    - link "Back to Sales":
+      - /url: /sales
+      - generic: ←
+      - text: Sales
+    - generic: /
+    - generic: S00002
+  - paragraph: Sales Order
+  - heading "S00002" [level=1]
+  - generic: Sales Order
+  - status: Action completed.
+  - navigation "Related Documents":
+    - link "Deliveries (0)":
+      - /url: "#related-1"
+  - heading "Details" [level=2]
+  - term: Source Quotation
+  - definition:
+    - link "Q00001":
+      - /url: /documents/quotation/Q00001?from=%2Fdocuments%2Fsales%2FS00002%3Fsuccess%3DAction%2Bcompleted.
+  - term: Customer
+  - definition:
+    - link "C03":
+      - /url: /documents/customer/C03?from=%2Fdocuments%2Fsales%2FS00002%3Fsuccess%3DAction%2Bcompleted.
+  - term: Order Date
+  - definition: 2026-11-19
+  - term: Location
+  - definition: WH-TBT
+  - term: Source Opportunity
+  - definition: —
+  - term: Discount (%)
+  - definition: "6"
+  - term: Untaxed Amount
+  - definition: Rp 282.000
+  - term: PBJT
+  - definition: Rp 28.200
+  - term: Total
+  - definition: Rp 310.200
+  - heading "Order Lines" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Product"
+  - option "Ordered Quantity"
+  - option "Unit Price"
+  - option "Discount (%)"
+  - option "Untaxed Amount"
+  - option "PBJT"
+  - option "Delivered Quantity"
+  - option "Remaining Quantity"
+  - option "Invoiced Quantity"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Product Ordered Quantity Unit Price Discount (%) Untaxed Amount PBJT Delivered Quantity Remaining Quantity Invoiced Quantity":
+        - columnheader "Product"
+        - columnheader "Ordered Quantity"
+        - columnheader "Unit Price"
+        - columnheader "Discount (%)"
+        - columnheader "Untaxed Amount"
+        - columnheader "PBJT"
+        - columnheader "Delivered Quantity"
+        - columnheader "Remaining Quantity"
+        - columnheader "Invoiced Quantity"
+    - rowgroup:
+      - row "CBW-250 10 Rp 30.000 6 Rp 282.000 Rp 28.200 0 10 0":
+        - cell "CBW-250":
+          - link "CBW-250":
+            - /url: /documents/product/CBW-250?from=%2Fdocuments%2Fsales%2FS00002%3Fsuccess%3DAction%2Bcompleted.
+        - cell "10"
+        - cell "Rp 30.000"
+        - cell "6"
+        - cell "Rp 282.000"
+        - cell "Rp 28.200"
+        - cell "0"
+        - cell "10"
+        - cell "0"
+  - heading "Deliveries" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Delivered On"
+  - status: 0 dari 0 data dimuat
+  - paragraph: Belum ada data.
+  - heading "Log Notes" [level=2]
+  - paragraph: Catatan internal tersimpan bersama dokumen dan identitas penulis.
+  - paragraph: Belum ada catatan.
+  - generic: New Log Note
+  - textbox "New Log Note":
+    - /placeholder: Tulis catatan terkait dokumen ini…
+  - button "Log Note"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert: S00002

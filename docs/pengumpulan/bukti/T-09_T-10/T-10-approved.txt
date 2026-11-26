@@ -1,0 +1,159 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Documents
+  - generic: "N"
+  - generic: Nadia Prameswari
+  - generic: Owner
+  - button "Keluar"
+- main:
+  - navigation "Document navigation":
+    - link "Back to Quotations":
+      - /url: /quotations
+      - generic: ←
+      - text: Quotations
+    - generic: /
+    - generic: Q00001
+  - paragraph: Quotation
+  - heading "Q00001" [level=1]
+  - generic: Approved
+  - status: Action completed.
+  - heading "Actions" [level=2]
+  - button "Confirm Sales Order"
+  - button "Mark Quotation Sent"
+  - button "Cancel Draft"
+  - generic "Edit"
+  - option "Pilih Customer…"
+  - option "C01 · PT Sinar Karsa"
+  - option "C02 · CV Bina Citra"
+  - option "C03 · Koperasi Tunas Mentari" [selected]
+  - option "C04 · Klinik Harapan Ibu"
+  - option "C05 · Yayasan Cendekia Kota"
+  - option "C06 · Pelanggan Tunai"
+  - option "Pilih Product…"
+  - option "CBW-250 · Cold brew botolan" [selected]
+  - option "KSU-250 · Kopi susu aren botolan"
+  - option "KLT-250 · Kopi latte botolan"
+  - option "KAP-250 · Kapucino botolan"
+  - option "KFV-250 · Kopi vanila botolan"
+  - option "KMC-250 · Mokacino botolan"
+  - option "CKB-PCS · Brownies mini"
+  - option "KUK-PCS · Kukis mentega"
+  - option "CRO-PCS · Croissant mini"
+  - option "MUF-PCS · Muffin mini"
+  - option "GRN-PCS · Granola bite"
+  - option "AIR-250 · Air mineral siap saji"
+  - option "CBW-500 · Cold brew botolan"
+  - option "TEH-250 · Teh manis botolan"
+  - option "LEM-250 · Teh lemon botolan"
+  - navigation "Related Documents":
+    - link "Journal Entries (0)":
+      - /url: "#related-1"
+  - heading "Details" [level=2]
+  - term: Customer
+  - definition:
+    - link "C03":
+      - /url: /documents/customer/C03?from=%2Fdocuments%2Fquotation%2FQ00001%3Fsuccess%3DAction%2Bcompleted.
+  - term: Untaxed Amount
+  - definition: Rp 282.000
+  - term: PBJT
+  - definition: Rp 28.200
+  - term: Total
+  - definition: Rp 310.200
+  - term: Source Opportunity
+  - definition: —
+  - term: Revision
+  - definition: "1"
+  - term: Approved By
+  - definition: Nadia Prameswari
+  - term: Approved On
+  - definition: 19/11/2026, 11.13.05 WIB
+  - term: Sales Order
+  - definition: —
+  - heading "Order Lines" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Product"
+  - option "Quantity"
+  - option "Unit Price"
+  - option "Discount (%)"
+  - option "Untaxed Amount"
+  - option "PBJT"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Product Quantity Unit Price Discount (%) Untaxed Amount PBJT":
+        - columnheader "Product"
+        - columnheader "Quantity"
+        - columnheader "Unit Price"
+        - columnheader "Discount (%)"
+        - columnheader "Untaxed Amount"
+        - columnheader "PBJT"
+    - rowgroup:
+      - row "CBW-250 10 Rp 30.000 6 Rp 282.000 Rp 28.200":
+        - cell "CBW-250":
+          - link "CBW-250":
+            - /url: /documents/product/CBW-250?from=%2Fdocuments%2Fquotation%2FQ00001%3Fsuccess%3DAction%2Bcompleted.
+        - cell "10"
+        - cell "Rp 30.000"
+        - cell "6"
+        - cell "Rp 282.000"
+        - cell "Rp 28.200"
+  - heading "Journal Entries" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Semua" [selected]
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Date"
+  - option "Memo"
+  - option "Status"
+  - status: 0 dari 0 data dimuat
+  - paragraph: Belum ada data.
+  - heading "Audit / History" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "User"
+  - option "Action"
+  - option "Date & Time (WIB)"
+  - status: 2 dari 2 data dimuat
+  - table:
+    - rowgroup:
+      - row "User Action Date & Time (WIB)":
+        - columnheader "User"
+        - columnheader "Action"
+        - columnheader "Date & Time (WIB)"
+    - rowgroup:
+      - row "Nadia Prameswari approve_discount 19/11/2026, 11.13.05":
+        - cell "Nadia Prameswari"
+        - cell "approve_discount"
+        - cell "19/11/2026, 11.13.05"
+      - row "Arif Mahendra create 19/11/2026, 11.12.36":
+        - cell "Arif Mahendra"
+        - cell "create"
+        - cell "19/11/2026, 11.12.36"
+  - heading "Log Notes" [level=2]
+  - paragraph: Catatan internal tersimpan bersama dokumen dan identitas penulis.
+  - paragraph: Belum ada catatan.
+  - generic: New Log Note
+  - textbox "New Log Note":
+    - /placeholder: Tulis catatan terkait dokumen ini…
+  - button "Log Note"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert: Q00001

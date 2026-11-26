@@ -1,0 +1,92 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Documents
+  - generic: A
+  - generic: Arif Mahendra
+  - generic: Sales
+  - button "Keluar"
+- main:
+  - navigation "Document navigation":
+    - link "Back to Quotation Q00001":
+      - /url: /documents/quotation/Q00001?error=Limit+kredit+terlampaui%3A+eksposur+319000.00%2C+limit+300000.00
+      - generic: ←
+      - text: Quotation Q00001
+    - generic: /
+    - generic: C02
+  - paragraph: Customer
+  - heading "C02" [level=1]
+  - generic "Edit Customer"
+  - option "Perusahaan" [selected]
+  - option "Perorangan"
+  - navigation "Related Documents":
+    - link "Sales Orders (0)":
+      - /url: "#related-0"
+  - heading "Details" [level=2]
+  - term: Name
+  - definition: CV Bina Citra
+  - term: Customer Type
+  - definition: Perusahaan
+  - term: City
+  - definition: Jakarta
+  - term: Credit Limit
+  - definition: Rp 300.000
+  - term: Payment Terms
+  - definition: NET7
+  - heading "Sales Orders" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Semua" [selected]
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Status"
+  - option "Total"
+  - status: 0 dari 0 data dimuat
+  - paragraph: Belum ada data.
+  - heading "Credit Exposure" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Unpaid Invoices"
+  - option "Uninvoiced Sales Commitments"
+  - option "Total Exposure"
+  - option "Credit Limit"
+  - option "Remaining Credit"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Unpaid Invoices Uninvoiced Sales Commitments Total Exposure Credit Limit Remaining Credit":
+        - columnheader "Unpaid Invoices"
+        - columnheader "Uninvoiced Sales Commitments"
+        - columnheader "Total Exposure"
+        - columnheader "Credit Limit"
+        - columnheader "Remaining Credit"
+    - rowgroup:
+      - row "Rp 220.000 Rp 0 Rp 220.000 Rp 300.000 Rp 80.000":
+        - cell "Rp 220.000"
+        - cell "Rp 0"
+        - cell "Rp 220.000"
+        - cell "Rp 300.000"
+        - cell "Rp 80.000"
+  - heading "Log Notes" [level=2]
+  - paragraph: Catatan internal tersimpan bersama dokumen dan identitas penulis.
+  - paragraph: Belum ada catatan.
+  - generic: New Log Note
+  - textbox "New Log Note":
+    - /placeholder: Tulis catatan terkait dokumen ini…
+  - button "Log Note"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert: C02

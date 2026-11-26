@@ -1,0 +1,164 @@
+- link "Skip to content":
+  - /url: "#main"
+  - generic: Skip to content
+- banner:
+  - link "Supabase Back to organization home":
+    - /url: /dashboard/org/xkqviqsryljvrlbwyqpp
+    - img "Supabase"
+    - generic: Back to organization home
+  - link "Kelompok 04 Free":
+    - /url: /dashboard/org/xkqviqsryljvrlbwyqpp
+    - generic: Kelompok 04
+    - generic: Free
+  - button "Show organizations":
+  - link "kopi-sela-kota-qa":
+    - /url: /dashboard/project/pokgfkiiomyonpyzvwcn
+    - generic "kopi-sela-kota-qa"
+  - button "Show organization projects":
+  - link "main Production":
+    - /url: /dashboard/project/pokgfkiiomyonpyzvwcn
+    - generic "main"
+    - generic: Production
+  - button "Show project branches":
+  - button "Connect":
+    - generic: Connect
+  - button "Feedback":
+    - generic: Feedback
+  - button "Search...":
+    - paragraph: Search...
+    - generic: Ctrl K
+  - button "Help":
+    - generic: Help
+  - button "Advisor Center":
+    - generic: Advisor Center
+  - button "SQL Editor":
+    - generic: SQL Editor
+  - button "AI Assistant":
+    - generic: AI Assistant
+  - button "florenciaaudry":
+    - img "florenciaaudry"
+- navigation:
+  - list:
+    - link "Project Overview":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn
+      - generic: Project Overview
+    - link "Table Editor":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/editor
+      - generic: Table Editor
+    - link "SQL Editor":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/sql
+      - generic: SQL Editor
+  - list:
+    - link "Database":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/database/schemas
+      - generic: Database
+    - link "Authentication":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/auth/users
+      - generic: Authentication
+    - link "Storage":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/storage/files
+      - generic: Storage
+    - link "Edge Functions":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/functions
+      - generic: Edge Functions
+    - link "Compute New":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/compute
+      - generic: Compute
+      - generic: New
+    - link "Realtime":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/realtime/inspector
+      - generic: Realtime
+  - list:
+    - link "Advisors":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/advisors/health
+      - generic: Advisors
+    - link "Observability":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/observability
+      - generic: Observability
+    - link "Logs":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/logs
+      - generic: Logs
+    - link "Integrations":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/integrations
+      - generic: Integrations
+  - list:
+    - link "Project Settings":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/settings/general
+      - generic: Project Settings
+- button "Sidebar control":
+- main:
+  - heading "SQL Editor" [level=4]
+  - generic: Search queries
+  - textbox "Search queries..."
+  - button:
+  - button "Create a new query":
+  - button "Shared":
+    - generic: Shared
+  - button "Favorites":
+    - generic: Favorites
+  - button "PRIVATE" [expanded]:
+    - generic: PRIVATE
+  - tree "private-snippets":
+    - generic "Untitled query":
+      - generic: Untitled query
+  - button "Logs":
+    - generic: Logs
+  - button "Reference" [expanded]:
+    - generic: Reference
+  - link "templates":
+    - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/sql/templates
+    - text: templates
+  - link "examples":
+    - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/sql/examples
+    - text: examples
+  - link "View running queries":
+    - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/observability/connections
+    - generic: View running queries
+  - separator:
+  - main:
+    - button "Collapse sidebar":
+      - generic: Collapse sidebar
+    - tablist:
+      - tab "Untitled query" [selected]:
+        - generic: Untitled query
+      - button "Close tab":
+      - separator
+      - button:
+    - status
+    - generic: Unsaved edits
+    - button "More actions":
+    - 'button "Query source: Database"':
+      - generic: Database
+    - button "Save":
+      - generic: Save
+      - generic: Ctrl S
+    - button "Run":
+      - generic: Run
+      - generic: Ctrl ↵
+    - code:
+      - generic: true);select count(*) into n from public.journal_entries;begin perform public.invoice_delivered_sales_order('S00001','qa-live-invoice-before-delivery');
+      - generic: exception when others then if sqlerrm not ilike '%terkirim%' and sqlerrm not ilike '%delivered%' then raise;end if;failed:=true;end;if not failed or n<>(select
+      - generic: count(*) from public.journal_entries) or (select count(*) from public.customer_invoices)<>1 then raise exception 'Invoice control failed';end if;end $$;commit;
+      - generic: select 'PASS no-delivery Invoice refused; no new invoice/journal' as result;
+      - textbox "Editor content" [active]: l_entries;begin perform public.invoice_delivered_sales_order('S00001','qa-live-invoice-before-delivery');exception when others then if sqlerrm not ilike '%terkirim%' and sqlerrm not ilike '%delivered%' then raise;end if;failed:=true;end;if not failed or n<>(select count(*) from public.journal_entries) or (select count(*) from public.customer_invoices)<>1 then raise exception 'Invoice control failed';end if;end $$;commit;select 'PASS no-delivery Invoice refused; no new invoice/journal' as result;
+    - separator:
+    - tablist:
+      - tab "Results" [selected]:
+        - generic: Results
+      - tab "Chart":
+        - generic: Chart
+      - button "1 row":
+        - paragraph:
+          - generic: 1 row
+      - button "Export":
+        - generic: Export
+    - grid:
+      - row "result":
+        - columnheader "result":
+          - generic: result
+      - row "PASS no-delivery Invoice refused; no new invoice/journal":
+        - gridcell "PASS no-delivery Invoice refused; no new invoice/journal":
+          - generic: PASS no-delivery Invoice refused; no new invoice/journal
+- region "Notifications alt+T"
+- alert
+- alert

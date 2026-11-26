@@ -1,0 +1,169 @@
+- link "Skip to content":
+  - /url: "#main"
+  - generic: Skip to content
+- banner:
+  - link "Supabase Back to organization home":
+    - /url: /dashboard/org/xkqviqsryljvrlbwyqpp
+    - img "Supabase"
+    - generic: Back to organization home
+  - link "Kelompok 04 Free":
+    - /url: /dashboard/org/xkqviqsryljvrlbwyqpp
+    - generic: Kelompok 04
+    - generic: Free
+  - button "Show organizations":
+  - link "kopi-sela-kota-qa":
+    - /url: /dashboard/project/pokgfkiiomyonpyzvwcn
+    - generic "kopi-sela-kota-qa"
+  - button "Show organization projects":
+  - link "main Production":
+    - /url: /dashboard/project/pokgfkiiomyonpyzvwcn
+    - generic "main"
+    - generic: Production
+  - button "Show project branches":
+  - button "Connect":
+    - generic: Connect
+  - button "Feedback":
+    - generic: Feedback
+  - button "Search...":
+    - paragraph: Search...
+    - generic: Ctrl K
+  - button "Help":
+    - generic: Help
+  - button "Advisor Center":
+    - generic: Advisor Center
+  - button "SQL Editor":
+    - generic: SQL Editor
+  - button "AI Assistant":
+    - generic: AI Assistant
+  - button "florenciaaudry":
+    - img "florenciaaudry"
+- navigation:
+  - list:
+    - link "Project Overview":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn
+      - generic: Project Overview
+    - link "Table Editor":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/editor
+      - generic: Table Editor
+    - link "SQL Editor":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/sql
+      - generic: SQL Editor
+  - list:
+    - link "Database":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/database/schemas
+      - generic: Database
+    - link "Authentication":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/auth/users
+      - generic: Authentication
+    - link "Storage":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/storage/files
+      - generic: Storage
+    - link "Edge Functions":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/functions
+      - generic: Edge Functions
+    - link "Compute New":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/compute
+      - generic: Compute
+      - generic: New
+    - link "Realtime":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/realtime/inspector
+      - generic: Realtime
+  - list:
+    - link "Advisors":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/advisors/health
+      - generic: Advisors
+    - link "Observability":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/observability
+      - generic: Observability
+    - link "Logs":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/logs
+      - generic: Logs
+    - link "Integrations":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/integrations
+      - generic: Integrations
+  - list:
+    - link "Project Settings":
+      - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/settings/general
+      - generic: Project Settings
+- button "Sidebar control":
+- main:
+  - heading "SQL Editor" [level=4]
+  - generic: Search queries
+  - textbox "Search queries..."
+  - button:
+  - button "Create a new query":
+  - button "Shared":
+    - generic: Shared
+  - button "Favorites":
+    - generic: Favorites
+  - button "PRIVATE" [expanded]:
+    - generic: PRIVATE
+  - tree "private-snippets":
+    - generic "Untitled query":
+      - generic: Untitled query
+  - button "Logs":
+    - generic: Logs
+  - button "Reference" [expanded]:
+    - generic: Reference
+  - link "templates":
+    - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/sql/templates
+    - text: templates
+  - link "examples":
+    - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/sql/examples
+    - text: examples
+  - link "View running queries":
+    - /url: /dashboard/project/pokgfkiiomyonpyzvwcn/observability/connections
+    - generic: View running queries
+  - separator:
+  - main:
+    - button "Collapse sidebar":
+      - generic: Collapse sidebar
+    - tablist:
+      - tab "Untitled query" [selected]:
+        - generic: Untitled query
+      - button "Close tab":
+      - separator
+      - button:
+    - status
+    - generic: Unsaved edits
+    - button "More actions":
+    - 'button "Query source: Database"':
+      - generic: Database
+    - button "Save":
+      - generic: Save
+      - generic: Ctrl S
+    - button "Run":
+      - generic: Run
+      - generic: Ctrl ↵
+    - code:
+      - generic: "1"
+      - generic: select s.snapshot_id, (select sum((x->>'on_hand')::int) from erp_qa_control.snapshot_rows b cross join lateral jsonb_array_elements(b.rows) x where b.
+      - generic: snapshot_id=s.snapshot_id and b.table_name='stock_balances') as archived_units from erp_qa_control.snapshot_rows s where s.table_name='return_inspections' and
+      - generic: exists(select 1 from jsonb_array_elements(s.rows) i where i->>'item_condition'='sealed' and i->>'credit_note_number'='CN00001') order by s.snapshot_id;
+      - textbox "Editor content" [active]: select s.snapshot_id, (select sum((x->>'on_hand')::int) from erp_qa_control.snapshot_rows b cross join lateral jsonb_array_elements(b.rows) x where b.snapshot_id=s.snapshot_id and b.table_name='stock_balances') as archived_units from erp_qa_control.snapshot_rows s where s.table_name='return_inspections' and exists(select 1 from jsonb_array_elements(s.rows) i where i->>'item_condition'='sealed' and i->>'credit_note_number'='CN00001') order by s.snapshot_id;
+    - separator:
+    - tablist:
+      - tab "Results" [selected]:
+        - generic: Results
+      - tab "Chart":
+        - generic: Chart
+      - button "1 row(Limited to only 100 rows)":
+        - paragraph:
+          - generic: 1 row
+          - text: (Limited to only 100 rows)
+      - button "Export":
+        - generic: Export
+    - grid:
+      - row "snapshot_id archived_units":
+        - columnheader "snapshot_id":
+          - generic: snapshot_id
+        - columnheader "archived_units":
+          - generic: archived_units
+      - row "8 474":
+        - gridcell "8":
+          - generic: "8"
+        - gridcell "474":
+          - generic: "474"
+- region "Notifications alt+T"
+- alert
+- alert

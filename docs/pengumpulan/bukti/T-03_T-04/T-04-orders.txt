@@ -1,0 +1,71 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Sales
+  - generic: A
+  - generic: Arif Mahendra
+  - generic: Sales
+  - button "Keluar"
+- main:
+  - heading "Sales" [level=1]
+  - paragraph: Pantau pesanan pelanggan, lalu catat pengirimannya.
+  - generic: Data tersimpan online
+  - link "New Quotation":
+    - /url: /quotations?new=1
+  - navigation "Workflow Links":
+    - link "Quotations":
+      - /url: /quotations
+    - link "Master Data":
+      - /url: /master-data
+  - tablist "Tampilan dokumen":
+    - tab "Sales Order" [selected]
+    - tab "Delivery"
+    - tab "Customers"
+  - tabpanel "Sales Order":
+    - heading "Sales Order" [level=2]
+    - generic: Search
+    - searchbox "Search"
+    - generic "Filters & Group By ▾"
+    - option "Semua" [selected]
+    - option "Sales Order"
+    - option "Tanpa pengelompokan" [selected]
+    - option "Reference"
+    - option "Customer"
+    - option "Date"
+    - option "Status"
+    - option "Total"
+    - status: 1 dari 1 data dimuat
+    - table:
+      - rowgroup:
+        - row "Reference Customer Date Status Total":
+          - columnheader "Reference"
+          - columnheader "Customer"
+          - columnheader "Date"
+          - columnheader "Status"
+          - columnheader "Total"
+      - rowgroup:
+        - row "S00001 C01 · PT Sinar Karsa 2026-10-20 Sales Order Rp 330.000":
+          - cell "S00001":
+            - link "S00001":
+              - /url: /documents/sales/S00001?from=%2Fsales
+          - cell "C01 · PT Sinar Karsa":
+            - link "C01 · PT Sinar Karsa":
+              - /url: /documents/customer/C01?from=%2Fsales
+          - cell "2026-10-20"
+          - cell "Sales Order":
+            - generic: Sales Order
+          - cell "Rp 330.000"
+  - text: ▾ ▾
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert

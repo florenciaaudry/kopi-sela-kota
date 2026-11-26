@@ -1,0 +1,626 @@
+[
+  {
+    "id": "T-01",
+    "status": "PASS",
+    "note": "Real Owner QA login; seven apps; initial AR220000 AP300000 Cash500000 Bank10000000; On Hand480 Reserved10 Available470; 15 products, two locations.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/",
+    "at": "2026-11-18T10:46:31.735Z"
+  },
+  {
+    "id": "T-01-inventory",
+    "status": "PASS",
+    "note": "Baseline Inventory: 15 SKU, two locations, On Hand480 and Inventory Value4290000 verified from live QA browser.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/inventory",
+    "at": "2026-11-18T10:48:03.555Z"
+  },
+  {
+    "id": "T-02-denied",
+    "status": "PARTIAL",
+    "note": "Cashier direct Accounting URL shows access-denied/404; no journal visible. Reload/persistence part pending.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/accounting",
+    "at": "2026-11-18T10:49:05.967Z"
+  },
+  {
+    "id": "T-02",
+    "status": "PASS",
+    "note": "Cashier direct Accounting access denied (separate screenshot); Owner reload retains S00001 as Sales Order, total330000, baseline date2026-10-20.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/sales",
+    "at": "2026-11-18T10:50:45.270Z"
+  },
+  {
+    "id": "T-03-C06",
+    "status": "PASS",
+    "note": "Sales saved C06 through Edit/Save; COD and Credit Limit0 preserved.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/customer/C06?success=Changes%20saved.&from=%2Fmaster-data",
+    "at": "2026-11-18T10:52:41.128Z"
+  },
+  {
+    "id": "T-03",
+    "status": "PASS",
+    "note": "Sales C06 Save preserved COD/zero; C02 NET7 limit300000, unpaid/exposure220000 and remaining80000 visible.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/customer/C02?from=%2Fmaster-data",
+    "at": "2026-11-18T10:52:58.384Z"
+  },
+  {
+    "id": "T-04-exposure",
+    "status": "PASS",
+    "note": "After rejected credit confirmation, C02 exposure remains220000, remaining80000 and Sales Orders(0).",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/customer/C02?from=%2Fdocuments%2Fquotation%2FQ00001%3Ferror%3DLimit%2Bkredit%2Bterlampaui%253A%2Beksposur%2B319000.00%252C%2Blimit%2B300000.00",
+    "at": "2026-11-18T10:56:22.128Z"
+  },
+  {
+    "id": "T-04-orders",
+    "status": "PASS",
+    "note": "Rejected C02 confirmation leaves exactly one original S00001 Sales Order, total330000.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/sales",
+    "at": "2026-11-18T10:57:12.393Z"
+  },
+  {
+    "id": "T-04",
+    "status": "PASS",
+    "note": "C02 three-unit quotation rejected for exposure319000>300000; no new SO, exposure remains220000, Inventory remains480 units/value4290000.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/inventory",
+    "at": "2026-11-18T10:57:39.707Z"
+  },
+  {
+    "id": "T-05-CBW250",
+    "status": "PASS",
+    "note": "Warehouse Product detail CBW250: size250ml unit unit SalesPrice30000 StandardCost15000; baseline stock40/10/30 WH and20 CAFE.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/product/CBW-250?from=%2Finventory",
+    "at": "2026-11-18T10:58:03.004Z"
+  },
+  {
+    "id": "T-05",
+    "status": "PASS",
+    "note": "Warehouse compared CBW250/500 browser cards: sizes250/500ml, SalesPrice30000/40000, StandardCost15000/22000, unit unit, separate stocks. No data changes.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/product/CBW-500?from=%2Finventory",
+    "at": "2026-11-18T10:58:16.850Z"
+  },
+  {
+    "id": "T-06-duplicate",
+    "status": "PASS",
+    "note": "Owner New Product CBW250 submitted through browser; duplicate SKU rejected.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/master-data?error=Reference%2FSKU%20atau%20kombinasi%20Product%2FSize%20sudah%20ada%3B%20duplikasi%20ditolak",
+    "at": "2026-11-18T10:59:35.462Z"
+  },
+  {
+    "id": "T-06-price",
+    "status": "PASS",
+    "note": "Owner changed current CBW250 Sales Price to36000 via browser; original stock remains40 WH and20 CAFE.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/product/CBW-250?success=Changes%20saved.&from=%2Fmaster-data",
+    "at": "2026-11-18T11:00:40.229Z"
+  },
+  {
+    "id": "T-06",
+    "status": "PASS",
+    "note": "Duplicate SKU rejected; catalogue now36000 but original S00001 remains unit price30000, quantity10, tax30000,total330000; stock unchanged.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/sales/S00001?from=%2Fsales",
+    "at": "2026-11-18T11:00:53.269Z"
+  },
+  {
+    "id": "T-07",
+    "status": "PASS",
+    "note": "Sales changed L00001 New→Qualified through Update Stage; expected revenue300000, probability40%, weighted120000, quantity10 preserved; no order created.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/crm?success=Transaksi%20tersimpan%3A%20L00001",
+    "at": "2026-11-18T11:06:47.132Z"
+  },
+  {
+    "id": "T-08-empty",
+    "status": "PASS",
+    "note": "Lost stage without reason rejected; L00001 remains Qualified and expected revenue unchanged.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/crm?error=Alasan%20wajib%20diisi%20untuk%20tahap%20Lost.",
+    "at": "2026-11-18T11:07:28.376Z"
+  },
+  {
+    "id": "T-08",
+    "status": "PASS",
+    "note": "Lost without reason rejected; Lost with Jadwal acara berubah persisted on L00001.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/crm?success=Transaksi%20tersimpan%3A%20L00001",
+    "at": "2026-11-18T11:07:42.368Z"
+  },
+  {
+    "id": "T-09-preview",
+    "status": "PASS",
+    "note": "Quotation from L00001 prefilled C03,10CBW250. Discount5% live preview net285000 PBJT28500 total313500.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/quotations?lead=L00001",
+    "at": "2026-11-18T11:10:05.517Z"
+  },
+  {
+    "id": "T-09-order",
+    "status": "PASS",
+    "note": "Sales created Q00001 from L00001, preview5%313500, reset0%, confirmed S00002 total330000 with source links and locked snapshot; actual test date2026-11-18.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/sales/S00002?success=Action%20completed.",
+    "at": "2026-11-18T16:16:20.613Z"
+  },
+  {
+    "id": "T-09",
+    "status": "PASS",
+    "note": "Confirmed S00002 total330000 from L00001/Q00001; WH CBW250 OnHand40 Reserved20 Available20, CAFE20. Preview5%313500 separate evidence.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/product/CBW-250?from=%2Finventory",
+    "at": "2026-11-18T16:17:39.986Z"
+  },
+  {
+    "id": "T-11-stock",
+    "status": "PASS",
+    "note": "Delivery 8: WH-TBT On Hand 32, Reserved 12, Available 20; CAFE 20.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/product/CBW-250?from=%2Finventory",
+    "at": "2026-11-18T16:24:49.093Z"
+  },
+  {
+    "id": "T-11-inventory",
+    "status": "PASS",
+    "note": "Setelah Delivery 8, total stok 472 unit dan Inventory Value Rp4.170.000.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/inventory",
+    "at": "2026-11-18T16:24:57.169Z"
+  },
+  {
+    "id": "T-19-invoice",
+    "status": "PASS",
+    "note": "Dibuat melalui Create Invoice: INV00001 sumber S00002, quantity 8, net Rp240.000, PBJT Rp24.000, total/due Rp264.000.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/invoice/INV00001?from=%2Finvoicing%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BINV00001",
+    "at": "2026-11-18T16:26:19.760Z"
+  },
+  {
+    "id": "T-23-payment",
+    "status": "PASS",
+    "note": "Pembayaran Bank Rp100.000 melalui formulir dokumen berhasil; INV00001 Paid Rp100.000, Amount Due Rp164.000.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/invoicing?success=Transaksi%20tersimpan%3A%20CP00002",
+    "at": "2026-11-18T16:26:43.653Z"
+  },
+  {
+    "id": "T-23-balances",
+    "status": "PASS",
+    "note": "Sesudah pembayaran: AR Rp384.000, AP Rp300.000, Cash Rp500.000, Bank Rp10.100.000.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/",
+    "at": "2026-11-18T16:26:57.794Z"
+  },
+  {
+    "id": "T-35",
+    "status": "PASS",
+    "note": "Filter tanggal transaksi aktual 18 Nov: net240000 PBJT24000 COGS120000 margin120000 AR384000 AP300000 cash500000 bank10100000 inventory4170000. Angka PDF sama; tanggal disesuaikan waktu browser.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/reporting?metric=sales&from=2026-11-18&to=2026-11-18",
+    "at": "2026-11-18T16:27:33.017Z"
+  },
+  {
+    "id": "T-25",
+    "status": "PASS",
+    "note": "Tiga jurnal transaksi: Delivery D/K120000, Invoice D/K264000, Payment D/K100000; total D=K484000, opening terpisah.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/accounting",
+    "at": "2026-11-18T16:27:54.345Z"
+  },
+  {
+    "id": "T-36-invoice",
+    "status": "PASS",
+    "note": "Owner mengikuti sumber Reporting → INV00001; source S00002 dan Customer C03 dapat dibuka; pembayaran tetap satu Rp100.000.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/invoice/INV00001?from=%2Freporting",
+    "at": "2026-11-18T16:29:15.649Z"
+  },
+  {
+    "id": "T-11-order",
+    "status": "PASS",
+    "note": "SO S00002: Ordered10 Delivered8 Remaining2; satu DN00001. Invoice berikutnya 8 unit sudah dibuat terpisah.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/sales/S00002?from=%2Fdocuments%2Finvoice%2FINV00001%3Ffrom%3D%252Freporting",
+    "at": "2026-11-18T16:29:54.661Z"
+  },
+  {
+    "id": "T-23-exposure",
+    "status": "PASS",
+    "note": "C03 unpaid164000 + uninvoiced66000 = exposure230000; invoice tidak dihitung ganda.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/customer/C03?from=%2Fdocuments%2Fsales%2FS00002%3Ffrom%3D%252Fdocuments%252Finvoice%252FINV00001%253Ffrom%253D%25252Freporting",
+    "at": "2026-11-18T16:30:13.861Z"
+  },
+  {
+    "id": "T-36-customer",
+    "status": "PASS",
+    "note": "Drill Reporting→Invoice→SO→C03 berhasil; Back ke Sales Order sumber dan relasi invoice benar. Penolakan Cashier dibuktikan terpisah T02.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/customer/C03?from=%2Fdocuments%2Fsales%2FS00002%3Ffrom%3D%252Fdocuments%252Finvoice%252FINV00001%253Ffrom%253D%25252Freporting",
+    "at": "2026-11-18T16:30:14.074Z"
+  },
+  {
+    "id": "T-12-over",
+    "status": "PASS",
+    "note": "Sisa2: input3 diblokir validasi browser rangeOverflow=true,max2; belum mengirim transaksi. Validasi server dibuktikan suite backend terpisah.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/sales/S00002?from=%2Fdocuments%2Finvoice%2FINV00001%3Ffrom%3D%252Freporting",
+    "at": "2026-11-18T16:30:32.575Z"
+  },
+  {
+    "id": "T-12-delivery",
+    "status": "PASS",
+    "note": "Setelah penolakan3, valid2 diposting DN00002; S00002 Delivered.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/sales?success=Transaksi%20tersimpan%3A%20DN00002",
+    "at": "2026-11-18T16:31:13.911Z"
+  },
+  {
+    "id": "T-12-stock",
+    "status": "PASS",
+    "note": "Valid2 tambahan: OnHand470 Reserved10 Available460.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/",
+    "at": "2026-11-18T16:31:24.585Z"
+  },
+  {
+    "id": "T-15-order",
+    "status": "PASS",
+    "note": "Browser RFQ V01 CBW250 qty20 @15000 dikonfirmasi menjadi PO00002 Rp300000; accepted/rejected/billed0.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/purchase/PO00002?success=Action%20completed.",
+    "at": "2026-11-18T16:32:42.724Z"
+  },
+  {
+    "id": "T-16-ui-lock",
+    "status": "PARTIAL",
+    "note": "Confirmed RFQ terkunci; Edit/Confirm tidak ditampilkan, relasi tetap PO00002. Replay identity perlu bukti backend, bukan klik browser.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/rfq/RFQ00001?from=%2Fdocuments%2Fpurchase%2FPO00002%3Fsuccess%3DAction%2Bcompleted.",
+    "at": "2026-11-18T16:32:53.092Z"
+  },
+  {
+    "id": "T-18",
+    "status": "PASS",
+    "note": "Browser Receipt PO00001 accepted21 rejected0 ditolak server: melebihi sisa kuantitas20; tabel tetap accepted0/rejected0.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/purchase?error=Jumlah%20penerimaan%20melebihi%20sisa%20kuantitas%20Purchase%20Order",
+    "at": "2026-11-18T16:33:38.628Z"
+  },
+  {
+    "id": "T-17-receipt",
+    "status": "PASS",
+    "note": "PO00002 Received: ordered20 accepted16 rejected4 remaining0; PO00001 untouched. GR00002 (sequence gap after rejected attempt; not extra receipt).",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/purchase?success=Transaksi%20tersimpan%3A%20GR00002",
+    "at": "2026-11-18T16:33:53.753Z"
+  },
+  {
+    "id": "T-17-inventory",
+    "status": "PASS",
+    "note": "Receipt accepted16: OnHand496, Inventory Value Rp4.530.000. Rejected4 tidak masuk stok.",
+    "screenshot": "capture unavailable; DOM retained",
+    "url": "http://127.0.0.1:3001/inventory",
+    "at": "2026-11-18T16:34:10.039Z"
+  },
+  {
+    "id": "T-22",
+    "status": "PASS",
+    "note": "Vendor Bill qty20 ditolak server three-way match: Accepted belum ditagih16; tidak ada Bill baru.",
+    "screenshot": "capture unavailable; DOM retained",
+    "url": "http://127.0.0.1:3001/invoicing?error=Three-way%20match%3A%20quantity%20Bill%2020%20harus%20sama%20dengan%20Accepted%20belum%20ditagih%2016%3B%20selisih%20ditahan",
+    "at": "2026-11-18T16:34:53.730Z"
+  },
+  {
+    "id": "T-21-bill",
+    "status": "PASS",
+    "note": "Bill qty16 dibuat BILL00001 sumberPO2 total240000; openingAP300000 terpisah.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/invoicing?success=Transaksi%20tersimpan%3A%20BILL00001",
+    "at": "2026-11-18T16:35:17.611Z"
+  },
+  {
+    "id": "T-24-partial",
+    "status": "PASS",
+    "note": "Vendor Bill240000 dibayar100000 Bank; Amount Due140000.",
+    "screenshot": "capture unavailable; DOM retained",
+    "url": "http://127.0.0.1:3001/invoicing?success=Transaksi%20tersimpan%3A%20VP00002",
+    "at": "2026-11-18T16:36:18.530Z"
+  },
+  {
+    "id": "T-24-over",
+    "status": "PASS",
+    "note": "Percobaan140001 atas due140000 ditolak server: pembayaran melebihi saldo Vendor Bill.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/invoicing?error=Pembayaran%20Rp%C2%A0140.001%20melebihi%20saldo%20Vendor%20Bill%20BILL00001.",
+    "at": "2026-11-18T16:36:42.796Z"
+  },
+  {
+    "id": "T-27-session",
+    "status": "PASS",
+    "note": "Cashier Open Session: seed POS/00001 diaktifkan Open, opening/expected100000.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/pos?success=Transaksi%20tersimpan%3A%20POS%2F00001",
+    "at": "2026-11-18T16:37:38.142Z"
+  },
+  {
+    "id": "T-28-reason",
+    "status": "PASS",
+    "note": "Counted99000 vs Expected100000 tanpa alasan ditolak: Alasan wajib untuk selisih kas.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/pos?error=Alasan%20wajib%20untuk%20selisih%20kas",
+    "at": "2026-11-18T16:38:00.577Z"
+  },
+  {
+    "id": "T-28-pending",
+    "status": "PASS",
+    "note": "Cashier close dengan Selisih hitung: Pending Approval, expected100000 counted99000 difference-1000, belum Closed.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/pos?success=Transaksi%20tersimpan%3A%20POS%2F00001",
+    "at": "2026-11-18T16:38:16.225Z"
+  },
+  {
+    "id": "T-28-approved",
+    "status": "PASS",
+    "note": "Owner Approve&Close berhasil; bukti approval Nadia timestamp selisih-1000 alasan Selisih hitung, tombolapprovalhilang. Replay identity backend terpisah.",
+    "screenshot": "capture unavailable; DOM retained",
+    "url": "http://127.0.0.1:3001/pos?success=Transaksi%20tersimpan%3A%20POS%2F00001",
+    "at": "2026-11-18T16:39:02.879Z"
+  },
+  {
+    "id": "T-28-closed",
+    "status": "PASS",
+    "note": "POS00001 Closed setelah Owner, metadata approval tersimpan.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/pos?success=Transaksi%20tersimpan%3A%20POS%2F00001",
+    "at": "2026-11-18T16:39:13.155Z"
+  },
+  {
+    "id": "T-29-hold",
+    "status": "PASS",
+    "note": "Hold C06 duaCBW250+satuTEH250 total72600, statusOpen, expiry10min; dibuat lewat Enter karena temuan tombol klik sedang diperbaiki.",
+    "screenshot": "capture unavailable; DOM retained",
+    "url": "http://127.0.0.1:3001/pos?success=Transaksi%20tersimpan%3A%20HOLD%2F00001",
+    "at": "2026-11-18T16:42:55.938Z"
+  },
+  {
+    "id": "T-32-insufficient",
+    "status": "PASS",
+    "note": "Hold72600 dengan cash39600 bank0 ditolak server; total tender harus sama dengan total struk.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/pos?error=Total%20tender%2039600.00%20harus%20sama%20dengan%20total%20struk%2072600.00",
+    "at": "2026-11-18T16:43:26.540Z"
+  },
+  {
+    "id": "T-31-receipt",
+    "status": "PASS",
+    "note": "Hold lunas cash39600 bank33000: satu POSR00001, net66000 PBJT6600 total72600, dua baris produk, statusPaid.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/pos/receipt/POSR00001?from=%2Fpos%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BPOSR00001",
+    "at": "2026-11-18T16:44:38.753Z"
+  },
+  {
+    "id": "T-31-close",
+    "status": "PASS",
+    "note": "Mixed tender Cash39600 Bank33000: expected139600; counted139600 menutup sesiClosed tanpa selisih.",
+    "screenshot": "capture unavailable; DOM retained",
+    "url": "http://127.0.0.1:3001/pos?success=Transaksi%20tersimpan%3A%20POS%2F00001",
+    "at": "2026-11-18T16:45:53.995Z"
+  },
+  {
+    "id": "T-31-balances",
+    "status": "PASS",
+    "note": "POS mixed: Cash539600 Bank10033000 AR220000 AP300000; OnHand477 Reserved10.",
+    "screenshot": "capture unavailable; DOM retained",
+    "url": "http://127.0.0.1:3001/",
+    "at": "2026-11-18T16:46:19.856Z"
+  },
+  {
+    "id": "T-31-report",
+    "status": "PASS",
+    "note": "POS net66000 PBJT6600 COGS32000 margin34000; Inventory4258000.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/reporting",
+    "at": "2026-11-18T16:46:31.762Z"
+  },
+  {
+    "id": "Hold-click-regression",
+    "status": "PASS",
+    "note": "Setelah dialog overflow-y:auto, klik tombol Hold Order berhasil HOLD00001 tanpa Enter. Percobaan stopPropagation dibatalkan; penyebab posisi tombol di luar viewport.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/pos?success=Transaksi%20tersimpan%3A%20HOLD%2F00001",
+    "at": "2026-11-18T16:50:40.896Z"
+  },
+  {
+    "id": "T-30-oversell",
+    "status": "PASS",
+    "note": "Saat Hold2CBW aktif, penjualan19CBW ditolak server Available18; reservasi terlindungi.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/pos?error=Available%20POS%20tidak%20mencukupi",
+    "at": "2026-11-18T16:51:06.711Z"
+  },
+  {
+    "id": "T-30-cancel",
+    "status": "PASS",
+    "note": "Hold00001 Cancelled; tombol Validate/Cancel tidak lagi untuk Hold tersebut.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/pos?success=Transaksi%20tersimpan%3A%20HOLD%2F00001",
+    "at": "2026-11-18T16:51:37.518Z"
+  },
+  {
+    "id": "T-14",
+    "status": "PASS",
+    "note": "WH CBW40 Reserved10 Available30: transfer31 ditolak server, inventory tetap480/value4290000.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/inventory?error=Transfer%20melebihi%20Available%20pada%20lokasi%20sumber",
+    "at": "2026-11-19T04:04:59.788Z"
+  },
+  {
+    "id": "T-13",
+    "status": "PASS",
+    "note": "Transfer5 WH→CAFE berhasil: WH35 reserved10 available25; CAFE25/0/25; total480 value4290000.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/inventory?success=Transaksi%20tersimpan%3A%20TRF00001",
+    "at": "2026-11-19T04:05:12.608Z"
+  },
+  {
+    "id": "T-33-inspection",
+    "status": "PASS",
+    "note": "Prasyarat T19 disiapkan RPC di QA (tanpa payment); aksi browser Warehouse approve sealed2 RI00001, ReturnMove restock2 value30000, credit66000.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/return-inspection/RI00001?success=Action%20completed.",
+    "at": "2026-11-19T04:07:03.487Z"
+  },
+  {
+    "id": "T-33-credit",
+    "status": "PASS",
+    "note": "Finance PostCreditNote CN1 net60000 PBJT6000 total66000, inspectionPosted, ReturnMove2 terpisah.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/credit-note/CN00001?success=Action%20completed.&from=%2Finspections",
+    "at": "2026-11-19T04:07:40.918Z"
+  },
+  {
+    "id": "T-33-report",
+    "status": "PASS",
+    "note": "Retur sealed2: AR418000, COGS90000, Inventory4200000, cash500000 bank10000000; tanpa refund/payment.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/reporting",
+    "at": "2026-11-19T04:08:10.118Z"
+  },
+  {
+    "id": "T-34-inspection",
+    "status": "PASS",
+    "note": "Damaged2 disetujui Warehouse: ReturnMove restock0 rejected2 value0, credit66000.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/return-inspection/RI00001?success=Action%20completed.",
+    "at": "2026-11-19T04:09:21.736Z"
+  },
+  {
+    "id": "T-34-credit",
+    "status": "PASS",
+    "note": "CN1 Posted net60000 tax6000 total66000 untuk damaged2; stok tidak dikembalikan.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/credit-note/CN00001?success=Action%20completed.&from=%2Finspections",
+    "at": "2026-11-19T04:09:53.375Z"
+  },
+  {
+    "id": "T-34-over",
+    "status": "PASS",
+    "note": "Setelah CreditNote damaged2 dan replaySQL identitassama tanpa jurnalbaru, retur7 ditolak server karena tersisa6.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/inspections?error=Return%20Quantity%20melebihi%20jumlah%20terkirim%20dikurangi%20retur%2Finspeksi%20terdahulu",
+    "at": "2026-11-19T04:11:12.685Z"
+  },
+  {
+    "id": "T-34-inventory",
+    "status": "PASS",
+    "note": "Damaged2 dan penolakanretur7: stok472 InventoryValue4170000 tetap.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/inventory",
+    "at": "2026-11-19T04:11:22.324Z"
+  },
+  {
+    "id": "T-34-report",
+    "status": "PASS",
+    "note": "Retur damaged2: AR418000 COGS120000 inventory4170000 cash500000 bank10000000. Backend replay dibuktikan terpisah liveSQL, bukan klaim klik replay.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/reporting",
+    "at": "2026-11-19T04:11:38.035Z"
+  },
+  {
+    "id": "T-10-pending",
+    "status": "PASS",
+    "note": "Sales Quotation6% PendingApproval total310200; Confirm tidak ada sampai Owner menyetujui.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/quotation/Q00001?success=Changes%20saved.",
+    "at": "2026-11-19T04:12:46.227Z"
+  },
+  {
+    "id": "T-10-approved",
+    "status": "PASS",
+    "note": "Owner ApproveDiscount revision1: Approved, ConfirmSalesOrder tersedia.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/quotation/Q00001?success=Action%20completed.",
+    "at": "2026-11-19T04:13:16.470Z"
+  },
+  {
+    "id": "T-10-confirmed",
+    "status": "PASS",
+    "note": "Sales setelah approval Owner mengonfirmasi S00002 total310200, discount6% terkunci.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/documents/sales/S00002?success=Action%20completed.",
+    "at": "2026-11-19T04:13:38.379Z"
+  },
+  {
+    "id": "T-10-over",
+    "status": "PASS",
+    "note": "Discount11% diblokir native rangeOverflow max10; tidak ada draft/SO tambahan dari submit ini. Server refusal dibuktikan backend.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/quotations?new=1",
+    "at": "2026-11-19T04:14:01.097Z"
+  },
+  {
+    "id": "T-20-ui",
+    "status": "PASS",
+    "note": "Baseline S1 belumDelivery: CreateInvoice tidak menyediakan SO (Tidak ada pilihan tersedia); hanya openingAR220000. Server direct-call rejection diperiksa terpisah.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/invoicing",
+    "at": "2026-11-19T04:15:22.129Z"
+  },
+  {
+    "id": "T-26-accounting",
+    "status": "PASS",
+    "note": "Setelah replay identitas sama melalui RPC liveSQL: satuReceipt satuBill, AP540000 stok496 value4530000; jurnal Receipt GRNIcredit240000 dan BillGRNIdebit240000. Bukan klik browser replay.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/accounting",
+    "at": "2026-11-19T04:16:33.694Z"
+  },
+  {
+    "id": "T-29-click",
+    "status": "PASS",
+    "note": "BrowserklikHold C06 CBW2 TEH1 total72600; masa berlaku10min. Prasyarat sesi disiapkan RPC (OpenSession juga telah dibuktikan browser T27).",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/pos?success=Transaksi%20tersimpan%3A%20HOLD%2F00001",
+    "at": "2026-11-19T04:18:05.239Z"
+  },
+  {
+    "id": "T-29-stock",
+    "status": "PASS",
+    "note": "Hold: CAFE CBW20/2/18 dan TEH10/1/9; WH reservasiS1tetap; OnHand480 value4290000.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/inventory",
+    "at": "2026-11-19T04:18:20.814Z"
+  },
+  {
+    "id": "T-32-cash-partial",
+    "status": "PASS",
+    "note": "FixturebaruC06: cash39600 bank0 ditolak, Hold tetapOpen, belumadaPaidReceipt.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/pos?error=Total%20tender%2039600.00%20harus%20sama%20dengan%20total%20struk%2072600.00",
+    "at": "2026-11-19T04:18:51.179Z"
+  },
+  {
+    "id": "T-32-cash-paid",
+    "status": "PASS",
+    "note": "Partial39600 tidak diposting; totalCash72600 (39600+33000) berhasil satuPOSR00001 Paid. Dana/sebelumsaldoSQLterpisah.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/pos/receipt/POSR00001?from=%2Fpos%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BPOSR00001",
+    "at": "2026-11-19T04:19:44.977Z"
+  },
+  {
+    "id": "T-30-expiry-start",
+    "status": "PASS",
+    "note": "Hold baru browserklik untuk natural expiry; created server sekarang dan expires10min. Tidak memundurkan timestamp.",
+    "screenshot": "saved",
+    "url": "http://127.0.0.1:3001/pos?success=Transaksi%20tersimpan%3A%20HOLD%2F00001",
+    "at": "2026-11-19T04:21:35.967Z"
+  }
+]

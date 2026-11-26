@@ -1,0 +1,157 @@
+- alert: C03
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Documents
+  - generic: "N"
+  - generic: Nadia Prameswari
+  - generic: Owner
+  - button "Keluar"
+- main:
+  - navigation "Document navigation":
+    - link "Back to Sales Order S00002":
+      - /url: /documents/sales/S00002?from=%2Fdocuments%2Finvoice%2FINV00001%3Ffrom%3D%252Freporting
+      - generic: ←
+      - text: Sales Order S00002
+    - generic: /
+    - generic: C03
+  - paragraph: Customer
+  - heading "C03" [level=1]
+  - generic "Edit Customer"
+  - option "Perusahaan" [selected]
+  - option "Perorangan"
+  - option "COD · langsung lunas"
+  - option "NET7 · 7 hari" [selected]
+  - generic "Delete Unused Master"
+  - navigation "Related Documents":
+    - link "Sales Orders (1)":
+      - /url: "#related-0"
+    - link "Customer Invoices (1)":
+      - /url: "#related-1"
+    - link "Journal Entries (0)":
+      - /url: "#related-3"
+  - heading "Details" [level=2]
+  - term: Name
+  - definition: Koperasi Tunas Mentari
+  - term: Customer Type
+  - definition: Perusahaan
+  - term: City
+  - definition: Jakarta
+  - term: Credit Limit
+  - definition: Rp 1.000.000
+  - term: Payment Terms
+  - definition: NET7
+  - heading "Sales Orders" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Semua" [selected]
+  - option "Partial Delivery"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Status"
+  - option "Total"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Reference Status Total":
+        - columnheader "Reference"
+        - columnheader "Status"
+        - columnheader "Total"
+    - rowgroup:
+      - row "S00002 Partial Delivery Rp 330.000":
+        - cell "S00002":
+          - link "S00002":
+            - /url: /documents/sales/S00002?from=%2Fdocuments%2Fcustomer%2FC03%3Ffrom%3D%252Fdocuments%252Fsales%252FS00002%253Ffrom%253D%25252Fdocuments%25252Finvoice%25252FINV00001%25253Ffrom%25253D%2525252Freporting
+        - cell "Partial Delivery":
+          - generic: Partial Delivery
+        - cell "Rp 330.000"
+  - heading "Customer Invoices" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Total"
+  - option "Paid"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Reference Total Paid":
+        - columnheader "Reference"
+        - columnheader "Total"
+        - columnheader "Paid"
+    - rowgroup:
+      - row "INV00001 Rp 264.000 Rp 100.000":
+        - cell "INV00001":
+          - link "INV00001":
+            - /url: /documents/invoice/INV00001?from=%2Fdocuments%2Fcustomer%2FC03%3Ffrom%3D%252Fdocuments%252Fsales%252FS00002%253Ffrom%253D%25252Fdocuments%25252Finvoice%25252FINV00001%25253Ffrom%25253D%2525252Freporting
+        - cell "Rp 264.000"
+        - cell "Rp 100.000"
+  - heading "Credit Exposure" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Unpaid Invoices"
+  - option "Uninvoiced Sales Commitments"
+  - option "Total Exposure"
+  - option "Credit Limit"
+  - option "Remaining Credit"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Unpaid Invoices Uninvoiced Sales Commitments Total Exposure Credit Limit Remaining Credit":
+        - columnheader "Unpaid Invoices"
+        - columnheader "Uninvoiced Sales Commitments"
+        - columnheader "Total Exposure"
+        - columnheader "Credit Limit"
+        - columnheader "Remaining Credit"
+    - rowgroup:
+      - row "Rp 164.000 Rp 66.000 Rp 230.000 Rp 1.000.000 Rp 770.000":
+        - cell "Rp 164.000"
+        - cell "Rp 66.000"
+        - cell "Rp 230.000"
+        - cell "Rp 1.000.000"
+        - cell "Rp 770.000"
+  - heading "Journal Entries" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Semua" [selected]
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Date"
+  - option "Memo"
+  - option "Status"
+  - status: 0 dari 0 data dimuat
+  - paragraph: Belum ada data.
+  - heading "Audit / History" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "User"
+  - option "Action"
+  - option "Date & Time (WIB)"
+  - status: 0 dari 0 data dimuat
+  - paragraph: Belum ada data.
+  - heading "Log Notes" [level=2]
+  - paragraph: Catatan internal tersimpan bersama dokumen dan identitas penulis.
+  - paragraph: Belum ada catatan.
+  - generic: New Log Note
+  - textbox "New Log Note":
+    - /placeholder: Tulis catatan terkait dokumen ini…
+  - button "Log Note"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)

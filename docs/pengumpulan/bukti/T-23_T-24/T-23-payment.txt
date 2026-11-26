@@ -1,0 +1,94 @@
+- alert
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Invoicing
+  - generic: D
+  - generic: Dewi Larasati
+  - generic: Finance
+  - button "Keluar"
+- main:
+  - heading "Invoicing" [level=1]
+  - paragraph: Terbitkan tagihan dan catat pembayaran sesuai dokumen asal.
+  - generic: Data tersimpan online
+  - status: "Transaksi tersimpan: CP00002"
+  - navigation "Workflow Links":
+    - link "Master Data":
+      - /url: /master-data
+    - link "Return Inspections":
+      - /url: /inspections
+  - generic "Aksi dokumen":
+    - button "+ Create Invoice"
+    - button "Register Payment"
+    - button "Create Vendor Bill"
+    - button "Register Vendor Payment"
+  - tablist "Tampilan dokumen":
+    - tab "Customer Invoices" [selected]
+    - tab "Vendor Bills"
+    - tab "Payments"
+  - tabpanel "Customer Invoices":
+    - heading "Customer Invoices" [level=2]
+    - generic: Search
+    - searchbox "Search"
+    - generic "Filters & Group By ▾"
+    - option "Tanpa pengelompokan" [selected]
+    - option "Invoice"
+    - option "Customer"
+    - option "Source Document"
+    - option "Due Date"
+    - option "Total"
+    - option "Paid"
+    - option "Credited"
+    - option "Amount Due"
+    - status: 2 dari 2 data dimuat
+    - table:
+      - rowgroup:
+        - row "Invoice Customer Source Document Due Date Total Paid Credited Amount Due":
+          - columnheader "Invoice"
+          - columnheader "Customer"
+          - columnheader "Source Document"
+          - columnheader "Due Date"
+          - columnheader "Total"
+          - columnheader "Paid"
+          - columnheader "Credited"
+          - columnheader "Amount Due"
+      - rowgroup:
+        - row "OPEN-AR-C02 C02 — 2026-10-19 Rp 220.000 Rp 0 Rp 0 Rp 220.000":
+          - cell "OPEN-AR-C02":
+            - link "OPEN-AR-C02":
+              - /url: /documents/invoice/OPEN-AR-C02?from=%2Finvoicing%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BCP00002
+          - cell "C02":
+            - link "C02":
+              - /url: /documents/customer/C02?from=%2Finvoicing%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BCP00002
+          - cell "—"
+          - cell "2026-10-19"
+          - cell "Rp 220.000"
+          - cell "Rp 0"
+          - cell "Rp 0"
+          - cell "Rp 220.000"
+        - row "INV00001 C03 S00002 2026-11-25 Rp 264.000 Rp 100.000 Rp 0 Rp 164.000":
+          - cell "INV00001":
+            - link "INV00001":
+              - /url: /documents/invoice/INV00001?from=%2Finvoicing%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BCP00002
+          - cell "C03":
+            - link "C03":
+              - /url: /documents/customer/C03?from=%2Finvoicing%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BCP00002
+          - cell "S00002"
+          - cell "2026-11-25"
+          - cell "Rp 264.000"
+          - cell "Rp 100.000"
+          - cell "Rp 0"
+          - cell "Rp 164.000"
+  - text: ▾ ▾
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)

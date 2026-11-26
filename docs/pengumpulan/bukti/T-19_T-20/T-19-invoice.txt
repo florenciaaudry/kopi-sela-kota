@@ -1,0 +1,115 @@
+- alert
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Documents
+  - generic: D
+  - generic: Dewi Larasati
+  - generic: Finance
+  - button "Keluar"
+- main:
+  - navigation "Document navigation":
+    - link "Back to Invoicing":
+      - /url: /invoicing?success=Transaksi+tersimpan%3A+INV00001
+      - generic: ←
+      - text: Invoicing
+    - generic: /
+    - generic: INV00001
+  - paragraph: Customer Invoice
+  - heading "INV00001" [level=1]
+  - generic: Posted
+  - generic "Register Payment"
+  - option "Bank" [selected]
+  - option "Cash"
+  - term: Customer
+  - definition:
+    - link "C03 · Koperasi Tunas Mentari":
+      - /url: /documents/customer/C03?from=%2Fdocuments%2Finvoice%2FINV00001%3Ffrom%3D%252Finvoicing%253Fsuccess%253DTransaksi%252Btersimpan%25253A%252BINV00001
+  - term: Source Document
+  - definition: S00002
+  - term: Invoice Date
+  - definition: 2026-11-18
+  - term: Due Date
+  - definition: 2026-11-25
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "SKU"
+  - option "Quantity"
+  - option "Unit Price"
+  - option "Discount (%)"
+  - option "Untaxed Amount"
+  - option "PBJT"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "SKU Quantity Unit Price Discount (%) Untaxed Amount PBJT":
+        - columnheader "SKU"
+        - columnheader "Quantity"
+        - columnheader "Unit Price"
+        - columnheader "Discount (%)"
+        - columnheader "Untaxed Amount"
+        - columnheader "PBJT"
+    - rowgroup:
+      - row "CBW-250 8 Rp 30.000 0 Rp 240.000 Rp 24.000":
+        - cell "CBW-250":
+          - link "CBW-250":
+            - /url: /documents/product/CBW-250?from=%2Fdocuments%2Finvoice%2FINV00001%3Ffrom%3D%252Finvoicing%253Fsuccess%253DTransaksi%252Btersimpan%25253A%252BINV00001
+        - cell "8"
+        - cell "Rp 30.000"
+        - cell "0"
+        - cell "Rp 240.000"
+        - cell "Rp 24.000"
+  - term: Untaxed Amount
+  - definition: Rp 240.000
+  - term: PBJT
+  - definition: Rp 24.000
+  - term: Total
+  - definition: Rp 264.000
+  - term: Paid
+  - definition: Rp 0
+  - term: Credit Notes
+  - definition: Rp 0
+  - term: Amount Due
+  - definition: Rp 264.000
+  - heading "Payments" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Amount"
+  - option "Payment Journal"
+  - option "Date & Time (WIB)"
+  - status: 0 dari 0 data dimuat
+  - paragraph: Belum ada data.
+  - heading "Credit Notes" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Total"
+  - option "Date & Time (WIB)"
+  - status: 0 dari 0 data dimuat
+  - paragraph: Belum ada data.
+  - heading "Log Notes" [level=2]
+  - paragraph: Catatan internal tersimpan bersama dokumen dan identitas penulis.
+  - paragraph: Belum ada catatan.
+  - generic: New Log Note
+  - textbox "New Log Note":
+    - /placeholder: Tulis catatan terkait dokumen ini…
+  - button "Log Note"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)

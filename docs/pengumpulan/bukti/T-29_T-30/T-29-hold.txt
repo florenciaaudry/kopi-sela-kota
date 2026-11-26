@@ -1,0 +1,80 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Point of Sale
+  - generic: M
+  - generic: Maya Kusuma
+  - generic: Cashier
+  - button "Keluar"
+- main:
+  - heading "Point of Sale" [level=1]
+  - paragraph: Buka sesi, layani pelanggan, lalu cocokkan kas saat tutup.
+  - generic: Data tersimpan online
+  - status: "Transaksi tersimpan: HOLD/00001"
+  - region "Panduan tugas POS": Saat tutup sesi, masukkan hasil hitung kas dan jelaskan setiap selisih. Jika perlu persetujuan Owner, sesi tetap berstatus menunggu sampai keputusan tercatat.
+  - generic "Aksi dokumen":
+    - button "+ New POS Order"
+    - button "Hold Order"
+    - button "Validate Payment"
+    - button "Cancel Hold"
+    - button "Expire Holds"
+    - button "Close Session POS/00001"
+  - tablist "Tampilan dokumen":
+    - tab "POS Sessions"
+    - tab "Orders on Hold" [active] [selected]
+    - tab "Receipts"
+  - text: ▾
+  - tabpanel "Orders on Hold":
+    - heading "Orders on Hold" [level=2]
+    - generic: Search
+    - searchbox "Search"
+    - generic "Filters & Group By ▾"
+    - option "Semua" [selected]
+    - option "Open"
+    - option "Tanpa pengelompokan" [selected]
+    - option "Order on Hold"
+    - option "Customer"
+    - option "Session"
+    - option "Status"
+    - option "Expires On"
+    - option "Order Lines"
+    - option "Total"
+    - status: 1 dari 1 data dimuat
+    - table:
+      - rowgroup:
+        - row "Order on Hold Customer Session Status Expires On Order Lines Total":
+          - columnheader "Order on Hold"
+          - columnheader "Customer"
+          - columnheader "Session"
+          - columnheader "Status"
+          - columnheader "Expires On"
+          - columnheader "Order Lines"
+          - columnheader "Total"
+      - rowgroup:
+        - row "HOLD/00001 Pelanggan Tunai POS/00001 Open 18/11/2026, 23.51.48 WIB CBW-250 × 2 · TEH-250 × 1 Rp 72.600":
+          - cell "HOLD/00001":
+            - link "HOLD/00001":
+              - /url: /documents/hold/HOLD~00001?from=%2Fpos%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BHOLD%252F00001
+          - cell "Pelanggan Tunai"
+          - cell "POS/00001":
+            - link "POS/00001":
+              - /url: /documents/session/POS~00001?from=%2Fpos%3Fsuccess%3DTransaksi%2Btersimpan%253A%2BHOLD%252F00001
+          - cell "Open":
+            - generic: Open
+          - cell "18/11/2026, 23.51.48 WIB"
+          - cell "CBW-250 × 2 · TEH-250 × 1"
+          - cell "Rp 72.600"
+  - text: ▾
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert: Point of Sale

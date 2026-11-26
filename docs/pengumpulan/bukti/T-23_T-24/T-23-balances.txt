@@ -1,0 +1,63 @@
+- alert
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard" [active]:
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Dashboard
+  - generic: D
+  - generic: Dewi Larasati
+  - generic: Finance
+  - button "Keluar"
+- main:
+  - heading "Dashboard" [level=1]
+  - paragraph: Pilih aplikasi untuk mulai bekerja.
+  - generic: 2 apps available
+  - region "Applications":
+    - heading "Applications" [level=2]
+    - generic: Cari aplikasi
+    - searchbox "Cari aplikasi"
+    - generic "Filter by group"
+    - link "Accounting Jurnal transaksi dan saldo keuangan.":
+      - /url: /accounting
+      - generic: ↗
+      - heading "Accounting" [level=3]
+      - paragraph: Jurnal transaksi dan saldo keuangan.
+    - link "Invoicing Tagihan pelanggan, pemasok, dan pelunasannya.":
+      - /url: /invoicing
+      - generic: ↗
+      - heading "Invoicing" [level=3]
+      - paragraph: Tagihan pelanggan, pemasok, dan pelunasannya.
+  - region "Financial Summary":
+    - heading "Financial Summary" [level=2]
+    - paragraph: Saldo dari transaksi yang sudah dibukukan.
+    - link "Lihat Reporting":
+      - /url: /reporting
+      - text: Lihat Reporting ↗
+    - article:
+      - generic: Accounts Receivable
+      - strong: Rp 384.000
+      - paragraph: Tagihan pelanggan yang belum lunas
+    - article:
+      - generic: Accounts Payable
+      - strong: Rp 300.000
+      - paragraph: Tagihan pemasok yang belum lunas
+    - article:
+      - generic: Cash
+      - strong: Rp 500.000
+      - paragraph: Saldo kas yang tercatat
+    - article:
+      - generic: Bank
+      - strong: Rp 10.100.000
+      - paragraph: Saldo bank yang tercatat
+  - generic "Business flow guide"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)

@@ -8,7 +8,7 @@
 - Vercel sebagai target deployment.
 - Seluruh perhitungan uang memakai Rupiah integer/NUMERIC, PBJT 10% setelah diskon, pembulatan half-up per baris. Waktu bisnis ditampilkan WIB.
 
-UI login, shell peran, dan Inventory terhubung-query database telah dibuat. Jika Supabase belum dikonfigurasi pada development, aplikasi membuka mode demo eksplisit dengan fixture di localStorage. Mode demo hanya untuk mencoba layar dan logika dasar: tidak mengautentikasi user dan tidak mengirim transaksi ke Supabase. Modul transaksi produksi belum terhubung.
+Web menggunakan Supabase Auth dan PostgreSQL untuk transaksi. Sales, Purchase, Inventory, Accounting dan POS memiliki aksi server serta RPC dengan validasi. Mode demo lokal tanpa Supabase menggunakan localStorage dan diberi label; mode itu bukan data bersama.
 
 ## Batas data
 
@@ -21,7 +21,7 @@ UI login, shell peran, dan Inventory terhubung-query database telah dibuat. Jika
 - **POS**: konfigurasi, sesi, order/hold, reservasi berwaktu, tender, receipt, dan penutupan kas.
 - **Kontrol bersama**: persetujuan diskon/selisih, audit event, idempotency key, serta tautan dokumen asal/lanjutan.
 
-Migrasi pondasi saat ini menerapkan RLS dan akses baca per role. Perubahan data dari browser sengaja ditolak sampai fungsi transaksi/RPC yang memeriksa role, stok/kredit, idempotency, serta menulis audit dalam transaksi yang sama tersedia. Tidak ada service-role key di client.
+Akses dibatasi oleh RLS dan pemeriksaan role pada aksi server/RPC. Fungsi transaksi memeriksa status, stok/kredit dan idempotency sebelum menulis dokumen, stock moves, jurnal serta audit. Key admin opsional hanya digunakan server untuk pengelolaan pengguna, tidak dikirim ke client.
 
 Skrip `npm run supabase:prepare` membentuk `supabase/setup.sql` dari file migrasi dan seed sumber, serta menyimpan Project URL/publishable key lokal ke `.env.local`. Bundle ini hanya untuk sekali eksekusi pada project development kosong; tidak menggantikan pemeriksaan database.
 
@@ -38,3 +38,40 @@ Skrip `npm run supabase:prepare` membentuk `supabase/setup.sql` dari file migras
 ## Transaksi yang wajib atomik
 
 Konfirmasi SO dan reservasi; validasi delivery/receipt dan journal; posting invoice/bill dan update saldo; payment allocation; finalisasi POS (tender penuh, receipt, stock move, journal); retur/credit note; dan penutupan sesi. Setiap aksi sensitif memeriksa role di server/database, status terkunci, ketersediaan, limit, serta idempotency key dalam transaksi yang sama.
+
+## Diagram aplikasi
+
+```mermaid
+flowchart LR
+  User[Browser pengguna] --> Web[Next.js App Router]
+  Web --> Auth[Supabase Auth]
+  Web --> Actions[Server Actions dan validasi role]
+  Actions --> RPC[PostgreSQL RPC / RLS]
+  RPC --> Docs[Dokumen dan stock moves]
+  RPC --> Finance[Journal Entries dan allocations]
+  RPC --> Audit[Audit Trail]
+```
+
+## Relasi data bisnis
+
+Diagram ini menunjukkan hubungan konseptual antar dokumen; nama label bukan daftar nama tabel fisik.
+
+```mermaid
+flowchart TD
+  Customer --> Quotation --> SO[Sales Order] --> Delivery --> Invoice[Customer Invoice] --> CP[Customer Payment]
+  Vendor --> RFQ --> PO[Purchase Order] --> Receipt --> Bill[Vendor Bill] --> VP[Vendor Payment]
+  Delivery --> Stock[Stock per SKU dan Location]
+  Receipt --> Stock
+  Session[POS Session] --> Hold[Order on Hold] --> POS[POS Receipt]
+  POS --> Stock
+  Invoice --> Inspection[Return Inspection] --> CN[Credit Note]
+  Inspection --> Stock
+  Invoice --> Journal[Journal Entries]
+  Bill --> Journal
+  CP --> Journal
+  VP --> Journal
+  POS --> Journal
+  CN --> Journal
+```
+
+Status: diagram diperbarui 26 November 2026 dari struktur aplikasi rilis 46022cb. Diagram tidak menggantikan bukti kelulusan pengujian.

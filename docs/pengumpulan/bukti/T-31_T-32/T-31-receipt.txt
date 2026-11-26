@@ -1,0 +1,94 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Point of Sale
+    - generic: /
+    - generic: Receipt
+  - generic: M
+  - generic: Maya Kusuma
+  - generic: Cashier
+  - button "Keluar"
+- main:
+  - navigation:
+    - link "Back to Point of Sale":
+      - /url: /pos?success=Transaksi+tersimpan%3A+POSR00001
+      - generic: ←
+      - text: Point of Sale
+    - generic: /
+    - generic: POSR00001
+  - button "Print Receipt / PDF"
+  - navigation "Related Documents":
+    - link "POS Session · POS/00001":
+      - /url: /documents/session/POS~00001?from=%2Fpos%2Freceipt%2FPOSR00001%3Ffrom%3D%252Fpos%253Fsuccess%253DTransaksi%252Btersimpan%25253A%252BPOSR00001
+    - link "Customer · C06":
+      - /url: /documents/customer/C06?from=%2Fpos%2Freceipt%2FPOSR00001%3Ffrom%3D%252Fpos%253Fsuccess%253DTransaksi%252Btersimpan%25253A%252BPOSR00001
+    - link "Order on Hold · HOLD/00001":
+      - /url: /documents/hold/HOLD~00001?from=%2Fpos%2Freceipt%2FPOSR00001%3Ffrom%3D%252Fpos%253Fsuccess%253DTransaksi%252Btersimpan%25253A%252BPOSR00001
+  - article:
+    - paragraph: SALES RECEIPT
+    - heading "Kopi Sela Kota" [level=1]
+    - paragraph: Tebet, Jakarta
+    - generic: Paid
+    - term: Reference
+    - definition: POSR00001
+    - term: Date & Time
+    - definition: 18/11/2026, 23.43.28 WIB
+    - term: POS Session
+    - definition: POS/00001
+    - term: Customer
+    - definition: C06 · Pelanggan Tunai
+    - term: Order on Hold
+    - definition: HOLD/00001
+    - table:
+      - rowgroup:
+        - row "Product Qty Unit Price Subtotal PBJT":
+          - columnheader "Product"
+          - columnheader "Qty"
+          - columnheader "Unit Price"
+          - columnheader "Subtotal"
+          - columnheader "PBJT"
+      - rowgroup:
+        - row "CBW-250 · Cold brew botolan 2 Rp 30.000 Rp 60.000 Rp 6.000":
+          - cell "CBW-250 · Cold brew botolan"
+          - cell "2"
+          - cell "Rp 30.000"
+          - cell "Rp 60.000"
+          - cell "Rp 6.000"
+        - row "TEH-250 · Teh manis botolan 1 Rp 6.000 Rp 6.000 Rp 600":
+          - cell "TEH-250 · Teh manis botolan"
+          - cell "1"
+          - cell "Rp 6.000"
+          - cell "Rp 6.000"
+          - cell "Rp 600"
+    - term: Subtotal
+    - definition: Rp 66.000
+    - term: PBJT 10%
+    - definition: Rp 6.600
+    - term: Total
+    - definition: Rp 72.600
+    - heading "Payments" [level=2]
+    - term: Bank
+    - definition: Rp 33.000
+    - term: Cash
+    - definition: Rp 39.600
+    - paragraph: Terima kasih. Struk ini adalah bukti penjualan POS yang telah dibukukan.
+  - heading "Log Notes" [level=2]
+  - paragraph: Catatan internal tersimpan bersama dokumen dan identitas penulis.
+  - paragraph: Belum ada catatan.
+  - generic: New Log Note
+  - textbox "New Log Note":
+    - /placeholder: Tulis catatan terkait dokumen ini…
+  - button "Log Note"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert: Kopi Sela Kota

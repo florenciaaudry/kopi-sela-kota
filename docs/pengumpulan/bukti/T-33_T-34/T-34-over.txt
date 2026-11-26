@@ -1,0 +1,119 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Return Inspections
+  - generic: F
+  - generic: Fajar Pratama
+  - generic: Warehouse
+  - button "Keluar"
+- main:
+  - navigation:
+    - link "← Returns & Credit Notes":
+      - /url: /returns
+  - heading "Return Inspections" [level=1]
+  - paragraph: Warehouse memeriksa barang dan menerima stok yang layak. Finance mem-posting Credit Note berdasarkan inspeksi itu.
+  - alert: Return Quantity melebihi jumlah terkirim dikurangi retur/inspeksi terdahulu
+  - heading "New Inspection" [level=2]
+  - generic: Original Invoice / Product
+  - combobox "Original Invoice / Product":
+    - option "INV00001 · CBW-250 · Cold brew botolan · dapat diretur 6" [selected]
+  - generic: Return Quantity
+  - spinbutton "Return Quantity": "1"
+  - generic: Inspection Condition
+  - combobox "Inspection Condition":
+    - option "Sealed · lolos inspeksi, kembali ke stok jual" [selected]
+    - option "Damaged / opened · tidak kembali ke stok jual"
+  - button "Approve Inspection & Return Move"
+  - heading "Inspections" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Semua" [selected]
+  - option "Posted"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Original Invoice"
+  - option "Product"
+  - option "Return Quantity"
+  - option "Condition"
+  - option "Status"
+  - option "Credit Value"
+  - option "Inspected By"
+  - option "Credit Note"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Reference Original Invoice Product Return Quantity Condition Status Credit Value Inspected By Credit Note":
+        - columnheader "Reference"
+        - columnheader "Original Invoice"
+        - columnheader "Product"
+        - columnheader "Return Quantity"
+        - columnheader "Condition"
+        - columnheader "Status"
+        - columnheader "Credit Value"
+        - columnheader "Inspected By"
+        - columnheader "Credit Note"
+    - rowgroup:
+      - row "RI00001 INV00001 CBW-250 2 damaged Posted Rp 66.000 Fajar Pratama CN00001":
+        - cell "RI00001":
+          - link "RI00001":
+            - /url: /documents/return-inspection/RI00001?from=%2Finspections%3Ferror%3DReturn%2BQuantity%2Bmelebihi%2Bjumlah%2Bterkirim%2Bdikurangi%2Bretur%252Finspeksi%2Bterdahulu
+        - cell "INV00001"
+        - cell "CBW-250":
+          - link "CBW-250":
+            - /url: /documents/product/CBW-250?from=%2Finspections%3Ferror%3DReturn%2BQuantity%2Bmelebihi%2Bjumlah%2Bterkirim%2Bdikurangi%2Bretur%252Finspeksi%2Bterdahulu
+        - cell "2"
+        - cell "damaged"
+        - cell "Posted":
+          - generic: Posted
+        - cell "Rp 66.000"
+        - cell "Fajar Pratama"
+        - cell "CN00001"
+  - heading "Return Stock Moves" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Inspection"
+  - option "Product"
+  - option "Restocked Quantity"
+  - option "Rejected Quantity"
+  - option "Stock Value"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Reference Inspection Product Restocked Quantity Rejected Quantity Stock Value":
+        - columnheader "Reference"
+        - columnheader "Inspection"
+        - columnheader "Product"
+        - columnheader "Restocked Quantity"
+        - columnheader "Rejected Quantity"
+        - columnheader "Stock Value"
+    - rowgroup:
+      - row "RM-RI00001 RI00001 CBW-250 0 2 Rp 0":
+        - cell "RM-RI00001":
+          - link "RM-RI00001":
+            - /url: /documents/return-move/RM-RI00001?from=%2Finspections%3Ferror%3DReturn%2BQuantity%2Bmelebihi%2Bjumlah%2Bterkirim%2Bdikurangi%2Bretur%252Finspeksi%2Bterdahulu
+        - cell "RI00001":
+          - link "RI00001":
+            - /url: /documents/return-inspection/RI00001?from=%2Finspections%3Ferror%3DReturn%2BQuantity%2Bmelebihi%2Bjumlah%2Bterkirim%2Bdikurangi%2Bretur%252Finspeksi%2Bterdahulu
+        - cell "CBW-250":
+          - link "CBW-250":
+            - /url: /documents/product/CBW-250?from=%2Finspections%3Ferror%3DReturn%2BQuantity%2Bmelebihi%2Bjumlah%2Bterkirim%2Bdikurangi%2Bretur%252Finspeksi%2Bterdahulu
+        - cell "0"
+        - cell "2"
+        - cell "Rp 0"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert
