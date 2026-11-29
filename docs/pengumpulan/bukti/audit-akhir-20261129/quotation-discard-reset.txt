@@ -1,0 +1,113 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - generic: Owner
+  - button "Keluar"
+- status: QA · Khusus latihan. Transaksi tersimpan di database uji dan tidak mengubah data presentasi.
+- main:
+  - navigation "Document navigation":
+    - link "Back to Sales":
+      - /url: /sales
+      - generic: ←
+      - text: Sales
+    - generic: /
+    - generic: Quotations
+  - heading "Quotations" [level=1]
+  - paragraph: Buka dokumen dari daftar atau buat dokumen baru.
+  - link "New Quotation":
+    - /url: /quotations?new=1
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Semua" [selected]
+  - option "Confirmed"
+  - option "Quotation"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Customer"
+  - option "Status"
+  - option "Total"
+  - option "Revision"
+  - status: 7 dari 7 data dimuat
+  - table:
+    - rowgroup:
+      - row "Reference Customer Status Total Revision":
+        - columnheader "Reference"
+        - columnheader "Customer"
+        - columnheader "Status"
+        - columnheader "Total"
+        - columnheader "Revision"
+    - rowgroup:
+      - row "Q00007 C03 Confirmed Rp 31.020 1":
+        - cell "Q00007":
+          - link "Q00007":
+            - /url: /documents/quotation/Q00007?from=%2Fquotations
+        - cell "C03"
+        - cell "Confirmed":
+          - generic: Confirmed
+        - cell "Rp 31.020"
+        - cell "1"
+      - row "Q00006 C05 Quotation Rp 33.000 1":
+        - cell "Q00006":
+          - link "Q00006":
+            - /url: /documents/quotation/Q00006?from=%2Fquotations
+        - cell "C05"
+        - cell "Quotation":
+          - generic: Quotation
+        - cell "Rp 33.000"
+        - cell "1"
+      - row "Q00005 C03 Confirmed Rp 31.020 1":
+        - cell "Q00005":
+          - link "Q00005":
+            - /url: /documents/quotation/Q00005?from=%2Fquotations
+        - cell "C03"
+        - cell "Confirmed":
+          - generic: Confirmed
+        - cell "Rp 31.020"
+        - cell "1"
+      - row "Q00004 C05 Confirmed Rp 33.000 1":
+        - cell "Q00004":
+          - link "Q00004":
+            - /url: /documents/quotation/Q00004?from=%2Fquotations
+        - cell "C05"
+        - cell "Confirmed":
+          - generic: Confirmed
+        - cell "Rp 33.000"
+        - cell "1"
+      - row "Q00003 C03 Confirmed Rp 31.020 1":
+        - cell "Q00003":
+          - link "Q00003":
+            - /url: /documents/quotation/Q00003?from=%2Fquotations
+        - cell "C03"
+        - cell "Confirmed":
+          - generic: Confirmed
+        - cell "Rp 31.020"
+        - cell "1"
+      - row "Q00002 C05 Confirmed Rp 33.000 1":
+        - cell "Q00002":
+          - link "Q00002":
+            - /url: /documents/quotation/Q00002?from=%2Fquotations
+        - cell "C05"
+        - cell "Confirmed":
+          - generic: Confirmed
+        - cell "Rp 33.000"
+        - cell "1"
+      - row "Q00001 C01 Confirmed Rp 33.000 1":
+        - cell "Q00001":
+          - link "Q00001":
+            - /url: /documents/quotation/Q00001?from=%2Fquotations
+        - cell "C01"
+        - cell "Confirmed":
+          - generic: Confirmed
+        - cell "Rp 33.000"
+        - cell "1"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert: Quotations | Kopi Sela Kota

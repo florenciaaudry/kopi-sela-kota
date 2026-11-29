@@ -1,0 +1,141 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Sales
+  - generic: "N"
+  - generic: Nadia Prameswari
+  - generic: Owner
+  - button "Keluar"
+- status: QA · Khusus latihan. Transaksi tersimpan di database uji dan tidak mengubah data presentasi.
+- main:
+  - heading "Sales" [level=1]
+  - paragraph: Pantau pesanan pelanggan, lalu catat pengirimannya.
+  - generic: Data tersimpan online
+  - link "New Quotation":
+    - /url: /quotations?new=1
+  - navigation "Workflow Links":
+    - link "Quotations":
+      - /url: /quotations
+    - link "Master Data":
+      - /url: /master-data
+  - generic "Aksi dokumen":
+    - button "+ Validate Delivery"
+  - tablist "Tampilan dokumen":
+    - tab "Sales Order" [selected]
+    - tab "Delivery"
+    - tab "Customers"
+  - tabpanel "Sales Order":
+    - heading "Sales Order" [level=2]
+    - generic: Search
+    - searchbox "Search"
+    - generic "Filters & Group By ▾"
+    - option "Semua" [selected]
+    - option "Invoiced"
+    - option "Sales Order"
+    - option "Tanpa pengelompokan" [selected]
+    - option "Reference"
+    - option "Customer"
+    - option "Date"
+    - option "Status"
+    - option "Total"
+    - status: 7 dari 7 data dimuat
+    - table:
+      - rowgroup:
+        - row "Reference Customer Date Status Total":
+          - columnheader "Reference"
+          - columnheader "Customer"
+          - columnheader "Date"
+          - columnheader "Status"
+          - columnheader "Total"
+      - rowgroup:
+        - row "S00007 C03 · Koperasi Tunas Mentari 2026-11-20 Sales Order Rp 31.020":
+          - cell "S00007":
+            - link "S00007":
+              - /url: /documents/sales/S00007?from=%2Fsales
+          - cell "C03 · Koperasi Tunas Mentari":
+            - link "C03 · Koperasi Tunas Mentari":
+              - /url: /documents/customer/C03?from=%2Fsales
+          - cell "2026-11-20"
+          - cell "Sales Order":
+            - generic: Sales Order
+          - cell "Rp 31.020"
+        - row "S00006 C03 · Koperasi Tunas Mentari 2026-11-20 Invoiced Rp 31.020":
+          - cell "S00006":
+            - link "S00006":
+              - /url: /documents/sales/S00006?from=%2Fsales
+          - cell "C03 · Koperasi Tunas Mentari":
+            - link "C03 · Koperasi Tunas Mentari":
+              - /url: /documents/customer/C03?from=%2Fsales
+          - cell "2026-11-20"
+          - cell "Invoiced":
+            - generic: Invoiced
+          - cell "Rp 31.020"
+        - row "S00005 C05 · Yayasan Cendekia Kota 2026-11-20 Invoiced Rp 33.000":
+          - cell "S00005":
+            - link "S00005":
+              - /url: /documents/sales/S00005?from=%2Fsales
+          - cell "C05 · Yayasan Cendekia Kota":
+            - link "C05 · Yayasan Cendekia Kota":
+              - /url: /documents/customer/C05?from=%2Fsales
+          - cell "2026-11-20"
+          - cell "Invoiced":
+            - generic: Invoiced
+          - cell "Rp 33.000"
+        - row "S00004 C03 · Koperasi Tunas Mentari 2026-11-20 Sales Order Rp 31.020":
+          - cell "S00004":
+            - link "S00004":
+              - /url: /documents/sales/S00004?from=%2Fsales
+          - cell "C03 · Koperasi Tunas Mentari":
+            - link "C03 · Koperasi Tunas Mentari":
+              - /url: /documents/customer/C03?from=%2Fsales
+          - cell "2026-11-20"
+          - cell "Sales Order":
+            - generic: Sales Order
+          - cell "Rp 31.020"
+        - row "S00003 C05 · Yayasan Cendekia Kota 2026-11-19 Invoiced Rp 33.000":
+          - cell "S00003":
+            - link "S00003":
+              - /url: /documents/sales/S00003?from=%2Fsales
+          - cell "C05 · Yayasan Cendekia Kota":
+            - link "C05 · Yayasan Cendekia Kota":
+              - /url: /documents/customer/C05?from=%2Fsales
+          - cell "2026-11-19"
+          - cell "Invoiced":
+            - generic: Invoiced
+          - cell "Rp 33.000"
+        - row "S00002 C01 · PT Sinar Karsa 2026-11-19 Invoiced Rp 33.000":
+          - cell "S00002":
+            - link "S00002":
+              - /url: /documents/sales/S00002?from=%2Fsales
+          - cell "C01 · PT Sinar Karsa":
+            - link "C01 · PT Sinar Karsa":
+              - /url: /documents/customer/C01?from=%2Fsales
+          - cell "2026-11-19"
+          - cell "Invoiced":
+            - generic: Invoiced
+          - cell "Rp 33.000"
+        - row "S00001 C01 · PT Sinar Karsa 2026-10-20 Sales Order Rp 330.000":
+          - cell "S00001":
+            - link "S00001":
+              - /url: /documents/sales/S00001?from=%2Fsales
+          - cell "C01 · PT Sinar Karsa":
+            - link "C01 · PT Sinar Karsa":
+              - /url: /documents/customer/C01?from=%2Fsales
+          - cell "2026-10-20"
+          - cell "Sales Order":
+            - generic: Sales Order
+          - cell "Rp 330.000"
+  - text: ▾ ▾
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert: Kopi Sela Kota | ERP

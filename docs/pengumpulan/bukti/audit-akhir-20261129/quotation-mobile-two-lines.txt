@@ -1,0 +1,117 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - generic: Owner
+  - button "Keluar"
+- status: QA · Khusus latihan. Transaksi tersimpan di database uji dan tidak mengubah data presentasi.
+- main:
+  - navigation "Document navigation":
+    - link "Back to Quotations":
+      - /url: /quotations
+      - generic: ←
+      - text: Quotations
+    - generic: /
+    - generic: New Quotation
+  - heading "New Quotation" [level=1]
+  - paragraph: Isi detail, lalu pilih Save untuk menyimpan draft.
+  - generic "Editing actions":
+    - button "Save"
+    - button "Discard"
+  - generic: Customer
+  - combobox "Customer":
+    - option "Pilih Customer…" [selected]
+    - option "C01 · PT Sinar Karsa"
+    - option "C02 · CV Bina Citra"
+    - option "C03 · Koperasi Tunas Mentari"
+    - option "C04 · Klinik Harapan Ibu"
+    - option "C05 · Yayasan Cendekia Kota"
+    - option "C06 · Pelanggan Tunai"
+  - generic: Source Opportunity (optional)
+  - textbox "Source Opportunity (optional)"
+  - heading "Order Lines" [level=3]
+  - table:
+    - rowgroup:
+      - row "Product Quantity Unit Price Discount (%) Untaxed Amount PBJT Actions":
+        - columnheader "Product"
+        - columnheader "Quantity"
+        - columnheader "Unit Price"
+        - columnheader "Discount (%)"
+        - columnheader "Untaxed Amount"
+        - columnheader "PBJT"
+        - columnheader "Actions":
+          - generic: Actions
+    - rowgroup:
+      - row "CBW-250 · Cold brew botolan 2 Rp 30.000 0 Rp 60.000 Rp 6.000 Remove line 1":
+        - cell "CBW-250 · Cold brew botolan":
+          - combobox "Product line 1":
+            - option "Pilih Product…"
+            - option "AIR-250 · Air mineral siap saji"
+            - option "CBW-250 · Cold brew botolan" [selected]
+            - option "CBW-500 · Cold brew botolan"
+            - option "CKB-PCS · Brownies mini"
+            - option "CRO-PCS · Croissant mini"
+            - option "GRN-PCS · Granola bite"
+            - option "KAP-250 · Kapucino botolan"
+            - option "KFV-250 · Kopi vanila botolan"
+            - option "KLT-250 · Kopi latte botolan"
+            - option "KMC-250 · Mokacino botolan"
+            - option "KSU-250 · Kopi susu aren botolan"
+            - option "KUK-PCS · Kukis mentega"
+            - option "LEM-250 · Teh lemon botolan"
+            - option "MUF-PCS · Muffin mini"
+            - option "TEH-250 · Teh manis botolan" [disabled]
+        - cell "2":
+          - spinbutton "Quantity line 1": "2"
+        - cell "Rp 30.000"
+        - cell "0":
+          - spinbutton "Discount line 1": "0"
+        - cell "Rp 60.000"
+        - cell "Rp 6.000"
+        - cell "Remove line 1":
+          - button "Remove line 1": Remove
+      - row "TEH-250 · Teh manis botolan 1 Rp 6.000 0 Rp 6.000 Rp 600 Remove line 2":
+        - cell "TEH-250 · Teh manis botolan":
+          - combobox "Product line 2":
+            - option "Pilih Product…"
+            - option "AIR-250 · Air mineral siap saji"
+            - option "CBW-250 · Cold brew botolan" [disabled]
+            - option "CBW-500 · Cold brew botolan"
+            - option "CKB-PCS · Brownies mini"
+            - option "CRO-PCS · Croissant mini"
+            - option "GRN-PCS · Granola bite"
+            - option "KAP-250 · Kapucino botolan"
+            - option "KFV-250 · Kopi vanila botolan"
+            - option "KLT-250 · Kopi latte botolan"
+            - option "KMC-250 · Mokacino botolan"
+            - option "KSU-250 · Kopi susu aren botolan"
+            - option "KUK-PCS · Kukis mentega"
+            - option "LEM-250 · Teh lemon botolan"
+            - option "MUF-PCS · Muffin mini"
+            - option "TEH-250 · Teh manis botolan" [selected]
+        - cell "1":
+          - spinbutton "Quantity line 2": "1"
+        - cell "Rp 6.000"
+        - cell "0":
+          - spinbutton "Discount line 2": "0"
+        - cell "Rp 6.000"
+        - cell "Rp 600"
+        - cell "Remove line 2":
+          - button "Remove line 2": Remove
+  - button "+ Add Product" [active]
+  - paragraph: Discount di atas 5% pada salah satu baris memerlukan persetujuan Owner. Maksimal 10%.
+  - term: Untaxed Amount
+  - definition: Rp 66.000
+  - term: PBJT 10%
+  - definition: Rp 6.600
+  - term: Total
+  - definition: Rp 72.600
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert: Quotations | Kopi Sela Kota

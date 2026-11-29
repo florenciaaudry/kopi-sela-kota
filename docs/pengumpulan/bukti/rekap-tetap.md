@@ -24,7 +24,7 @@ Pengujian replay tepat dilakukan melalui permintaan identitas yang sama di SQL/R
 
 - Pembuktian 36 skenario seluruhnya melalui klik browser dengan tanggal/jam, customer dan prasyarat persis PDF belum lengkap. Tanggal browser mengikuti waktu pengujian; sebagian prasyarat retur/session disiapkan RPC.
 - Bukti expiry 29 November adalah observasi Hold historis, bukan pengukuran baru 10 menit dari baseline. Customer dokumen kosong, bukan C06. Suite backend terpisah tidak membuktikan scheduler live.
-- Audit visual seluruh state, print preview dan semua ukuran layar tidak disahkan oleh rekap ini.
+- Pemeriksaan tambahan Invoice Paid, navigasi sumber, struk, form Delivery dan Quotation mobile sudah selesai dalam cakupannya; pembukaan print preview dikonfirmasi pengguna. Lihat [audit akhir 29 November](audit-akhir-20261129/README.md). Seluruh kombinasi state/ukuran dan kualitas hasil cetak tidak diklaim telah diperiksa.
 
 ## Kapan pengujian dibuka kembali
 

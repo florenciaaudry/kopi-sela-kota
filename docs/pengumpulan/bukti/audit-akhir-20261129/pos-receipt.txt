@@ -1,0 +1,85 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Point of Sale
+    - generic: /
+    - generic: Receipt
+  - generic: "N"
+  - generic: Nadia Prameswari
+  - generic: Owner
+  - button "Keluar"
+- status: QA · Khusus latihan. Transaksi tersimpan di database uji dan tidak mengubah data presentasi.
+- main:
+  - navigation:
+    - link "Back to Point of Sale":
+      - /url: /pos
+      - generic: ←
+      - text: Point of Sale
+    - generic: /
+    - generic: POSR00010
+  - button "Print Receipt / PDF"
+  - navigation "Related Documents":
+    - link "POS Session · POS/00006":
+      - /url: /documents/session/POS~00006?from=%2Fpos%2Freceipt%2FPOSR00010%3Ffrom%3D%252Fpos
+    - link "Order on Hold · HOLD/00006":
+      - /url: /documents/hold/HOLD~00006?from=%2Fpos%2Freceipt%2FPOSR00010%3Ffrom%3D%252Fpos
+  - article:
+    - paragraph: SALES RECEIPT
+    - heading "Kopi Sela Kota" [level=1]
+    - paragraph: Tebet, Jakarta
+    - generic: Paid
+    - term: Reference
+    - definition: POSR00010
+    - term: Date & Time
+    - definition: 20/11/2026, 16.40.54 WIB
+    - term: POS Session
+    - definition: POS/00006
+    - term: Customer
+    - definition: Pembeli umum
+    - term: Order on Hold
+    - definition: HOLD/00006
+    - table:
+      - rowgroup:
+        - row "Product Qty Unit Price Subtotal PBJT":
+          - columnheader "Product"
+          - columnheader "Qty"
+          - columnheader "Unit Price"
+          - columnheader "Subtotal"
+          - columnheader "PBJT"
+      - rowgroup:
+        - row "TEH-250 · Teh manis botolan 1 Rp 6.000 Rp 6.000 Rp 600":
+          - cell "TEH-250 · Teh manis botolan"
+          - cell "1"
+          - cell "Rp 6.000"
+          - cell "Rp 6.000"
+          - cell "Rp 600"
+    - term: Subtotal
+    - definition: Rp 6.000
+    - term: PBJT 10%
+    - definition: Rp 600
+    - term: Total
+    - definition: Rp 6.600
+    - heading "Payments" [level=2]
+    - term: Bank
+    - definition: Rp 6.600
+    - paragraph: Terima kasih. Struk ini adalah bukti penjualan POS yang telah dibukukan.
+  - heading "Log Notes" [level=2]
+  - paragraph: Catatan internal tersimpan bersama dokumen dan identitas penulis.
+  - paragraph: Belum ada catatan.
+  - generic: New Log Note
+  - textbox "New Log Note":
+    - /placeholder: Tulis catatan terkait dokumen ini…
+  - button "Log Note"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert: Kopi Sela Kota | ERP

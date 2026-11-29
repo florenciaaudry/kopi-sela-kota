@@ -1,0 +1,132 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - navigation "Lokasi halaman":
+    - generic: Kopi Sela Kota
+    - generic: /
+    - generic: Documents
+  - generic: "N"
+  - generic: Nadia Prameswari
+  - generic: Owner
+  - button "Keluar"
+- status: QA · Khusus latihan. Transaksi tersimpan di database uji dan tidak mengubah data presentasi.
+- main:
+  - navigation "Document navigation":
+    - link "Back to Invoicing":
+      - /url: /invoicing
+      - generic: ←
+      - text: Invoicing
+    - generic: /
+    - generic: INV00001
+  - paragraph: Customer Invoice
+  - heading "INV00001" [level=1]
+  - generic: Posted
+  - region "Payment status":
+    - generic: Paid
+    - paragraph: Pembayaran sudah diterima penuh. Amount Due Rp 0.
+  - term: Customer
+  - definition:
+    - link "C01 · PT Sinar Karsa":
+      - /url: /documents/customer/C01?from=%2Fdocuments%2Finvoice%2FINV00001%3Ffrom%3D%252Finvoicing
+  - term: Source Document
+  - definition:
+    - link "S00002":
+      - /url: /documents/sales/S00002?from=%2Fdocuments%2Finvoice%2FINV00001%3Ffrom%3D%252Finvoicing
+  - term: Invoice Date
+  - definition: 2026-11-19
+  - term: Due Date
+  - definition: 2026-11-26
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "SKU"
+  - option "Quantity"
+  - option "Unit Price"
+  - option "Discount (%)"
+  - option "Untaxed Amount"
+  - option "PBJT"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "SKU Quantity Unit Price Discount (%) Untaxed Amount PBJT":
+        - columnheader "SKU"
+        - columnheader "Quantity"
+        - columnheader "Unit Price"
+        - columnheader "Discount (%)"
+        - columnheader "Untaxed Amount"
+        - columnheader "PBJT"
+    - rowgroup:
+      - row "CBW-250 1 Rp 30.000 0 Rp 30.000 Rp 3.000":
+        - cell "CBW-250":
+          - link "CBW-250":
+            - /url: /documents/product/CBW-250?from=%2Fdocuments%2Finvoice%2FINV00001%3Ffrom%3D%252Finvoicing
+        - cell "1"
+        - cell "Rp 30.000"
+        - cell "0"
+        - cell "Rp 30.000"
+        - cell "Rp 3.000"
+  - term: Untaxed Amount
+  - definition: Rp 30.000
+  - term: PBJT
+  - definition: Rp 3.000
+  - term: Total
+  - definition: Rp 33.000
+  - term: Paid
+  - definition: Rp 33.000
+  - term: Credit Notes
+  - definition: Rp 0
+  - term: Amount Due
+  - definition: Rp 0
+  - heading "Payments" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Amount"
+  - option "Payment Journal"
+  - option "Date & Time (WIB)"
+  - status: 1 dari 1 data dimuat
+  - table:
+    - rowgroup:
+      - row "Reference Amount Payment Journal Date & Time (WIB)":
+        - columnheader "Reference"
+        - columnheader "Amount"
+        - columnheader "Payment Journal"
+        - columnheader "Date & Time (WIB)"
+    - rowgroup:
+      - row "CP00002 Rp 33.000 Bank 19/11/2026, 18.08.58":
+        - cell "CP00002":
+          - link "CP00002":
+            - /url: /documents/payment/CP00002?from=%2Fdocuments%2Finvoice%2FINV00001%3Ffrom%3D%252Finvoicing
+        - cell "Rp 33.000"
+        - cell "Bank"
+        - cell "19/11/2026, 18.08.58"
+  - heading "Credit Notes" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Total"
+  - option "Date & Time (WIB)"
+  - status: 0 dari 0 data dimuat
+  - paragraph: Belum ada data.
+  - heading "Log Notes" [level=2]
+  - paragraph: Catatan internal tersimpan bersama dokumen dan identitas penulis.
+  - paragraph: Belum ada catatan.
+  - generic: New Log Note
+  - textbox "New Log Note":
+    - /placeholder: Tulis catatan terkait dokumen ini…
+  - button "Log Note"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert: Customer Invoice | Kopi Sela Kota
