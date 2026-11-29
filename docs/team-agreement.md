@@ -1,6 +1,6 @@
 # Team Agreement — Kelompok 04, 24SI3
 
-Disiapkan 26 November 2026. Seluruh anggota menyetujui kesepakatan ini pada 29 November 2026, berdasarkan konfirmasi koordinator kelompok, Florencia Audry.
+Disiapkan 26 November 2026. Seluruh anggota menyetujui kesepakatan ini pada 29 November 2026.
 
 | Topik | Kesepakatan |
 |---|---|
@@ -21,7 +21,7 @@ Disiapkan 26 November 2026. Seluruh anggota menyetujui kesepakatan ini pada 29 N
 | Anggota | Tanggal persetujuan | Status |
 |---|---|---|
 | Florencia Audry | 29 November 2026 | Disetujui |
-| Roger Taiman | 29 November 2026 | Disetujui; dikonfirmasi melalui koordinator |
-| Fanny Anggata | 29 November 2026 | Disetujui; dikonfirmasi melalui koordinator |
+| Roger Taiman | 29 November 2026 | Disetujui |
+| Fanny Anggata | 29 November 2026 | Disetujui |
 
 Perubahan kesepakatan berikutnya dibahas kembali bersama anggota.

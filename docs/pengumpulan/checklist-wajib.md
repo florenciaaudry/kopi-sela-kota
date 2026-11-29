@@ -14,7 +14,7 @@ Diperiksa 26 November 2026 terhadap bagian Paket Penyerahan PDF halaman 40–41.
 | Defect log | [Defect Log](../defect-log.md) | Ada; status mengikuti bukti/tanggal masing-masing |
 | Pengungkapan alat AI | [AI disclosure](../ai-disclosure.md) | Ada; alat dan lingkup seluruh anggota masih perlu konfirmasi |
 | Role Assignment Sheet | [Pembagian peran](../role-assignment.md) | Nama lengkap/NIM dan penugasan tersedia; kontribusi aktual tetap mengikuti bukti |
-| Team Agreement | [Kesepakatan](../team-agreement.md) | Disetujui 29 November 2026 berdasarkan konfirmasi koordinator |
+| Team Agreement | [Kesepakatan](../team-agreement.md) | Disetujui seluruh anggota pada 29 November 2026 |
 | Kontribusi: anggota, peran, modul, F-xx, T-xx, perubahan utama | [Kontribusi](kontribusi.csv) | Struktur tersedia; pemetaan aktual belum lengkap |
 | Histori setiap anggota | [Histori Git](histori-git.csv) | Ekspor 28 commit sebelum penataan tersedia; pemetaan author dan bukti kontribusi non-kode perlu konfirmasi |
 

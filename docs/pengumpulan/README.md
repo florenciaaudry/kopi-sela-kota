@@ -20,7 +20,7 @@ Tanggal penataan: 26 November 2026. Dokumen ini menjadi indeks pengumpulan; doku
 | Defect log | [Defect Log](../defect-log.md) | Tersedia, dibaca sesuai tanggal pengujian |
 | Pengungkapan AI | [AI disclosure](../ai-disclosure.md) | Diperbarui; alat anggota lain perlu konfirmasi |
 | Role Assignment Sheet | [Pembagian peran](../role-assignment.md) | Nama lengkap/NIM dan tanggung jawab tersedia; kesepakatan tim disetujui 29 November 2026 |
-| Team Agreement | [Kesepakatan](../team-agreement.md) | Disetujui 29 November 2026 berdasarkan konfirmasi koordinator |
+| Team Agreement | [Kesepakatan](../team-agreement.md) | Disetujui seluruh anggota pada 29 November 2026 |
 | Kontribusi dan histori | [Kontribusi](./kontribusi.csv), [histori Git](./histori-git.csv) | Pemetaan individu perlu konfirmasi; author Git bukan seluruh bukti kontribusi |
 | Slide dan Decision Defense | [Presentasi](./presentasi/) | PPT penyerahan 29 November tersedia, dengan identitas dan susunan 15 menit sesuai panduan |
 | Video | Belum ada tautan final yang diterima | Belum lengkap |
@@ -39,7 +39,7 @@ Hasil backend/RPC, pemeriksaan akses HTTP/RLS, screenshot visual dan pengujian k
 
 ## Yang harus dilengkapi sebelum diserahkan
 
-1. Catat kontribusi yang benar-benar diselesaikan. Nama/NIM sudah dilengkapi; Team Agreement disetujui 29 November 2026 melalui konfirmasi koordinator.
+1. Catat kontribusi yang benar-benar diselesaikan. Nama/NIM sudah dilengkapi; Team Agreement disetujui seluruh anggota pada 29 November 2026.
 2. Tambahkan link video final; PPT penyerahan 29 November sudah disiapkan.
 3. Bukti setiap langkah T-01–T-36 dengan fixture PDF yang tepat, termasuk stok/saldo sebelum dan sesudah, pesan penolakan serta jurnal. Gunakan indeks bukti untuk melihat yang sudah tersedia; keberadaan gambar tidak otomatis berarti satu skenario lengkap.
 4. Periksa ulang tautan aplikasi dan akses role menjelang penyerahan. Verifikasi rilis terakhir yang tercatat bukan jaminan layanan selalu tersedia.
