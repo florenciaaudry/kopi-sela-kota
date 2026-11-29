@@ -1,37 +1,37 @@
-"Skenario","Folder","JumlahBerkas","CatatanTercatat","Status","Sumber"
-"T-01","T-01_T-02","4","T-01; T-01-inventory","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-02","T-01_T-02","4","T-02-denied; T-02","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-03","T-03_T-04","4","T-03-C06; T-03","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-04","T-03_T-04","6","T-04-exposure; T-04-orders; T-04","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-05","T-05_T-06","4","T-05-CBW250; T-05","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-06","T-05_T-06","6","T-06-duplicate; T-06-price; T-06","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-07","T-07_T-08","2","T-07","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-08","T-07_T-08","4","T-08-empty; T-08","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-09","T-09_T-10","6","T-09-preview; T-09-order; T-09","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-10","T-09_T-10","8","T-10-pending; T-10-approved; T-10-confirmed; T-10-over","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-11","T-11_T-12","6","T-11-stock; T-11-inventory; T-11-order","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-12","T-11_T-12","6","T-12-over; T-12-delivery; T-12-stock","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-13","T-13_T-14","2","T-13","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-14","T-13_T-14","2","T-14","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-15","T-15_T-16","2","T-15-order","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-16","T-15_T-16","3","T-16-ui-lock","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-17","T-17_T-18","3","T-17-receipt; T-17-inventory","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-18","T-17_T-18","2","T-18","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-19","T-19_T-20","2","T-19-invoice","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-20","T-19_T-20","3","T-20-ui","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-21","T-21_T-22","2","T-21-bill","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-22","T-21_T-22","1","T-22","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-23","T-23_T-24","6","T-23-payment; T-23-balances; T-23-exposure","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-24","T-23_T-24","3","T-24-partial; T-24-over","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-25","T-25_T-26","2","T-25","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-26","T-25_T-26","2","T-26-accounting","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-27","T-27_T-28","3","T-27-session","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-28","T-27_T-28","7","T-28-reason; T-28-pending; T-28-approved; T-28-closed","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-29","T-29_T-30","5","T-29-hold; T-29-click; T-29-stock","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-30","T-29_T-30","7","T-30-oversell; T-30-cancel; T-30-expiry-start","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-31","T-31_T-32","6","T-31-receipt; T-31-close; T-31-balances; T-31-report","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-32","T-31_T-32","7","T-32-insufficient; T-32-cash-partial; T-32-cash-paid","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-33","T-33_T-34","7","T-33-inspection; T-33-credit; T-33-report","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-34","T-33_T-34","11","T-34-inspection; T-34-credit; T-34-over; T-34-inventory; T-34-report","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-35","T-35_T-36","2","T-35","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
-"T-36","T-35_T-36","4","T-36-invoice; T-36-customer","Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture","Browser QA 18–19 November 2026"
+﻿Skenario,Folder,JumlahBerkas,CatatanTercatat,Status,Sumber
+T-01,T-01_T-02,2,T-01; T-01-inventory,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-02,T-01_T-02,2,T-02-denied; T-02,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-03,T-03_T-04,2,T-03-C06; T-03,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-04,T-03_T-04,3,T-04-exposure; T-04-orders; T-04,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-05,T-05_T-06,2,T-05-CBW250; T-05,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-06,T-05_T-06,3,T-06-duplicate; T-06-price; T-06,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-07,T-07_T-08,1,T-07,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-08,T-07_T-08,2,T-08-empty; T-08,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-09,T-09_T-10,3,T-09-preview; T-09-order; T-09,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-10,T-09_T-10,4,T-10-pending; T-10-approved; T-10-confirmed; T-10-over,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-11,T-11_T-12,3,T-11-stock; T-11-inventory; T-11-order,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-12,T-11_T-12,3,T-12-over; T-12-delivery; T-12-stock,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-13,T-13_T-14,1,T-13,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-14,T-13_T-14,1,T-14,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-15,T-15_T-16,1,T-15-order,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-16,T-15_T-16,1,T-16-ui-lock,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-17,T-17_T-18,1,T-17-receipt; T-17-inventory,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-18,T-17_T-18,1,T-18,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-19,T-19_T-20,1,T-19-invoice,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-20,T-19_T-20,1,T-20-ui,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-21,T-21_T-22,1,T-21-bill,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-22,T-21_T-22,0,T-22,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-23,T-23_T-24,3,T-23-payment; T-23-balances; T-23-exposure,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-24,T-23_T-24,1,T-24-partial; T-24-over,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-25,T-25_T-26,1,T-25,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-26,T-25_T-26,1,T-26-accounting,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-27,T-27_T-28,1,T-27-session,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-28,T-27_T-28,3,T-28-reason; T-28-pending; T-28-approved; T-28-closed,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-29,T-29_T-30,2,T-29-hold; T-29-click; T-29-stock,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-30,T-29_T-30,5,T-30-oversell; T-30-cancel; T-30-expiry-start,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-31,T-31_T-32,2,T-31-receipt; T-31-close; T-31-balances; T-31-report,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-32,T-31_T-32,3,T-32-insufficient; T-32-cash-partial; T-32-cash-paid,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-33,T-33_T-34,3,T-33-inspection; T-33-credit; T-33-report,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-34,T-33_T-34,5,T-34-inspection; T-34-credit; T-34-over; T-34-inventory; T-34-report,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-35,T-35_T-36,1,T-35,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026
+T-36,T-35_T-36,2,T-36-invoice; T-36-customer,Bukti parsial; belum dinyatakan lengkap seluruh langkah fixture,Browser QA 18–19 November 2026

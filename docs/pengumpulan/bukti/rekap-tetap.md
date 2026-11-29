@@ -8,10 +8,10 @@ Disusun 29 November 2026. Hasil tes tidak dijalankan ulang pada penyusunan dokum
 |---|---|---|
 | T-01–T-36 backend dengan seed PDF per transaksi | 36 PASS, 0 FAIL; database bersama tidak berubah | [Laporan asli](../../arsip/hasil-teknis/pdf-fixture-results.json), [tabel penyerahan](Test-Results-T01-T36.csv) |
 | Langkah browser QA T-01–T-36 | Setiap ID memiliki bukti; hasil per langkah tercatat dengan batas metode | [Laporan per skenario](hasil-uji-T01-T36.md) |
-| Replay RFQ/Receipt/Bill | PASS SQL/RPC: referensi sama, tidak menambah posting/stok/utang | [T-16/T-26](T-15_T-16/T-16-T-26-live-sql.txt) |
-| Replay Hold dan cancel berulang | PASS SQL/RPC: tidak menggandakan reservasi/posting | [T-30](T-29_T-30/T-30-live-replay-cancel.txt) |
-| Replay pembayaran POS | PASS SQL/RPC: Cash Rp72.600 tidak tercatat dua kali; receipt tidak menjadi invoice Sales | [T-32](T-31_T-32/T-32-live-replay-no-extra-invoice.txt) |
-| Replay Credit Note | PASS SQL/RPC: satu Credit Note dan jumlah jurnal tetap | [T-34](T-33_T-34/T-34-replay-live-sql.txt) |
+| Replay RFQ/Receipt/Bill | PASS SQL/RPC: referensi sama, tidak menambah posting/stok/utang | [T-16/T-26](../../arsip/catatan-bukti/T-15_T-16/T-16-T-26-live-sql.txt) |
+| Replay Hold dan cancel berulang | PASS SQL/RPC: tidak menggandakan reservasi/posting | [T-30](../../arsip/catatan-bukti/T-29_T-30/T-30-live-replay-cancel.txt) |
+| Replay pembayaran POS | PASS SQL/RPC: Cash Rp72.600 tidak tercatat dua kali; receipt tidak menjadi invoice Sales | [T-32](../../arsip/catatan-bukti/T-31_T-32/T-32-live-replay-no-extra-invoice.txt) |
+| Replay Credit Note | PASS SQL/RPC: satu Credit Note dan jumlah jurnal tetap | [T-34](../../arsip/catatan-bukti/T-33_T-34/T-34-replay-live-sql.txt) |
 | Hold setelah expiry dan refresh | Status Expired, reservasi nol, Receipt/Journal Entries nol, satu audit expire tetap | [Bukti 29 November](T-29_T-30/T-30-expired-refresh-20261129.png) |
 
 ## Arti lengkap pada paket hasil uji

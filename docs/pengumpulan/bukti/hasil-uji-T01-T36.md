@@ -2,7 +2,7 @@
 
 Disusun 29 November 2026 dari ketentuan PDF dan bukti yang tersimpan. Ini audit dokumentasi, bukan pelaksanaan tes baru. Setiap ID memiliki berkas bukti; tidak seluruhnya membuktikan semua langkah melalui browser dengan fixture persis. PASS backend hanya berlaku untuk suite terisolasi sesuai laporan sumber.
 
-Sumber: [laporan backend](../../arsip/hasil-teknis/pdf-fixture-results.json), [catatan browser asli](catatan-browser-20261118-19.json), [indeks berkas](indeks.csv). Tanggal/jam dan prasyarat sebagian pengujian browser berbeda dari fixture PDF; beberapa replay dilakukan lewat SQL/RPC, bukan klik browser.
+Sumber: [laporan backend](../../arsip/hasil-teknis/pdf-fixture-results.json), [catatan browser asli](../../arsip/catatan-bukti/catatan-browser-20261118-19.json), [indeks berkas](indeks.csv). Tanggal/jam dan prasyarat sebagian pengujian browser berbeda dari fixture PDF; beberapa replay dilakukan lewat SQL/RPC, bukan klik browser.
 
 ## Bagian yang masih harus dibuktikan
 
@@ -27,9 +27,7 @@ Situasi: Owner masuk dan membuka beranda seed awal. Hasil harapan: Terlihat 7 ap
 **Berkas bukti:**
 
 - [T-01-inventory.png](./T-01_T-02/T-01-inventory.png)
-- [T-01-inventory.txt](./T-01_T-02/T-01-inventory.txt)
 - [T-01.png](./T-01_T-02/T-01.png)
-- [T-01.txt](./T-01_T-02/T-01.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -49,9 +47,7 @@ Situasi: Cashier membuka alamat jurnal secara langsung; lalu memuat ulang berand
 **Berkas bukti:**
 
 - [T-02-denied.png](./T-01_T-02/T-02-denied.png)
-- [T-02-denied.txt](./T-01_T-02/T-02-denied.txt)
 - [T-02.png](./T-01_T-02/T-02.png)
-- [T-02.txt](./T-01_T-02/T-02.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -71,9 +67,7 @@ Situasi: Sales membuka C06, menyimpan termin COD dan credit limit 0, lalu membac
 **Berkas bukti:**
 
 - [T-03-C06.png](./T-03_T-04/T-03-C06.png)
-- [T-03-C06.txt](./T-03_T-04/T-03-C06.txt)
 - [T-03.png](./T-03_T-04/T-03.png)
-- [T-03.txt](./T-03_T-04/T-03.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -94,11 +88,8 @@ Situasi: C02 meminta kredit untuk 3 CBW-250 @ Rp30.000, tanpa diskon, dari WH-TB
 **Berkas bukti:**
 
 - [T-04-exposure.png](./T-03_T-04/T-04-exposure.png)
-- [T-04-exposure.txt](./T-03_T-04/T-04-exposure.txt)
 - [T-04-orders.png](./T-03_T-04/T-04-orders.png)
-- [T-04-orders.txt](./T-03_T-04/T-04-orders.txt)
 - [T-04.png](./T-03_T-04/T-04.png)
-- [T-04.txt](./T-03_T-04/T-04.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -118,9 +109,7 @@ Situasi: Warehouse membandingkan kartu CBW-250 dan CBW-500 tanpa mengubah data. 
 **Berkas bukti:**
 
 - [T-05-CBW250.png](./T-05_T-06/T-05-CBW250.png)
-- [T-05-CBW250.txt](./T-05_T-06/T-05-CBW250.txt)
 - [T-05.png](./T-05_T-06/T-05.png)
-- [T-05.txt](./T-05_T-06/T-05.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -141,11 +130,8 @@ Situasi: Owner mencoba SKU CBW-250 duplikat, lalu mengubah harga katalog CBW-250
 **Berkas bukti:**
 
 - [T-06-duplicate.png](./T-05_T-06/T-06-duplicate.png)
-- [T-06-duplicate.txt](./T-05_T-06/T-06-duplicate.txt)
 - [T-06-price.png](./T-05_T-06/T-06-price.png)
-- [T-06-price.txt](./T-05_T-06/T-06-price.txt)
 - [T-06.png](./T-05_T-06/T-06.png)
-- [T-06.txt](./T-05_T-06/T-06.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -164,7 +150,6 @@ Situasi: Sales mengubah L00001 menjadi Opportunity pada tahap Qualified tanpa me
 **Berkas bukti:**
 
 - [T-07.png](./T-07_T-08/T-07.png)
-- [T-07.txt](./T-07_T-08/T-07.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -184,9 +169,7 @@ Situasi: Sales mencoba menandai peluang L00001 sebagai Lost tanpa alasan, kemudi
 **Berkas bukti:**
 
 - [T-08-empty.png](./T-07_T-08/T-08-empty.png)
-- [T-08-empty.txt](./T-07_T-08/T-08-empty.txt)
 - [T-08.png](./T-07_T-08/T-08.png)
-- [T-08.txt](./T-07_T-08/T-08.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -207,11 +190,8 @@ Situasi: Setelah T-07 (fixture): peluang C03 dari L00001 menjadi Quotation 10 CB
 **Berkas bukti:**
 
 - [T-09-order.png](./T-09_T-10/T-09-order.png)
-- [T-09-order.txt](./T-09_T-10/T-09-order.txt)
 - [T-09-preview.png](./T-09_T-10/T-09-preview.png)
-- [T-09-preview.txt](./T-09_T-10/T-09-preview.txt)
 - [T-09.png](./T-09_T-10/T-09.png)
-- [T-09.txt](./T-09_T-10/T-09.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -233,13 +213,9 @@ Situasi: Sales membuat Quotation C03 sebanyak 10 CBW-250 dengan diskon 6%, tanpa
 **Berkas bukti:**
 
 - [T-10-approved.png](./T-09_T-10/T-10-approved.png)
-- [T-10-approved.txt](./T-09_T-10/T-10-approved.txt)
 - [T-10-confirmed.png](./T-09_T-10/T-10-confirmed.png)
-- [T-10-confirmed.txt](./T-09_T-10/T-10-confirmed.txt)
 - [T-10-over.png](./T-09_T-10/T-10-over.png)
-- [T-10-over.txt](./T-09_T-10/T-10-over.txt)
 - [T-10-pending.png](./T-09_T-10/T-10-pending.png)
-- [T-10-pending.txt](./T-09_T-10/T-10-pending.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -260,11 +236,8 @@ Situasi: Setelah T-09 (fixture): Warehouse memvalidasi pengiriman 8 dari 10 CBW-
 **Berkas bukti:**
 
 - [T-11-inventory.png](./T-11_T-12/T-11-inventory.png)
-- [T-11-inventory.txt](./T-11_T-12/T-11-inventory.txt)
 - [T-11-order.png](./T-11_T-12/T-11-order.png)
-- [T-11-order.txt](./T-11_T-12/T-11-order.txt)
 - [T-11-stock.png](./T-11_T-12/T-11-stock.png)
-- [T-11-stock.txt](./T-11_T-12/T-11-stock.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -285,11 +258,8 @@ Situasi: Setelah T-11 (fixture): ajukan pengiriman 3 pada Backorder yang tersisa
 **Berkas bukti:**
 
 - [T-12-delivery.png](./T-11_T-12/T-12-delivery.png)
-- [T-12-delivery.txt](./T-11_T-12/T-12-delivery.txt)
 - [T-12-over.png](./T-11_T-12/T-12-over.png)
-- [T-12-over.txt](./T-11_T-12/T-12-over.txt)
 - [T-12-stock.png](./T-11_T-12/T-12-stock.png)
-- [T-12-stock.txt](./T-11_T-12/T-12-stock.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -308,7 +278,6 @@ Situasi: Warehouse mentransfer 5 CBW-250 dari WH-TBT ke CAFE-TBT. Hasil harapan:
 **Berkas bukti:**
 
 - [T-13.png](./T-13_T-14/T-13.png)
-- [T-13.txt](./T-13_T-14/T-13.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -327,7 +296,6 @@ Situasi: Warehouse mengajukan transfer 31 CBW-250 dari WH-TBT ke CAFE-TBT pada b
 **Berkas bukti:**
 
 - [T-14.png](./T-13_T-14/T-14.png)
-- [T-14.txt](./T-13_T-14/T-14.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -346,7 +314,6 @@ Situasi: Procurement membuat RFQ untuk V01 berisi 20 CBW-250, lalu mengonfirmasi
 **Berkas bukti:**
 
 - [T-15-order.png](./T-15_T-16/T-15-order.png)
-- [T-15-order.txt](./T-15_T-16/T-15-order.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -364,9 +331,7 @@ Situasi: Setelah T-15 (fixture): ulangi konfirmasi PO00002 dengan identitas peri
 
 **Berkas bukti:**
 
-- [T-16-T-26-live-sql.txt](./T-15_T-16/T-16-T-26-live-sql.txt)
 - [T-16-ui-lock.png](./T-15_T-16/T-16-ui-lock.png)
-- [T-16-ui-lock.txt](./T-15_T-16/T-16-ui-lock.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -385,9 +350,7 @@ Situasi: Setelah T-15 (fixture): PO00002 menerima kedatangan 20 CBW-250 di WH-TB
 
 **Berkas bukti:**
 
-- [T-17-inventory.txt](./T-17_T-18/T-17-inventory.txt)
 - [T-17-receipt.png](./T-17_T-18/T-17-receipt.png)
-- [T-17-receipt.txt](./T-17_T-18/T-17-receipt.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -406,7 +369,6 @@ Situasi: Pada PO00001, masukkan datang 20 CBW-250 tetapi diterima-baik 21 dan di
 **Berkas bukti:**
 
 - [T-18.png](./T-17_T-18/T-18.png)
-- [T-18.txt](./T-17_T-18/T-18.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -425,7 +387,6 @@ Situasi: Setelah T-11 (fixture): Finance mem-posting invoice untuk kuantitas C03
 **Berkas bukti:**
 
 - [T-19-invoice.png](./T-19_T-20/T-19-invoice.png)
-- [T-19-invoice.txt](./T-19_T-20/T-19-invoice.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -443,9 +404,7 @@ Situasi: Pada baseline, minta invoice final 10 CBW-250 dari S00001 yang belum me
 
 **Berkas bukti:**
 
-- [T-20-live-sql.txt](./T-19_T-20/T-20-live-sql.txt)
 - [T-20-ui.png](./T-19_T-20/T-20-ui.png)
-- [T-20-ui.txt](./T-19_T-20/T-20-ui.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -464,7 +423,6 @@ Situasi: Setelah T-17 (fixture): Finance mem-posting Vendor Bill V01 untuk 16 CB
 **Berkas bukti:**
 
 - [T-21-bill.png](./T-21_T-22/T-21-bill.png)
-- [T-21-bill.txt](./T-21_T-22/T-21-bill.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -482,7 +440,6 @@ Situasi: Setelah T-17 (fixture): pemasok mengirim Vendor Bill untuk seluruh 20 C
 
 **Berkas bukti:**
 
-- [T-22.txt](./T-21_T-22/T-22.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -503,11 +460,8 @@ Situasi: Setelah T-19 (fixture): terima pembayaran C03 Rp100.000 melalui Bank pa
 **Berkas bukti:**
 
 - [T-23-balances.png](./T-23_T-24/T-23-balances.png)
-- [T-23-balances.txt](./T-23_T-24/T-23-balances.txt)
 - [T-23-exposure.png](./T-23_T-24/T-23-exposure.png)
-- [T-23-exposure.txt](./T-23_T-24/T-23-exposure.txt)
 - [T-23-payment.png](./T-23_T-24/T-23-payment.png)
-- [T-23-payment.txt](./T-23_T-24/T-23-payment.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -527,8 +481,6 @@ Situasi: Setelah T-21 (fixture): bayar Bill V01 Rp100.000 melalui Bank, lalu cob
 **Berkas bukti:**
 
 - [T-24-over.png](./T-23_T-24/T-24-over.png)
-- [T-24-over.txt](./T-23_T-24/T-24-over.txt)
-- [T-24-partial.txt](./T-23_T-24/T-24-partial.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -547,7 +499,6 @@ Situasi: Setelah T-23 (fixture): Finance membaca Journal Entries dan General Led
 **Berkas bukti:**
 
 - [T-25.png](./T-25_T-26/T-25.png)
-- [T-25.txt](./T-25_T-26/T-25.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -566,7 +517,6 @@ Situasi: Setelah T-21 (fixture): ulangi peristiwa validasi Receipt dan posting B
 **Berkas bukti:**
 
 - [T-26-accounting.png](./T-25_T-26/T-26-accounting.png)
-- [T-26-accounting.txt](./T-25_T-26/T-26-accounting.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -585,8 +535,6 @@ Situasi: Cashier membuka POS/00001 dengan kas awal Rp100.000, tanpa pesanan. Has
 **Berkas bukti:**
 
 - [T-27-session.png](./T-27_T-28/T-27-session.png)
-- [T-27-session.txt](./T-27_T-28/T-27-session.txt)
-- [T-27-T-32-unpaid-balances-live-sql.txt](./T-27_T-28/T-27-T-32-unpaid-balances-live-sql.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -607,13 +555,9 @@ Situasi: Setelah T-27 (fixture): tanpa penjualan, Cashier menghitung kas akhir R
 
 **Berkas bukti:**
 
-- [T-28-approved.txt](./T-27_T-28/T-28-approved.txt)
 - [T-28-closed.png](./T-27_T-28/T-28-closed.png)
-- [T-28-closed.txt](./T-27_T-28/T-28-closed.txt)
 - [T-28-pending.png](./T-27_T-28/T-28-pending.png)
-- [T-28-pending.txt](./T-27_T-28/T-28-pending.txt)
 - [T-28-reason.png](./T-27_T-28/T-28-reason.png)
-- [T-28-reason.txt](./T-27_T-28/T-28-reason.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -634,10 +578,7 @@ Situasi: Setelah T-27 (fixture): pelanggan C06 menahan pesanan P00001 berisi 2 C
 **Berkas bukti:**
 
 - [T-29-click.png](./T-29_T-30/T-29-click.png)
-- [T-29-click.txt](./T-29_T-30/T-29-click.txt)
-- [T-29-hold.txt](./T-29_T-30/T-29-hold.txt)
 - [T-29-stock.png](./T-29_T-30/T-29-stock.png)
-- [T-29-stock.txt](./T-29_T-30/T-29-stock.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -658,12 +599,8 @@ Situasi: Setelah T-29 (fixture): pada 09.06 ulangi konfirmasi P00001 dan ajukan 
 **Berkas bukti:**
 
 - [T-30-cancel.png](./T-29_T-30/T-30-cancel.png)
-- [T-30-cancel.txt](./T-29_T-30/T-30-cancel.txt)
 - [T-30-expiry-start.png](./T-29_T-30/T-30-expiry-start.png)
-- [T-30-expiry-start.txt](./T-29_T-30/T-30-expiry-start.txt)
-- [T-30-live-replay-cancel.txt](./T-29_T-30/T-30-live-replay-cancel.txt)
 - [T-30-oversell.png](./T-29_T-30/T-30-oversell.png)
-- [T-30-oversell.txt](./T-29_T-30/T-30-oversell.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -673,9 +610,9 @@ Situasi: Setelah T-29 (fixture): pada 09.06 ulangi konfirmasi P00001 dan ajukan 
 Login Owner QA berhasil. HOLD/00001 historis berisi CBW-250 × 2 dan TEH-250 × 1, dibuat 19 November 11.21.28 WIB, Hold Until 11.31.28 WIB. Status Expired; Reserved Quantity kedua baris 0; Receipt (0); Journal Entries (0). Audit memperlihatkan satu aksi System expire pada 11.32.00 WIB. Sesudah refresh angka, status dan dua baris audit tetap sama. Tidak ada transaksi baru atau reset saat pemeriksaan ini. Customer pada dokumen ini kosong, sehingga bukan bukti fixture C06 persis.
 
 - [Screenshot sebelum refresh](T-29_T-30/T-30-expired-live-20261129.png)
-- [Catatan sebelum refresh](T-29_T-30/T-30-expired-live-20261129.txt)
+- [Catatan sebelum refresh](../../arsip/catatan-bukti/T-29_T-30/T-30-expired-live-20261129.txt)
 - [Screenshot setelah refresh](T-29_T-30/T-30-expired-refresh-20261129.png)
-- [Catatan setelah refresh](T-29_T-30/T-30-expired-refresh-20261129.txt)
+- [Catatan setelah refresh](../../arsip/catatan-bukti/T-29_T-30/T-30-expired-refresh-20261129.txt)
 
 Pemulihan baseline untuk mengulang fixture belum dilakukan: dashboard Supabase meminta login. Data QA yang tampil sudah mengandung histori latihan dan tidak sama dengan baseline. Data presentasi tidak diubah.
 
@@ -696,12 +633,8 @@ Situasi: Setelah T-29 (fixture): sebelum pukul 09.10 WIB, bayar P00001 dengan Ca
 
 **Berkas bukti:**
 
-- [T-31-balances.txt](./T-31_T-32/T-31-balances.txt)
-- [T-31-close.txt](./T-31_T-32/T-31-close.txt)
 - [T-31-receipt.png](./T-31_T-32/T-31-receipt.png)
-- [T-31-receipt.txt](./T-31_T-32/T-31-receipt.txt)
 - [T-31-report.png](./T-31_T-32/T-31-report.png)
-- [T-31-report.txt](./T-31_T-32/T-31-report.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -722,12 +655,8 @@ Situasi: Setelah T-29 (fixture): sebelum pukul 09.10 WIB masukkan Cash Rp39.600 
 **Berkas bukti:**
 
 - [T-32-cash-paid.png](./T-31_T-32/T-32-cash-paid.png)
-- [T-32-cash-paid.txt](./T-31_T-32/T-32-cash-paid.txt)
 - [T-32-cash-partial.png](./T-31_T-32/T-32-cash-partial.png)
-- [T-32-cash-partial.txt](./T-31_T-32/T-32-cash-partial.txt)
 - [T-32-insufficient.png](./T-31_T-32/T-32-insufficient.png)
-- [T-32-insufficient.txt](./T-31_T-32/T-32-insufficient.txt)
-- [T-32-live-replay-no-extra-invoice.txt](./T-31_T-32/T-32-live-replay-no-extra-invoice.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -747,13 +676,9 @@ Situasi: Setelah T-19 (fixture): C03 mengembalikan 2 CBW-250 tersegel; Warehouse
 
 **Berkas bukti:**
 
-- [T-33-archived-stock-live-sql.txt](./T-33_T-34/T-33-archived-stock-live-sql.txt)
 - [T-33-credit.png](./T-33_T-34/T-33-credit.png)
-- [T-33-credit.txt](./T-33_T-34/T-33-credit.txt)
 - [T-33-inspection.png](./T-33_T-34/T-33-inspection.png)
-- [T-33-inspection.txt](./T-33_T-34/T-33-inspection.txt)
 - [T-33-report.png](./T-33_T-34/T-33-report.png)
-- [T-33-report.txt](./T-33_T-34/T-33-report.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -776,16 +701,10 @@ Situasi: Setelah T-19 (fixture): 2 CBW-250 telah dibuka dan rusak; pengembalian 
 **Berkas bukti:**
 
 - [T-34-credit.png](./T-33_T-34/T-34-credit.png)
-- [T-34-credit.txt](./T-33_T-34/T-34-credit.txt)
 - [T-34-inspection.png](./T-33_T-34/T-34-inspection.png)
-- [T-34-inspection.txt](./T-33_T-34/T-34-inspection.txt)
 - [T-34-inventory.png](./T-33_T-34/T-34-inventory.png)
-- [T-34-inventory.txt](./T-33_T-34/T-34-inventory.txt)
 - [T-34-over.png](./T-33_T-34/T-34-over.png)
-- [T-34-over.txt](./T-33_T-34/T-34-over.txt)
-- [T-34-replay-live-sql.txt](./T-33_T-34/T-34-replay-live-sql.txt)
 - [T-34-report.png](./T-33_T-34/T-34-report.png)
-- [T-34-report.txt](./T-33_T-34/T-34-report.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -804,7 +723,6 @@ Situasi: Setelah T-23 (fixture): Owner membuka Dashboard periode 20 Oktober 2026
 **Berkas bukti:**
 
 - [T-35.png](./T-35_T-36/T-35.png)
-- [T-35.txt](./T-35_T-36/T-35.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -824,8 +742,6 @@ Situasi: Setelah T-35 (fixture): telusuri nilai penjualan ke invoice dan pesanan
 **Berkas bukti:**
 
 - [T-36-customer.png](./T-35_T-36/T-36-customer.png)
-- [T-36-customer.txt](./T-35_T-36/T-36-customer.txt)
 - [T-36-invoice.png](./T-35_T-36/T-36-invoice.png)
-- [T-36-invoice.txt](./T-35_T-36/T-36-invoice.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.

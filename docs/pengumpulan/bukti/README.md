@@ -1,13 +1,13 @@
-# Indeks bukti pengujian
+# Bukti pengujian T-01–T-36
 
-**Mulai di sini:** [rekap tetap hasil uji](rekap-tetap.md) dan [Test Results 36 skenario (CSV)](Test-Results-T01-T36.csv). Rekap membedakan tes yang sudah memiliki bukti dari pengecualian yang belum ditutup. [Manifest SHA-256](manifest-bukti.csv) mencatat berkas bukti agar tidak tertukar.
+Folder pasangan skenario di bawah berisi **screenshot PNG**. Gunakan laporan hasil tes untuk membaca situasi, harapan, hasil aktual dan metode pemeriksaannya.
 
-Buka [laporan per skenario T-01–T-36](hasil-uji-T01-T36.md): ketentuan PDF, hasil aktual, hasil backend, tautan bukti dan bagian yang belum lengkap.
+- [Test Results T-01–T-36 (CSV)](Test-Results-T01-T36.csv)
+- [Laporan per skenario dan screenshot](hasil-uji-T01-T36.md)
+- [Rekap hasil serta batas pemeriksaan](rekap-tetap.md)
+- [Indeks screenshot](indeks.csv)
+- [Pemeriksaan antarmuka tambahan](audit-akhir-20261129/README.md)
 
-Lihat [indeks.csv](./indeks.csv) untuk folder pasangan T-01–T-36. Gambar dan teks disalin dari audit browser QA 18–19 November 2026; catatan aslinya ada pada catatan-browser-20261118-19.json.
+Hasil backend tercatat 36 PASS/0 FAIL. Bukti browser dan SQL/RPC memiliki cakupan berbeda sebagaimana dijelaskan dalam laporan. Jumlah gambar bukan ukuran kelulusan skenario.
 
-Setiap folder hanya memuat berkas berawalan ID skenario terkait. Folder kosong berarti belum ada berkas cocok dalam sumber ini, bukan otomatis tes gagal atau belum pernah dilakukan. Label PASS dalam catatan adalah hasil langkah yang dijelaskan, bukan sertifikat kelulusan seluruh skenario.
-
-Untuk melengkapi: cocokkan Given/When/Then dan angka fixture pada PDF, simpan kondisi sebelum/sesudah, dokumen sumber, penolakan dan jurnal yang diwajibkan. Catat hasil aktual, tanggal, lingkungan dan penguji. Bukti backend ada terpisah pada docs/pdf-fixture-results.json dan tidak menggantikan bukti klik browser.
-
-Nama folder ini untuk memudahkan pemeriksaan; bukan nama wajib yang ditetapkan PDF. Jangan reset database bersama atau mengunggah password/key dalam bukti.
+Catatan teknis pendamping disimpan di [arsip bukti](../../arsip/catatan-bukti/README.md). Catatan tersebut bukan tambahan berkas yang diwajibkan PDF, tetapi dipertahankan untuk penelusuran. Data dan hasil pengujian tidak diubah saat penataan.
