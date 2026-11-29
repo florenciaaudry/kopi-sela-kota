@@ -6,7 +6,7 @@ Sumber: [laporan backend](../../pdf-fixture-results.json), [catatan browser asli
 
 ## Bagian yang masih harus dibuktikan
 
-- T-30: catatan terakhir hanya memulai Hold untuk natural expiry. Bukti pemeriksaan setelah jatuh tempo dan pengulangan pemeriksaan tanpa perubahan tambahan belum ada dalam catatan ini.
+- T-30: pemeriksaan browser 29 November menambahkan bukti Hold historis Expired, reservasi kedua baris nol, Receipt/Journal Entries nol, satu audit System expire dan hasil sama setelah refresh. Ini melengkapi observasi pasca-expiry, tetapi bukan pengulangan waktu fixture 09.06–09.16 atau seluruh rantai T-30 dari baseline baru.
 - T-16, T-20, T-26, T-28, T-30, T-32 dan T-34: beberapa pembuktian penolakan/replay/jumlah posting memakai backend atau SQL/RPC. Jangan menyebut semuanya sebagai alur klik browser.
 - T-09, T-29, T-33, T-35 dan skenario terkait: tanggal/jam atau prasyarat disesuaikan/disiapkan di luar alur klik. Kesesuaian setiap langkah dan angka harus ditinjau dengan ketentuan di bawah.
 - Verifikasi visual tiap bukti terhadap seluruh dokumen, audit, jurnal dan kondisi sebelum/sesudah yang diwajibkan tetap diperlukan. File yang ada tidak otomatis mengubah status menjadi lengkap.
@@ -666,6 +666,18 @@ Situasi: Setelah T-29 (fixture): pada 09.06 ulangi konfirmasi P00001 dan ajukan 
 - [T-30-oversell.txt](./T-29_T-30/T-30-oversell.txt)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
+
+
+### Tambahan pemeriksaan browser QA — 29 November 2026
+
+Login Owner QA berhasil. HOLD/00001 historis berisi CBW-250 × 2 dan TEH-250 × 1, dibuat 19 November 11.21.28 WIB, Hold Until 11.31.28 WIB. Status Expired; Reserved Quantity kedua baris 0; Receipt (0); Journal Entries (0). Audit memperlihatkan satu aksi System expire pada 11.32.00 WIB. Sesudah refresh angka, status dan dua baris audit tetap sama. Tidak ada transaksi baru atau reset saat pemeriksaan ini. Customer pada dokumen ini kosong, sehingga bukan bukti fixture C06 persis.
+
+- [Screenshot sebelum refresh](T-29_T-30/T-30-expired-live-20261129.png)
+- [Catatan sebelum refresh](T-29_T-30/T-30-expired-live-20261129.txt)
+- [Screenshot setelah refresh](T-29_T-30/T-30-expired-refresh-20261129.png)
+- [Catatan setelah refresh](T-29_T-30/T-30-expired-refresh-20261129.txt)
+
+Pemulihan baseline untuk mengulang fixture belum dilakukan: dashboard Supabase meminta login. Data QA yang tampil sudah mengandung histori latihan dan tidak sama dengan baseline. Data presentasi tidak diubah.
 
 ## T-31
 

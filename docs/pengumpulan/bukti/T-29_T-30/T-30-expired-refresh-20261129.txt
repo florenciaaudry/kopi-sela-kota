@@ -1,0 +1,135 @@
+- link "Langsung ke isi halaman":
+  - /url: "#main-content"
+- banner:
+  - link "Kopi Sela Kota Dashboard":
+    - /url: /
+    - text: ks.
+  - generic "Buka daftar aplikasi":
+    - generic: ▦
+    - generic: Apps
+  - generic: Owner
+  - button "Keluar"
+- status: QA · Khusus latihan. Transaksi tersimpan di database uji dan tidak mengubah data presentasi.
+- main:
+  - navigation "Document navigation":
+    - link "Back to Point of Sale":
+      - /url: /pos
+      - generic: ←
+      - text: Point of Sale
+    - generic: /
+    - generic: HOLD/00001
+  - paragraph: Order on Hold
+  - heading "HOLD/00001" [level=1]
+  - generic: Expired
+  - navigation "Related Documents":
+    - link "Receipt (0)":
+      - /url: "#related-1"
+    - link "Journal Entries (0)":
+      - /url: "#related-2"
+  - heading "Details" [level=2]
+  - term: POS Session
+  - definition:
+    - link "POS/00001":
+      - /url: /documents/session/POS~00001?from=%2Fdocuments%2Fhold%2FHOLD%7E00001%3Ffrom%3D%252Fpos
+  - term: Customer
+  - definition: —
+  - term: Created On
+  - definition: 19/11/2026, 11.21.28 WIB
+  - term: Hold Until
+  - definition: 19/11/2026, 11.31.28 WIB
+  - heading "Order Lines" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Product"
+  - option "Quantity"
+  - option "Unit Price"
+  - option "Untaxed Amount"
+  - option "PBJT"
+  - option "Reserved Quantity"
+  - status: 2 dari 2 data dimuat
+  - table:
+    - rowgroup:
+      - row "Product Quantity Unit Price Untaxed Amount PBJT Reserved Quantity":
+        - columnheader "Product"
+        - columnheader "Quantity"
+        - columnheader "Unit Price"
+        - columnheader "Untaxed Amount"
+        - columnheader "PBJT"
+        - columnheader "Reserved Quantity"
+    - rowgroup:
+      - row "CBW-250 2 Rp 30.000 Rp 60.000 Rp 6.000 0":
+        - cell "CBW-250":
+          - link "CBW-250":
+            - /url: /documents/product/CBW-250?from=%2Fdocuments%2Fhold%2FHOLD%7E00001%3Ffrom%3D%252Fpos
+        - cell "2"
+        - cell "Rp 30.000"
+        - cell "Rp 60.000"
+        - cell "Rp 6.000"
+        - cell "0"
+      - row "TEH-250 1 Rp 6.000 Rp 6.000 Rp 600 0":
+        - cell "TEH-250":
+          - link "TEH-250":
+            - /url: /documents/product/TEH-250?from=%2Fdocuments%2Fhold%2FHOLD%7E00001%3Ffrom%3D%252Fpos
+        - cell "1"
+        - cell "Rp 6.000"
+        - cell "Rp 6.000"
+        - cell "Rp 600"
+        - cell "0"
+  - heading "Receipt" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Total"
+  - status: 0 dari 0 data dimuat
+  - paragraph: Belum ada data.
+  - heading "Journal Entries" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Semua" [selected]
+  - option "Tanpa pengelompokan" [selected]
+  - option "Reference"
+  - option "Date"
+  - option "Memo"
+  - option "Status"
+  - status: 0 dari 0 data dimuat
+  - paragraph: Belum ada data.
+  - heading "Audit / History" [level=2]
+  - generic: Search
+  - searchbox "Search"
+  - generic "Filters & Group By ▾"
+  - option "Tanpa pengelompokan" [selected]
+  - option "User"
+  - option "Action"
+  - option "Date & Time (WIB)"
+  - status: 2 dari 2 data dimuat
+  - table:
+    - rowgroup:
+      - row "User Action Date & Time (WIB)":
+        - columnheader "User"
+        - columnheader "Action"
+        - columnheader "Date & Time (WIB)"
+    - rowgroup:
+      - row "System expire 19/11/2026, 11.32.00":
+        - cell "System"
+        - cell "expire"
+        - cell "19/11/2026, 11.32.00"
+      - row "Maya Kusuma create 19/11/2026, 11.21.28":
+        - cell "Maya Kusuma"
+        - cell "create"
+        - cell "19/11/2026, 11.21.28"
+  - heading "Log Notes" [level=2]
+  - paragraph: Catatan internal tersimpan bersama dokumen dan identitas penulis.
+  - paragraph: Belum ada catatan.
+  - generic: New Log Note
+  - textbox "New Log Note":
+    - /placeholder: Tulis catatan terkait dokumen ini…
+  - button "Log Note"
+- contentinfo:
+  - generic: Kopi Sela Kota
+  - generic: Tebet, Jakarta · Rupiah (IDR)
+- alert
