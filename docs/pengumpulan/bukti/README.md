@@ -1,5 +1,7 @@
 # Indeks bukti pengujian
 
+Buka [laporan per skenario T-01–T-36](hasil-uji-T01-T36.md): ketentuan PDF, hasil aktual, hasil backend, tautan bukti dan bagian yang belum lengkap.
+
 Lihat [indeks.csv](./indeks.csv) untuk folder pasangan T-01–T-36. Gambar dan teks disalin dari audit browser QA 18–19 November 2026; catatan aslinya ada pada catatan-browser-20261118-19.json.
 
 Setiap folder hanya memuat berkas berawalan ID skenario terkait. Folder kosong berarti belum ada berkas cocok dalam sumber ini, bukan otomatis tes gagal atau belum pernah dilakukan. Label PASS dalam catatan adalah hasil langkah yang dijelaskan, bukan sertifikat kelulusan seluruh skenario.
