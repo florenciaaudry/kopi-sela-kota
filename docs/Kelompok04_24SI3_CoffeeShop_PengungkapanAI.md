@@ -7,3 +7,5 @@ Evaluasi sistem mengacu pada kebutuhan dalam PDF dan bukti yang tercatat pada Te
 Contoh perbaikan adalah navigasi setelah Create Invoice dan Payment agar membuka invoice terkait, serta pembedaan status Paid dan Settled berdasarkan pembayaran atau Credit Note.
 
 Kelompok bertanggung jawab meninjau hasil akhir, memahami alur sistem, menjelaskan keputusan implementasi, serta menyampaikan hasil pengujian dan kontribusi sesuai pekerjaan yang dilakukan.
+
+Florencia Audry bertanggung jawab atas pengelolaan repositori, penataan dokumen, dan pengumpulan bukti pengujian kelompok.
