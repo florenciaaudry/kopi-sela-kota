@@ -1,8 +1,8 @@
-# Team Agreement — usulan untuk disepakati
+# Team Agreement — Kelompok 04, 24SI3
 
-Disiapkan 26 November 2026. Ini usulan kerja berdasarkan pembagian tanggung jawab, belum merupakan persetujuan seluruh anggota.
+Disiapkan 26 November 2026. Seluruh anggota menyetujui kesepakatan ini pada 29 November 2026, berdasarkan konfirmasi koordinator kelompok, Florencia Audry.
 
-| Topik | Usulan kesepakatan |
+| Topik | Kesepakatan |
 |---|---|
 | Anggota | Florencia Audry (03081240032), Roger Taiman (03081240049), Fanny Anggata (03081240045) |
 | Pembagian | Mengikuti Role Assignment Sheet dan tugas-anggota.md; pekerjaan aktual dicatat dengan bukti |
@@ -20,8 +20,8 @@ Disiapkan 26 November 2026. Ini usulan kerja berdasarkan pembagian tanggung jawa
 
 | Anggota | Tanggal persetujuan | Status |
 |---|---|---|
-| Florencia Audry | Belum dicatat | Usulan siap ditinjau |
-| Roger Taiman | Belum dicatat | Menunggu persetujuan anggota |
-| Fanny Anggata | Belum dicatat | Menunggu persetujuan anggota |
+| Florencia Audry | 29 November 2026 | Disetujui |
+| Roger Taiman | 29 November 2026 | Disetujui; dikonfirmasi melalui koordinator |
+| Fanny Anggata | 29 November 2026 | Disetujui; dikonfirmasi melalui koordinator |
 
-Catat persetujuan yang benar-benar diberikan; jangan mengisi tanggal atau menyatakan semua anggota setuju tanpa konfirmasi.
+Perubahan kesepakatan berikutnya dibahas kembali bersama anggota.
