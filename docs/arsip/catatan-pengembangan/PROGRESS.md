@@ -40,7 +40,7 @@ Semua kuantitas stok perusahaan, piutang belum lunas, dan saldo setiap akun jurn
 ## Landasan proyek
 
 - [x] Menelaah PDF spesifikasi 43 halaman, termasuk SR-01–SR-20, F-01–F-21, wireframe, dataset, dan T-01–T-36.
-- [x] Mencatat konflik kebutuhan dan keputusan baseline di [Decision Log](../../decision-log.md).
+- [x] Mencatat konflik kebutuhan dan keputusan baseline di [Decision Log](../../Kelompok04_24SI3_CoffeeShop_DecisionLog.md).
 - [x] Menyusun dokumentasi arsitektur, matriks keterlacakan, pemetaan dataset, test results, defect log, pengungkapan AI, serta dokumen tim draf.
 - [x] Menyiapkan migrasi pondasi, seed baseline, autentikasi Supabase, RLS baca, role Owner/staf, dan halaman login.
 - [x] Mempertahankan mode demo lokal berlabel jelas hanya jika Supabase sama sekali belum dikonfigurasi; error konfigurasi/database tidak dialihkan ke demo.
@@ -55,7 +55,7 @@ Semua kuantitas stok perusahaan, piutang belum lunas, dan saldo setiap akun jurn
 - [x] Menghubungkan halaman Sales, CRM, Purchase, Inventory, Accounting, Invoicing, POS, dan Returns ke query Supabase dan RPC; tidak memakai localStorage/fixture saat konfigurasi Supabase aktif.
 - [x] Menambahkan pilihan pelanggan opsional pada penjualan POS langsung lunas, penyimpanan customer pada struk, dan pemeriksaan konsistensi customer saat replay idempotency; jalur ini tidak membuat piutang atau melonggarkan limit kredit.
 - [x] Mengubah generator SQL agar membuat bundle fresh-project [`setup.sql`](../../../supabase/setup.sql) dan bundle migrasi incremental [`apply-transactions.sql`](../../../supabase/apply-transactions.sql).
-- [x] Menjalankan TypeScript, ESLint, production build, dan parse semua migrasi/bundle setelah audit navigasi, batas hold, dan customer-link POS; hasil aktual dicatat di [Test Results](../../test-results.md).
+- [x] Menjalankan TypeScript, ESLint, production build, dan parse semua migrasi/bundle setelah audit navigasi, batas hold, dan customer-link POS; hasil aktual dicatat di [Test Results](../../Kelompok04_24SI3_CoffeeShop_RiwayatTestResults.md).
 
 ## Audit spesifikasi dan penyempurnaan
 

@@ -9,4 +9,4 @@
 - [Pedoman UI](ui-ux-guidelines.md)
 - [Panduan penggunaan PDF historis](Panduan-Penggunaan-dan-Verifikasi-Kopi-Sela-Kota.pdf)
 
-Panduan bertanggal lama dibaca bersama [hasil pemeriksaan terbaru](../pengumpulan/bukti/rekap-tetap.md).
+Panduan bertanggal lama dibaca bersama [hasil pemeriksaan terbaru](../pengumpulan/bukti/Kelompok04_24SI3_CoffeeShop_RekapPengujian.md).

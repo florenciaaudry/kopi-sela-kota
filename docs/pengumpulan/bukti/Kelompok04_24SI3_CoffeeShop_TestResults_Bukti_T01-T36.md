@@ -2,7 +2,7 @@
 
 Disusun 29 November 2026 dari ketentuan PDF dan bukti yang tersimpan. Ini audit dokumentasi, bukan pelaksanaan tes baru. Setiap ID memiliki berkas bukti; tidak seluruhnya membuktikan semua langkah melalui browser dengan fixture persis. PASS backend hanya berlaku untuk suite terisolasi sesuai laporan sumber.
 
-Sumber: [laporan backend](../../arsip/hasil-teknis/pdf-fixture-results.json), [catatan browser asli](../../arsip/catatan-bukti/catatan-browser-20261118-19.json), [indeks berkas](indeks.csv). Tanggal/jam dan prasyarat sebagian pengujian browser berbeda dari fixture PDF; beberapa replay dilakukan lewat SQL/RPC, bukan klik browser.
+Sumber: [laporan backend](../../arsip/hasil-teknis/pdf-fixture-results.json), [catatan browser asli](../../arsip/catatan-bukti/catatan-browser-20261118-19.json), [indeks berkas](Kelompok04_24SI3_CoffeeShop_IndeksScreenshot.csv). Tanggal/jam dan prasyarat sebagian pengujian browser berbeda dari fixture PDF; beberapa replay dilakukan lewat SQL/RPC, bukan klik browser.
 
 ## Bagian yang masih harus dibuktikan
 
@@ -26,8 +26,8 @@ Situasi: Owner masuk dan membuka beranda seed awal. Hasil harapan: Terlihat 7 ap
 
 **Berkas bukti:**
 
-- [T-01-inventory.png](./T-01_T-02/T-01-inventory.png)
-- [T-01.png](./T-01_T-02/T-01.png)
+- [Kelompok04_24SI3_CoffeeShop_T-01-inventory.png](T-01_T-02/Kelompok04_24SI3_CoffeeShop_T-01-inventory.png)
+- [Kelompok04_24SI3_CoffeeShop_T-01.png](T-01_T-02/Kelompok04_24SI3_CoffeeShop_T-01.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -46,8 +46,8 @@ Situasi: Cashier membuka alamat jurnal secara langsung; lalu memuat ulang berand
 
 **Berkas bukti:**
 
-- [T-02-denied.png](./T-01_T-02/T-02-denied.png)
-- [T-02.png](./T-01_T-02/T-02.png)
+- [Kelompok04_24SI3_CoffeeShop_T-02-denied.png](T-01_T-02/Kelompok04_24SI3_CoffeeShop_T-02-denied.png)
+- [Kelompok04_24SI3_CoffeeShop_T-02.png](T-01_T-02/Kelompok04_24SI3_CoffeeShop_T-02.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -66,8 +66,8 @@ Situasi: Sales membuka C06, menyimpan termin COD dan credit limit 0, lalu membac
 
 **Berkas bukti:**
 
-- [T-03-C06.png](./T-03_T-04/T-03-C06.png)
-- [T-03.png](./T-03_T-04/T-03.png)
+- [Kelompok04_24SI3_CoffeeShop_T-03-C06.png](T-03_T-04/Kelompok04_24SI3_CoffeeShop_T-03-C06.png)
+- [Kelompok04_24SI3_CoffeeShop_T-03.png](T-03_T-04/Kelompok04_24SI3_CoffeeShop_T-03.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -87,9 +87,9 @@ Situasi: C02 meminta kredit untuk 3 CBW-250 @ Rp30.000, tanpa diskon, dari WH-TB
 
 **Berkas bukti:**
 
-- [T-04-exposure.png](./T-03_T-04/T-04-exposure.png)
-- [T-04-orders.png](./T-03_T-04/T-04-orders.png)
-- [T-04.png](./T-03_T-04/T-04.png)
+- [Kelompok04_24SI3_CoffeeShop_T-04-exposure.png](T-03_T-04/Kelompok04_24SI3_CoffeeShop_T-04-exposure.png)
+- [Kelompok04_24SI3_CoffeeShop_T-04-orders.png](T-03_T-04/Kelompok04_24SI3_CoffeeShop_T-04-orders.png)
+- [Kelompok04_24SI3_CoffeeShop_T-04.png](T-03_T-04/Kelompok04_24SI3_CoffeeShop_T-04.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -108,8 +108,8 @@ Situasi: Warehouse membandingkan kartu CBW-250 dan CBW-500 tanpa mengubah data. 
 
 **Berkas bukti:**
 
-- [T-05-CBW250.png](./T-05_T-06/T-05-CBW250.png)
-- [T-05.png](./T-05_T-06/T-05.png)
+- [Kelompok04_24SI3_CoffeeShop_T-05-CBW250.png](T-05_T-06/Kelompok04_24SI3_CoffeeShop_T-05-CBW250.png)
+- [Kelompok04_24SI3_CoffeeShop_T-05.png](T-05_T-06/Kelompok04_24SI3_CoffeeShop_T-05.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -129,9 +129,9 @@ Situasi: Owner mencoba SKU CBW-250 duplikat, lalu mengubah harga katalog CBW-250
 
 **Berkas bukti:**
 
-- [T-06-duplicate.png](./T-05_T-06/T-06-duplicate.png)
-- [T-06-price.png](./T-05_T-06/T-06-price.png)
-- [T-06.png](./T-05_T-06/T-06.png)
+- [Kelompok04_24SI3_CoffeeShop_T-06-duplicate.png](T-05_T-06/Kelompok04_24SI3_CoffeeShop_T-06-duplicate.png)
+- [Kelompok04_24SI3_CoffeeShop_T-06-price.png](T-05_T-06/Kelompok04_24SI3_CoffeeShop_T-06-price.png)
+- [Kelompok04_24SI3_CoffeeShop_T-06.png](T-05_T-06/Kelompok04_24SI3_CoffeeShop_T-06.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -149,7 +149,7 @@ Situasi: Sales mengubah L00001 menjadi Opportunity pada tahap Qualified tanpa me
 
 **Berkas bukti:**
 
-- [T-07.png](./T-07_T-08/T-07.png)
+- [Kelompok04_24SI3_CoffeeShop_T-07.png](T-07_T-08/Kelompok04_24SI3_CoffeeShop_T-07.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -168,8 +168,8 @@ Situasi: Sales mencoba menandai peluang L00001 sebagai Lost tanpa alasan, kemudi
 
 **Berkas bukti:**
 
-- [T-08-empty.png](./T-07_T-08/T-08-empty.png)
-- [T-08.png](./T-07_T-08/T-08.png)
+- [Kelompok04_24SI3_CoffeeShop_T-08-empty.png](T-07_T-08/Kelompok04_24SI3_CoffeeShop_T-08-empty.png)
+- [Kelompok04_24SI3_CoffeeShop_T-08.png](T-07_T-08/Kelompok04_24SI3_CoffeeShop_T-08.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -189,9 +189,9 @@ Situasi: Setelah T-07 (fixture): peluang C03 dari L00001 menjadi Quotation 10 CB
 
 **Berkas bukti:**
 
-- [T-09-order.png](./T-09_T-10/T-09-order.png)
-- [T-09-preview.png](./T-09_T-10/T-09-preview.png)
-- [T-09.png](./T-09_T-10/T-09.png)
+- [Kelompok04_24SI3_CoffeeShop_T-09-order.png](T-09_T-10/Kelompok04_24SI3_CoffeeShop_T-09-order.png)
+- [Kelompok04_24SI3_CoffeeShop_T-09-preview.png](T-09_T-10/Kelompok04_24SI3_CoffeeShop_T-09-preview.png)
+- [Kelompok04_24SI3_CoffeeShop_T-09.png](T-09_T-10/Kelompok04_24SI3_CoffeeShop_T-09.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -212,10 +212,10 @@ Situasi: Sales membuat Quotation C03 sebanyak 10 CBW-250 dengan diskon 6%, tanpa
 
 **Berkas bukti:**
 
-- [T-10-approved.png](./T-09_T-10/T-10-approved.png)
-- [T-10-confirmed.png](./T-09_T-10/T-10-confirmed.png)
-- [T-10-over.png](./T-09_T-10/T-10-over.png)
-- [T-10-pending.png](./T-09_T-10/T-10-pending.png)
+- [Kelompok04_24SI3_CoffeeShop_T-10-approved.png](T-09_T-10/Kelompok04_24SI3_CoffeeShop_T-10-approved.png)
+- [Kelompok04_24SI3_CoffeeShop_T-10-confirmed.png](T-09_T-10/Kelompok04_24SI3_CoffeeShop_T-10-confirmed.png)
+- [Kelompok04_24SI3_CoffeeShop_T-10-over.png](T-09_T-10/Kelompok04_24SI3_CoffeeShop_T-10-over.png)
+- [Kelompok04_24SI3_CoffeeShop_T-10-pending.png](T-09_T-10/Kelompok04_24SI3_CoffeeShop_T-10-pending.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -235,9 +235,9 @@ Situasi: Setelah T-09 (fixture): Warehouse memvalidasi pengiriman 8 dari 10 CBW-
 
 **Berkas bukti:**
 
-- [T-11-inventory.png](./T-11_T-12/T-11-inventory.png)
-- [T-11-order.png](./T-11_T-12/T-11-order.png)
-- [T-11-stock.png](./T-11_T-12/T-11-stock.png)
+- [Kelompok04_24SI3_CoffeeShop_T-11-inventory.png](T-11_T-12/Kelompok04_24SI3_CoffeeShop_T-11-inventory.png)
+- [Kelompok04_24SI3_CoffeeShop_T-11-order.png](T-11_T-12/Kelompok04_24SI3_CoffeeShop_T-11-order.png)
+- [Kelompok04_24SI3_CoffeeShop_T-11-stock.png](T-11_T-12/Kelompok04_24SI3_CoffeeShop_T-11-stock.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -257,9 +257,9 @@ Situasi: Setelah T-11 (fixture): ajukan pengiriman 3 pada Backorder yang tersisa
 
 **Berkas bukti:**
 
-- [T-12-delivery.png](./T-11_T-12/T-12-delivery.png)
-- [T-12-over.png](./T-11_T-12/T-12-over.png)
-- [T-12-stock.png](./T-11_T-12/T-12-stock.png)
+- [Kelompok04_24SI3_CoffeeShop_T-12-delivery.png](T-11_T-12/Kelompok04_24SI3_CoffeeShop_T-12-delivery.png)
+- [Kelompok04_24SI3_CoffeeShop_T-12-over.png](T-11_T-12/Kelompok04_24SI3_CoffeeShop_T-12-over.png)
+- [Kelompok04_24SI3_CoffeeShop_T-12-stock.png](T-11_T-12/Kelompok04_24SI3_CoffeeShop_T-12-stock.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -277,7 +277,7 @@ Situasi: Warehouse mentransfer 5 CBW-250 dari WH-TBT ke CAFE-TBT. Hasil harapan:
 
 **Berkas bukti:**
 
-- [T-13.png](./T-13_T-14/T-13.png)
+- [Kelompok04_24SI3_CoffeeShop_T-13.png](T-13_T-14/Kelompok04_24SI3_CoffeeShop_T-13.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -295,7 +295,7 @@ Situasi: Warehouse mengajukan transfer 31 CBW-250 dari WH-TBT ke CAFE-TBT pada b
 
 **Berkas bukti:**
 
-- [T-14.png](./T-13_T-14/T-14.png)
+- [Kelompok04_24SI3_CoffeeShop_T-14.png](T-13_T-14/Kelompok04_24SI3_CoffeeShop_T-14.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -313,7 +313,7 @@ Situasi: Procurement membuat RFQ untuk V01 berisi 20 CBW-250, lalu mengonfirmasi
 
 **Berkas bukti:**
 
-- [T-15-order.png](./T-15_T-16/T-15-order.png)
+- [Kelompok04_24SI3_CoffeeShop_T-15-order.png](T-15_T-16/Kelompok04_24SI3_CoffeeShop_T-15-order.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -331,7 +331,7 @@ Situasi: Setelah T-15 (fixture): ulangi konfirmasi PO00002 dengan identitas peri
 
 **Berkas bukti:**
 
-- [T-16-ui-lock.png](./T-15_T-16/T-16-ui-lock.png)
+- [Kelompok04_24SI3_CoffeeShop_T-16-ui-lock.png](T-15_T-16/Kelompok04_24SI3_CoffeeShop_T-16-ui-lock.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -350,7 +350,7 @@ Situasi: Setelah T-15 (fixture): PO00002 menerima kedatangan 20 CBW-250 di WH-TB
 
 **Berkas bukti:**
 
-- [T-17-receipt.png](./T-17_T-18/T-17-receipt.png)
+- [Kelompok04_24SI3_CoffeeShop_T-17-receipt.png](T-17_T-18/Kelompok04_24SI3_CoffeeShop_T-17-receipt.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -368,7 +368,7 @@ Situasi: Pada PO00001, masukkan datang 20 CBW-250 tetapi diterima-baik 21 dan di
 
 **Berkas bukti:**
 
-- [T-18.png](./T-17_T-18/T-18.png)
+- [Kelompok04_24SI3_CoffeeShop_T-18.png](T-17_T-18/Kelompok04_24SI3_CoffeeShop_T-18.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -386,7 +386,7 @@ Situasi: Setelah T-11 (fixture): Finance mem-posting invoice untuk kuantitas C03
 
 **Berkas bukti:**
 
-- [T-19-invoice.png](./T-19_T-20/T-19-invoice.png)
+- [Kelompok04_24SI3_CoffeeShop_T-19-invoice.png](T-19_T-20/Kelompok04_24SI3_CoffeeShop_T-19-invoice.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -404,7 +404,7 @@ Situasi: Pada baseline, minta invoice final 10 CBW-250 dari S00001 yang belum me
 
 **Berkas bukti:**
 
-- [T-20-ui.png](./T-19_T-20/T-20-ui.png)
+- [Kelompok04_24SI3_CoffeeShop_T-20-ui.png](T-19_T-20/Kelompok04_24SI3_CoffeeShop_T-20-ui.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -422,7 +422,7 @@ Situasi: Setelah T-17 (fixture): Finance mem-posting Vendor Bill V01 untuk 16 CB
 
 **Berkas bukti:**
 
-- [T-21-bill.png](./T-21_T-22/T-21-bill.png)
+- [Kelompok04_24SI3_CoffeeShop_T-21-bill.png](T-21_T-22/Kelompok04_24SI3_CoffeeShop_T-21-bill.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -459,9 +459,9 @@ Situasi: Setelah T-19 (fixture): terima pembayaran C03 Rp100.000 melalui Bank pa
 
 **Berkas bukti:**
 
-- [T-23-balances.png](./T-23_T-24/T-23-balances.png)
-- [T-23-exposure.png](./T-23_T-24/T-23-exposure.png)
-- [T-23-payment.png](./T-23_T-24/T-23-payment.png)
+- [Kelompok04_24SI3_CoffeeShop_T-23-balances.png](T-23_T-24/Kelompok04_24SI3_CoffeeShop_T-23-balances.png)
+- [Kelompok04_24SI3_CoffeeShop_T-23-exposure.png](T-23_T-24/Kelompok04_24SI3_CoffeeShop_T-23-exposure.png)
+- [Kelompok04_24SI3_CoffeeShop_T-23-payment.png](T-23_T-24/Kelompok04_24SI3_CoffeeShop_T-23-payment.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -480,7 +480,7 @@ Situasi: Setelah T-21 (fixture): bayar Bill V01 Rp100.000 melalui Bank, lalu cob
 
 **Berkas bukti:**
 
-- [T-24-over.png](./T-23_T-24/T-24-over.png)
+- [Kelompok04_24SI3_CoffeeShop_T-24-over.png](T-23_T-24/Kelompok04_24SI3_CoffeeShop_T-24-over.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -498,7 +498,7 @@ Situasi: Setelah T-23 (fixture): Finance membaca Journal Entries dan General Led
 
 **Berkas bukti:**
 
-- [T-25.png](./T-25_T-26/T-25.png)
+- [Kelompok04_24SI3_CoffeeShop_T-25.png](T-25_T-26/Kelompok04_24SI3_CoffeeShop_T-25.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -516,7 +516,7 @@ Situasi: Setelah T-21 (fixture): ulangi peristiwa validasi Receipt dan posting B
 
 **Berkas bukti:**
 
-- [T-26-accounting.png](./T-25_T-26/T-26-accounting.png)
+- [Kelompok04_24SI3_CoffeeShop_T-26-accounting.png](T-25_T-26/Kelompok04_24SI3_CoffeeShop_T-26-accounting.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -534,7 +534,7 @@ Situasi: Cashier membuka POS/00001 dengan kas awal Rp100.000, tanpa pesanan. Has
 
 **Berkas bukti:**
 
-- [T-27-session.png](./T-27_T-28/T-27-session.png)
+- [Kelompok04_24SI3_CoffeeShop_T-27-session.png](T-27_T-28/Kelompok04_24SI3_CoffeeShop_T-27-session.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -555,9 +555,9 @@ Situasi: Setelah T-27 (fixture): tanpa penjualan, Cashier menghitung kas akhir R
 
 **Berkas bukti:**
 
-- [T-28-closed.png](./T-27_T-28/T-28-closed.png)
-- [T-28-pending.png](./T-27_T-28/T-28-pending.png)
-- [T-28-reason.png](./T-27_T-28/T-28-reason.png)
+- [Kelompok04_24SI3_CoffeeShop_T-28-closed.png](T-27_T-28/Kelompok04_24SI3_CoffeeShop_T-28-closed.png)
+- [Kelompok04_24SI3_CoffeeShop_T-28-pending.png](T-27_T-28/Kelompok04_24SI3_CoffeeShop_T-28-pending.png)
+- [Kelompok04_24SI3_CoffeeShop_T-28-reason.png](T-27_T-28/Kelompok04_24SI3_CoffeeShop_T-28-reason.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -577,8 +577,8 @@ Situasi: Setelah T-27 (fixture): pelanggan C06 menahan pesanan P00001 berisi 2 C
 
 **Berkas bukti:**
 
-- [T-29-click.png](./T-29_T-30/T-29-click.png)
-- [T-29-stock.png](./T-29_T-30/T-29-stock.png)
+- [Kelompok04_24SI3_CoffeeShop_T-29-click.png](T-29_T-30/Kelompok04_24SI3_CoffeeShop_T-29-click.png)
+- [Kelompok04_24SI3_CoffeeShop_T-29-stock.png](T-29_T-30/Kelompok04_24SI3_CoffeeShop_T-29-stock.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -598,9 +598,9 @@ Situasi: Setelah T-29 (fixture): pada 09.06 ulangi konfirmasi P00001 dan ajukan 
 
 **Berkas bukti:**
 
-- [T-30-cancel.png](./T-29_T-30/T-30-cancel.png)
-- [T-30-expiry-start.png](./T-29_T-30/T-30-expiry-start.png)
-- [T-30-oversell.png](./T-29_T-30/T-30-oversell.png)
+- [Kelompok04_24SI3_CoffeeShop_T-30-cancel.png](T-29_T-30/Kelompok04_24SI3_CoffeeShop_T-30-cancel.png)
+- [Kelompok04_24SI3_CoffeeShop_T-30-expiry-start.png](T-29_T-30/Kelompok04_24SI3_CoffeeShop_T-30-expiry-start.png)
+- [Kelompok04_24SI3_CoffeeShop_T-30-oversell.png](T-29_T-30/Kelompok04_24SI3_CoffeeShop_T-30-oversell.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -609,9 +609,9 @@ Situasi: Setelah T-29 (fixture): pada 09.06 ulangi konfirmasi P00001 dan ajukan 
 
 Login Owner QA berhasil. HOLD/00001 historis berisi CBW-250 × 2 dan TEH-250 × 1, dibuat 19 November 11.21.28 WIB, Hold Until 11.31.28 WIB. Status Expired; Reserved Quantity kedua baris 0; Receipt (0); Journal Entries (0). Audit memperlihatkan satu aksi System expire pada 11.32.00 WIB. Sesudah refresh angka, status dan dua baris audit tetap sama. Tidak ada transaksi baru atau reset saat pemeriksaan ini. Customer pada dokumen ini kosong, sehingga bukan bukti fixture C06 persis.
 
-- [Screenshot sebelum refresh](T-29_T-30/T-30-expired-live-20261129.png)
+- [Screenshot sebelum refresh](T-29_T-30/Kelompok04_24SI3_CoffeeShop_T-30-expired-live-20261129.png)
 - [Catatan sebelum refresh](../../arsip/catatan-bukti/T-29_T-30/T-30-expired-live-20261129.txt)
-- [Screenshot setelah refresh](T-29_T-30/T-30-expired-refresh-20261129.png)
+- [Screenshot setelah refresh](T-29_T-30/Kelompok04_24SI3_CoffeeShop_T-30-expired-refresh-20261129.png)
 - [Catatan setelah refresh](../../arsip/catatan-bukti/T-29_T-30/T-30-expired-refresh-20261129.txt)
 
 Pemulihan baseline untuk mengulang fixture belum dilakukan: dashboard Supabase meminta login. Data QA yang tampil sudah mengandung histori latihan dan tidak sama dengan baseline. Data presentasi tidak diubah.
@@ -633,8 +633,8 @@ Situasi: Setelah T-29 (fixture): sebelum pukul 09.10 WIB, bayar P00001 dengan Ca
 
 **Berkas bukti:**
 
-- [T-31-receipt.png](./T-31_T-32/T-31-receipt.png)
-- [T-31-report.png](./T-31_T-32/T-31-report.png)
+- [Kelompok04_24SI3_CoffeeShop_T-31-receipt.png](T-31_T-32/Kelompok04_24SI3_CoffeeShop_T-31-receipt.png)
+- [Kelompok04_24SI3_CoffeeShop_T-31-report.png](T-31_T-32/Kelompok04_24SI3_CoffeeShop_T-31-report.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -654,9 +654,9 @@ Situasi: Setelah T-29 (fixture): sebelum pukul 09.10 WIB masukkan Cash Rp39.600 
 
 **Berkas bukti:**
 
-- [T-32-cash-paid.png](./T-31_T-32/T-32-cash-paid.png)
-- [T-32-cash-partial.png](./T-31_T-32/T-32-cash-partial.png)
-- [T-32-insufficient.png](./T-31_T-32/T-32-insufficient.png)
+- [Kelompok04_24SI3_CoffeeShop_T-32-cash-paid.png](T-31_T-32/Kelompok04_24SI3_CoffeeShop_T-32-cash-paid.png)
+- [Kelompok04_24SI3_CoffeeShop_T-32-cash-partial.png](T-31_T-32/Kelompok04_24SI3_CoffeeShop_T-32-cash-partial.png)
+- [Kelompok04_24SI3_CoffeeShop_T-32-insufficient.png](T-31_T-32/Kelompok04_24SI3_CoffeeShop_T-32-insufficient.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -676,9 +676,9 @@ Situasi: Setelah T-19 (fixture): C03 mengembalikan 2 CBW-250 tersegel; Warehouse
 
 **Berkas bukti:**
 
-- [T-33-credit.png](./T-33_T-34/T-33-credit.png)
-- [T-33-inspection.png](./T-33_T-34/T-33-inspection.png)
-- [T-33-report.png](./T-33_T-34/T-33-report.png)
+- [Kelompok04_24SI3_CoffeeShop_T-33-credit.png](T-33_T-34/Kelompok04_24SI3_CoffeeShop_T-33-credit.png)
+- [Kelompok04_24SI3_CoffeeShop_T-33-inspection.png](T-33_T-34/Kelompok04_24SI3_CoffeeShop_T-33-inspection.png)
+- [Kelompok04_24SI3_CoffeeShop_T-33-report.png](T-33_T-34/Kelompok04_24SI3_CoffeeShop_T-33-report.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -700,11 +700,11 @@ Situasi: Setelah T-19 (fixture): 2 CBW-250 telah dibuka dan rusak; pengembalian 
 
 **Berkas bukti:**
 
-- [T-34-credit.png](./T-33_T-34/T-34-credit.png)
-- [T-34-inspection.png](./T-33_T-34/T-34-inspection.png)
-- [T-34-inventory.png](./T-33_T-34/T-34-inventory.png)
-- [T-34-over.png](./T-33_T-34/T-34-over.png)
-- [T-34-report.png](./T-33_T-34/T-34-report.png)
+- [Kelompok04_24SI3_CoffeeShop_T-34-credit.png](T-33_T-34/Kelompok04_24SI3_CoffeeShop_T-34-credit.png)
+- [Kelompok04_24SI3_CoffeeShop_T-34-inspection.png](T-33_T-34/Kelompok04_24SI3_CoffeeShop_T-34-inspection.png)
+- [Kelompok04_24SI3_CoffeeShop_T-34-inventory.png](T-33_T-34/Kelompok04_24SI3_CoffeeShop_T-34-inventory.png)
+- [Kelompok04_24SI3_CoffeeShop_T-34-over.png](T-33_T-34/Kelompok04_24SI3_CoffeeShop_T-34-over.png)
+- [Kelompok04_24SI3_CoffeeShop_T-34-report.png](T-33_T-34/Kelompok04_24SI3_CoffeeShop_T-34-report.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -722,7 +722,7 @@ Situasi: Setelah T-23 (fixture): Owner membuka Dashboard periode 20 Oktober 2026
 
 **Berkas bukti:**
 
-- [T-35.png](./T-35_T-36/T-35.png)
+- [Kelompok04_24SI3_CoffeeShop_T-35.png](T-35_T-36/Kelompok04_24SI3_CoffeeShop_T-35.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.
 
@@ -741,7 +741,7 @@ Situasi: Setelah T-35 (fixture): telusuri nilai penjualan ke invoice dan pesanan
 
 **Berkas bukti:**
 
-- [T-36-customer.png](./T-35_T-36/T-36-customer.png)
-- [T-36-invoice.png](./T-35_T-36/T-36-invoice.png)
+- [Kelompok04_24SI3_CoffeeShop_T-36-customer.png](T-35_T-36/Kelompok04_24SI3_CoffeeShop_T-36-customer.png)
+- [Kelompok04_24SI3_CoffeeShop_T-36-invoice.png](T-35_T-36/Kelompok04_24SI3_CoffeeShop_T-36-invoice.png)
 
 **Status kelengkapan:** bukti tersedia; kelulusan langkah tercatat mengikuti catatan di atas. Kelengkapan seluruh skenario browser dengan fixture persis belum disahkan oleh audit ini.

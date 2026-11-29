@@ -10,7 +10,7 @@ Jangan jalankan ulang setup.sql, seed, apply-transactions.sql, atau apply-pendin
 
 Status diperbarui 7 November 2026. Login enam role, alur browser Sales/Purchase/POS, Reporting dan integritas Hold memiliki bukti pengujian. Navigasi memakai Apps switcher pada topbar dan area kerja lebar penuh; CRM menyediakan List dan Kanban. Seluruh PDF/T-01–T-36 belum lengkap; lihat gap dan hasil terbaru di bawah.
 
-Tes role terbaru mencatat 120 PASS / 0 FAIL untuk login, profil, nama tokoh skenario, akses route, RLS, batas aksi lintas-role, logout, dan redirect. Regresi CRM/Sales/payment/POS lewat RPC dan rollback juga lulus pada data bersama yang sedang berjalan; regresi tersebut bukan fixture PDF bersih atau uji seluruh UI Cashier. Transaksi uji historis telah diposting ke database bersama dan tetap persisten. Jangan mengulang seed atau menghapus transaksi. Rincian ada di [hasil pengujian](../test-results.md) dan [laporan role](../arsip/hasil-teknis/role-test-results.json).
+Tes role terbaru mencatat 120 PASS / 0 FAIL untuk login, profil, nama tokoh skenario, akses route, RLS, batas aksi lintas-role, logout, dan redirect. Regresi CRM/Sales/payment/POS lewat RPC dan rollback juga lulus pada data bersama yang sedang berjalan; regresi tersebut bukan fixture PDF bersih atau uji seluruh UI Cashier. Transaksi uji historis telah diposting ke database bersama dan tetap persisten. Jangan mengulang seed atau menghapus transaksi. Rincian ada di [hasil pengujian](../Kelompok04_24SI3_CoffeeShop_RiwayatTestResults.md) dan [laporan role](../arsip/hasil-teknis/role-test-results.json).
 
 Satu dokumen gabungan untuk pengguna/klien tersedia di [Panduan Penggunaan dan Hasil Verifikasi](Panduan-Penggunaan-dan-Verifikasi-Kopi-Sela-Kota.pdf). Panduan tersebut bukan pengganti spesifikasi tugas atau bukti bahwa aplikasi siap produksi.
 
@@ -80,7 +80,7 @@ Database berisi transaksi rehearsal permanen. Jangan mengembalikan saldo ke base
 - Owner melalui browser: HOLD/00017 C06 → POSR00022, Cash Rp3.300 + Bank Rp3.300. Satu receipt/jurnal, PBJT Rp600, reservation consumed. Customer tersimpan sampai struk.
 - Sembilan kelompok regresi SQL rollback lulus, termasuk partial Delivery/invoice lanjutan, pembayaran parsial/overpay, replay, expiry dan Customer Hold. Stok dan jumlah dokumen tetap. Lihat migration-013-regression.json.
 - Reporting periode/saldo, drill-down jurnal dan detail invoice/payment diuji. Struk menolak printing bila rincian/tender tidak lengkap. Users & Permissions baca-saja dan Audit Log berjalan untuk Owner.
-- Pemeriksaan teknis, sumber saldo, dan bukti berada pada test-results.md, role-test-results.json, video-*-results.json, expiry-scheduler-results.json. PDF pengguna tunggal: Panduan-Penggunaan-dan-Verifikasi-Kopi-Sela-Kota.pdf v1.3.
+- Pemeriksaan teknis, sumber saldo, dan bukti berada pada Kelompok04_24SI3_CoffeeShop_RiwayatTestResults.md, role-test-results.json, video-*-results.json, expiry-scheduler-results.json. PDF pengguna tunggal: Panduan-Penggunaan-dan-Verifikasi-Kopi-Sela-Kota.pdf v1.3.
 
 ## Batasan dan lanjutan
 
@@ -92,7 +92,7 @@ Kelompok masih perlu merekam maksimal 10 menit, upload YouTube Unlisted, menguji
 
 ## Petunjuk sesi berikutnya
 
-Pull versi Git terbaru; baca PROGRESS.md, test-results.md dan requirements-traceability.md. Pertahankan perubahan teman, jangan membuat ulang proyek atau seed database bersama. Untuk fixture PDF bersih gunakan project uji terisolasi. Simpan kredensial hanya pada file lokal yang diabaikan Git; jangan memasukkan key administrator ke server aplikasi, PDF atau video.
+Pull versi Git terbaru; baca PROGRESS.md, Kelompok04_24SI3_CoffeeShop_RiwayatTestResults.md dan Kelompok04_24SI3_CoffeeShop_RequirementsTraceability.md. Pertahankan perubahan teman, jangan membuat ulang proyek atau seed database bersama. Untuk fixture PDF bersih gunakan project uji terisolasi. Simpan kredensial hanya pada file lokal yang diabaikan Git; jangan memasukkan key administrator ke server aplikasi, PDF atau video.
 
 
 ## Navigasi atas dan Demo Login Accounts — 7 November 2026

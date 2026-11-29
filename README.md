@@ -12,16 +12,16 @@ Pada halaman Login tersedia akun demonstrasi Owner, Sales, Warehouse, Procuremen
 
 | Bagian | Tautan |
 |---|---|
-| Arsitektur dan relasi data | [Architecture](docs/architecture.md) |
-| Keputusan bisnis | [Decision Log](docs/decision-log.md) |
-| Hasil pengujian | [Rekap tetap](docs/pengumpulan/bukti/rekap-tetap.md), [Test Results T-01–T-36](docs/pengumpulan/bukti/Test-Results-T01-T36.csv) |
+| Arsitektur dan relasi data | [Architecture](docs/Kelompok04_24SI3_CoffeeShop_Arsitektur_Data.md) |
+| Keputusan bisnis | [Decision Log](docs/Kelompok04_24SI3_CoffeeShop_DecisionLog.md) |
+| Hasil pengujian | [Rekap tetap](docs/pengumpulan/bukti/Kelompok04_24SI3_CoffeeShop_RekapPengujian.md), [Test Results T-01–T-36](docs/pengumpulan/bukti/Kelompok04_24SI3_CoffeeShop_TestResults_T01-T36.csv) |
 | Bukti antarmuka | [Indeks screenshot](docs/pengumpulan/bukti/README.md), [pemeriksaan 29 November](docs/pengumpulan/bukti/audit-akhir-20261129/README.md) |
-| Temuan dan perbaikan | [Defect Log](docs/defect-log.md) |
-| Dokumen kelompok | [Role Assignment](docs/role-assignment.md), [Team Agreement](docs/team-agreement.md), [kontribusi](docs/pengumpulan/kontribusi.csv), [histori Git](docs/pengumpulan/histori-git.csv) |
-| Penggunaan AI | [AI Disclosure](docs/ai-disclosure.md) |
+| Temuan dan perbaikan | [Defect Log](docs/Kelompok04_24SI3_CoffeeShop_DefectLog.md) |
+| Dokumen kelompok | [Role Assignment](docs/Kelompok04_24SI3_CoffeeShop_RoleAssignment.md), [Team Agreement](docs/Kelompok04_24SI3_CoffeeShop_TeamAgreement.md), [kontribusi](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_KontribusiTim.csv), [histori Git](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_HistoriGit.csv) |
+| Penggunaan AI | [AI Disclosure](docs/Kelompok04_24SI3_CoffeeShop_PengungkapanAI.md) |
 | Presentasi dan video | [Presentasi](docs/pengumpulan/presentasi/), status video pada [indeks pengumpulan](docs/pengumpulan/README.md) |
 
-**Status bukti:** 36/36 skenario backend tercatat PASS, dilengkapi pemeriksaan browser dan SQL/RPC dalam cakupan masing-masing. Ini bukan klaim seluruh skenario klik browser atau semua kombinasi layar telah diuji. Identitas/NIM, persetujuan tim, kontribusi aktual dan video yang belum final tercantum pada [checklist penyerahan](docs/pengumpulan/checklist-wajib.md).
+**Status bukti:** 36/36 skenario backend tercatat PASS, dilengkapi pemeriksaan browser dan SQL/RPC dalam cakupan masing-masing. Ini bukan klaim seluruh skenario klik browser atau semua kombinasi layar telah diuji. Identitas/NIM, persetujuan tim, kontribusi aktual dan video yang belum final tercantum pada [checklist penyerahan](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_ChecklistPenyerahan.md).
 
 ## Menjalankan aplikasi
 
@@ -50,7 +50,7 @@ Key admin opsional untuk Owner New User hanya dipakai server melalui `SUPABASE_S
 <details>
 <summary>Panduan teknis dan arsip pengembangan</summary>
 
-- [Peta folder kode dan dokumen](docs/pengumpulan/struktur-repositori.md)
+- [Peta folder kode dan dokumen](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_StrukturRepositori.md)
 - [Panduan pendukung](docs/panduan/README.md)
 - [Arsip hasil teknis dan catatan lama](docs/arsip/README.md)
 - Build: `npm run build`; pemeriksaan kode: `npm run typecheck`, `npm run lint`.

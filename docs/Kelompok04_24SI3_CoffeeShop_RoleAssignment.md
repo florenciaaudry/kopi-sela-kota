@@ -14,4 +14,4 @@ Semua anggota meninjau Decision Log, memahami Accounting dan Reporting, memeriks
 
 Implementasi dan integrasi yang dikerjakan Florencia dicatat sebagai kontribusi Florencia berdasarkan keterangan koordinator. Histori Git menjadi bukti tambahan, bukan satu-satunya ukuran kontribusi. Hasil review, pengujian dan dokumentasi Roger/Fanny dicatat setelah dilakukan; jangan mengisi hasil atau persetujuan yang belum terjadi.
 
-Lihat [rencana kerja per anggota](pengumpulan/tugas-anggota.md), [tabel kontribusi](pengumpulan/kontribusi.csv), dan [histori Git](pengumpulan/histori-git.csv).
+Lihat [rencana kerja per anggota](pengumpulan/Kelompok04_24SI3_CoffeeShop_PembagianTugas.md), [tabel kontribusi](pengumpulan/Kelompok04_24SI3_CoffeeShop_KontribusiTim.csv), dan [histori Git](pengumpulan/Kelompok04_24SI3_CoffeeShop_HistoriGit.csv).

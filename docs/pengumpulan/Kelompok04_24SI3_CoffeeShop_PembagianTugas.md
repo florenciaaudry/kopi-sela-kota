@@ -14,7 +14,7 @@ Status: penugasan, bukan laporan kelulusan baru. F/T di bawah adalah cakupan yan
 2. Ikuti fixture dan hasil yang diminta PDF; jangan mengganti langkah dengan contoh yang hanya mirip.
 3. Simpan screenshot di folder pasangan skenario yang sesuai, sertakan nomor dokumen dan kondisi sebelum/sesudah.
 4. Tambahkan tanggal, nama penguji, hasil aktual, PASS/FAIL/NOT TESTED dan tautan bukti. Jika belum selesai, tulis batasnya.
-5. Setelah selesai, perbarui kontribusi.csv dengan perubahan utama yang benar-benar dibuat, referensi F/T dan bukti review/commit.
+5. Setelah selesai, perbarui Kelompok04_24SI3_CoffeeShop_KontribusiTim.csv dengan perubahan utama yang benar-benar dibuat, referensi F/T dan bukti review/commit.
 
 ## Penyelesaian paket
 

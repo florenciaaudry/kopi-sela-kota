@@ -14,24 +14,24 @@ Tanggal penataan: 26 November 2026. Dokumen ini menjadi indeks pengumpulan; doku
 | Persyaratan halaman 40–41 PDF | Lokasi | Status |
 |---|---|---|
 | Cara menjalankan | [README](../../README.md), [handoff](../panduan/handoff.md) | Tersedia |
-| Diagram arsitektur dan data | [Architecture](../architecture.md) | Diperbarui sesuai struktur aplikasi |
-| Keputusan konflik | [Decision Log](../decision-log.md) | Tersedia; lengkapi pembelaan seluruh SR di presentasi |
-| T-01–T-36: harapan, aktual, hasil dan bukti | [Test Results](../test-results.md), [traceability](../requirements-traceability.md), [indeks bukti](./bukti/README.md) | Bukti browser lengkap belum terpenuhi |
-| Defect log | [Defect Log](../defect-log.md) | Tersedia, dibaca sesuai tanggal pengujian |
-| Pengungkapan AI | [AI disclosure](../ai-disclosure.md) | Diperbarui; alat anggota lain perlu konfirmasi |
-| Role Assignment Sheet | [Pembagian peran](../role-assignment.md) | Nama lengkap/NIM dan tanggung jawab tersedia; kesepakatan tim disetujui 29 November 2026 |
-| Team Agreement | [Kesepakatan](../team-agreement.md) | Disetujui seluruh anggota pada 29 November 2026 |
-| Kontribusi dan histori | [Kontribusi](./kontribusi.csv), [histori Git](./histori-git.csv) | Pemetaan individu perlu konfirmasi; author Git bukan seluruh bukti kontribusi |
+| Diagram arsitektur dan data | [Architecture](../Kelompok04_24SI3_CoffeeShop_Arsitektur_Data.md) | Diperbarui sesuai struktur aplikasi |
+| Keputusan konflik | [Decision Log](../Kelompok04_24SI3_CoffeeShop_DecisionLog.md) | Tersedia; lengkapi pembelaan seluruh SR di presentasi |
+| T-01–T-36: harapan, aktual, hasil dan bukti | [Test Results](../Kelompok04_24SI3_CoffeeShop_RiwayatTestResults.md), [traceability](../Kelompok04_24SI3_CoffeeShop_RequirementsTraceability.md), [indeks bukti](./bukti/README.md) | Bukti browser lengkap belum terpenuhi |
+| Defect log | [Defect Log](../Kelompok04_24SI3_CoffeeShop_DefectLog.md) | Tersedia, dibaca sesuai tanggal pengujian |
+| Pengungkapan AI | [AI disclosure](../Kelompok04_24SI3_CoffeeShop_PengungkapanAI.md) | Diperbarui; alat anggota lain perlu konfirmasi |
+| Role Assignment Sheet | [Pembagian peran](../Kelompok04_24SI3_CoffeeShop_RoleAssignment.md) | Nama lengkap/NIM dan tanggung jawab tersedia; kesepakatan tim disetujui 29 November 2026 |
+| Team Agreement | [Kesepakatan](../Kelompok04_24SI3_CoffeeShop_TeamAgreement.md) | Disetujui seluruh anggota pada 29 November 2026 |
+| Kontribusi dan histori | [Kontribusi](Kelompok04_24SI3_CoffeeShop_KontribusiTim.csv), [histori Git](Kelompok04_24SI3_CoffeeShop_HistoriGit.csv) | Pemetaan individu perlu konfirmasi; author Git bukan seluruh bukti kontribusi |
 | Slide dan Decision Defense | [Presentasi](./presentasi/) | PPT penyerahan 29 November tersedia, dengan identitas dan susunan 15 menit sesuai panduan |
 | Video | Belum ada tautan final yang diterima | Belum lengkap |
 
 ## Pembagian tanggung jawab
 
-Lihat [tugas per anggota](tugas-anggota.md). Pembagian sudah disusun; hasil aktual dan persetujuan tim tetap dicatat setelah dilaksanakan.
+Lihat [tugas per anggota](Kelompok04_24SI3_CoffeeShop_PembagianTugas.md). Pembagian sudah disusun; hasil aktual dan persetujuan tim tetap dicatat setelah dilaksanakan.
 
 ## Rekap pengujian yang tidak perlu diulang
 
-[Rekap tetap](bukti/rekap-tetap.md) merangkum hasil yang sudah valid. [Test Results T-01–T-36](bukti/Test-Results-T01-T36.csv) memuat harapan, aktual, hasil, metode dan bukti. Backend tercatat 36 PASS/0 FAIL; pengecualian browser tetap dijelaskan. Tes dibuka kembali hanya bila ada perubahan terkait, kegagalan atau bukti bertentangan.
+[Rekap tetap](bukti/Kelompok04_24SI3_CoffeeShop_RekapPengujian.md) merangkum hasil yang sudah valid. [Test Results T-01–T-36](bukti/Kelompok04_24SI3_CoffeeShop_TestResults_T01-T36.csv) memuat harapan, aktual, hasil, metode dan bukti. Backend tercatat 36 PASS/0 FAIL; pengecualian browser tetap dijelaskan. Tes dibuka kembali hanya bila ada perubahan terkait, kegagalan atau bukti bertentangan.
 
 ## Batas bukti
 
@@ -45,3 +45,7 @@ Hasil backend/RPC, pemeriksaan akses HTTP/RLS, screenshot visual dan pengujian k
 4. Periksa ulang tautan aplikasi dan akses role menjelang penyerahan. Verifikasi rilis terakhir yang tercatat bukan jaminan layanan selalu tersedia.
 
 Pola nama tugas: `Kelompok04_24SI3_CoffeeShop_NamaItem`. Kredensial diserahkan privat bersama tautan bila diminta penguji; jangan upload file environment, key admin, atau password ke GitHub.
+
+## Penamaan berkas
+
+Berkas penyerahan memakai awalan `Kelompok04_24SI3_CoffeeShop_`, termasuk dokumen, tabel kontribusi, presentasi dan screenshot. README.md tetap menjadi indeks yang ditampilkan GitHub. Nama folder kode, package.json dan konfigurasi aplikasi mengikuti kebutuhan proyek.

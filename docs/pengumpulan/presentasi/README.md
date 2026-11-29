@@ -1,6 +1,6 @@
 # Presentasi ERP Kopi Sela Kota
 
-Gunakan Kelompok04_24SI3_CoffeeShop_Presentasi_Penyerahan_20261129.pptx. Nama dan NIM tiga anggota sudah tercantum pada cover. Catatan pembicara tersedia di Notes tiap slide.
+Gunakan Kelompok04_24SI3_CoffeeShop_Presentasi.pptx. Nama dan NIM tiga anggota sudah tercantum pada cover. Catatan pembicara tersedia di Notes tiap slide.
 
 ## Susunan mengikuti panduan halaman 41
 

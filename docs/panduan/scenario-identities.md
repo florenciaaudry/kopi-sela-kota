@@ -19,7 +19,7 @@ Verifikasi: 120 PASS / 0 FAIL pada login password, profil, nama, SSR route, RLS 
 
 ## Cakupan PDF yang masih harus diselesaikan
 
-Matriks utama tetap `docs/requirements-traceability.md`. Jangan mengubah seluruh status menjadi selesai karena nama dan akses role sudah lulus.
+Matriks utama tetap `docs/Kelompok04_24SI3_CoffeeShop_RequirementsTraceability.md`. Jangan mengubah seluruh status menjadi selesai karena nama dan akses role sudah lulus.
 
 - Contacts dan Products: pengelolaan master/form belum memenuhi seluruh bidang wireframe.
 - Quotation dan RFQ: lifecycle dokumen awal belum lengkap; Sales Order dan Purchase Order saat ini dibuat langsung.

@@ -1,6 +1,6 @@
 # Test Results
 
-> **Indeks status penyerahan — 26 November 2026:** bukti deployment dan akses publik setelah audit 13 November tersedia pada [deployment](panduan/deployment.md) dan [hasil akses publik](arsip/hasil-teknis/public-role-test-results.json). Catatan bertanggal di bawah tetap historis. Bukti klik browser 18–19 November ada pada [indeks pengumpulan](pengumpulan/bukti/README.md); belum seluruh langkah T-01–T-36 dinyatakan lengkap. Lihat [checklist wajib](pengumpulan/checklist-wajib.md).
+> **Indeks status penyerahan — 26 November 2026:** bukti deployment dan akses publik setelah audit 13 November tersedia pada [deployment](panduan/deployment.md) dan [hasil akses publik](arsip/hasil-teknis/public-role-test-results.json). Catatan bertanggal di bawah tetap historis. Bukti klik browser 18–19 November ada pada [indeks pengumpulan](pengumpulan/bukti/README.md); belum seluruh langkah T-01–T-36 dinyatakan lengkap. Lihat [checklist wajib](pengumpulan/Kelompok04_24SI3_CoffeeShop_ChecklistPenyerahan.md).
 
 
 ## Audit browser terbaru — 13 November 2026
@@ -32,7 +32,7 @@ Semua kuantitas stok perusahaan, piutang belum lunas, dan saldo setiap akun jurn
 
 ## Catatan tahap sebelumnya (historis)
 
-T-01–T-36 belum dijalankan penuh sesuai fixture PDF. PDF sumber asli terbaca 43 halaman; matriks `docs/requirements-traceability.md` mencatat halaman, implementasi, tes, status, dan gap. Pada 5 Nov 2026 login Owner/dashboard serta satu siklus Sales/Purchase sampai lunas berhasil diuji live; transaksi itu persisten di database bersama. Pada 6 Nov pengguna mengonfirmasi migrasi 004–005 berhasil diterapkan; query halaman POS terautentikasi membaca kolom customer pada receipt tanpa error skema. Tidak ada seed, migrasi, atau transaksi POS baru yang dijalankan dalam pemeriksaan ini.
+T-01–T-36 belum dijalankan penuh sesuai fixture PDF. PDF sumber asli terbaca 43 halaman; matriks `docs/Kelompok04_24SI3_CoffeeShop_RequirementsTraceability.md` mencatat halaman, implementasi, tes, status, dan gap. Pada 5 Nov 2026 login Owner/dashboard serta satu siklus Sales/Purchase sampai lunas berhasil diuji live; transaksi itu persisten di database bersama. Pada 6 Nov pengguna mengonfirmasi migrasi 004–005 berhasil diterapkan; query halaman POS terautentikasi membaca kolom customer pada receipt tanpa error skema. Tidak ada seed, migrasi, atau transaksi POS baru yang dijalankan dalam pemeriksaan ini.
 
 ## Hasil terbaru yang menggantikan snapshot awal — 6 Nov 2026
 
