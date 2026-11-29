@@ -13,7 +13,7 @@ Diperiksa 26 November 2026 terhadap bagian Paket Penyerahan PDF halaman 40–41.
 | Test Results T-01–T-36 | [Test Results](../test-results.md), [fixture backend](../arsip/hasil-teknis/pdf-fixture-results.json), [indeks bukti](bukti/indeks.csv) | 36 ID backend tersedia; hasil harapan/aktual/bukti lengkap per langkah browser belum seluruhnya dibuktikan |
 | Defect log | [Defect Log](../defect-log.md) | Ada; status mengikuti bukti/tanggal masing-masing |
 | Pengungkapan alat AI | [AI disclosure](../ai-disclosure.md) | Ada; alat dan lingkup seluruh anggota masih perlu konfirmasi |
-| Role Assignment Sheet | [Pembagian peran](../role-assignment.md) | Draf; nama lengkap/NIM dan pembagian aktual belum dikonfirmasi |
+| Role Assignment Sheet | [Pembagian peran](../role-assignment.md) | Nama lengkap/NIM dan penugasan tersedia; kontribusi aktual tetap mengikuti bukti |
 | Team Agreement | [Kesepakatan](../team-agreement.md) | Draf belum disetujui anggota |
 | Kontribusi: anggota, peran, modul, F-xx, T-xx, perubahan utama | [Kontribusi](kontribusi.csv) | Struktur tersedia; pemetaan aktual belum lengkap |
 | Histori setiap anggota | [Histori Git](histori-git.csv) | Ekspor 28 commit sebelum penataan tersedia; pemetaan author dan bukti kontribusi non-kode perlu konfirmasi |

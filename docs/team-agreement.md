@@ -4,7 +4,7 @@ Disiapkan 26 November 2026. Ini usulan kerja berdasarkan pembagian tanggung jawa
 
 | Topik | Usulan kesepakatan |
 |---|---|
-| Anggota | Florencia, Roger, Fanny; nama lengkap/NIM dilengkapi sebelum penyerahan |
+| Anggota | Florencia Audry (03081240032), Roger Taiman (03081240049), Fanny Anggata (03081240045) |
 | Pembagian | Mengikuti Role Assignment Sheet dan tugas-anggota.md; pekerjaan aktual dicatat dengan bukti |
 | Koordinasi | Melaporkan kemajuan, kendala dan pekerjaan berikutnya di kanal kelompok; jadwal dan kanal final dikonfirmasi anggota |
 | Perubahan | Menjelaskan alasan dan dampak; perubahan aturan bisnis ditinjau bersama terhadap PDF, perubahan kode ditinjau sebelum digabung |
@@ -20,8 +20,8 @@ Disiapkan 26 November 2026. Ini usulan kerja berdasarkan pembagian tanggung jawa
 
 | Anggota | Tanggal persetujuan | Status |
 |---|---|---|
-| Florencia | Belum dicatat | Usulan siap ditinjau |
-| Roger | Belum dicatat | Menunggu persetujuan anggota |
-| Fanny | Belum dicatat | Menunggu persetujuan anggota |
+| Florencia Audry | Belum dicatat | Usulan siap ditinjau |
+| Roger Taiman | Belum dicatat | Menunggu persetujuan anggota |
+| Fanny Anggata | Belum dicatat | Menunggu persetujuan anggota |
 
 Catat persetujuan yang benar-benar diberikan; jangan mengisi tanggal atau menyatakan semua anggota setuju tanpa konfirmasi.
