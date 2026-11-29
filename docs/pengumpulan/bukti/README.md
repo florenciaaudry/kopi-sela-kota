@@ -1,5 +1,7 @@
 # Indeks bukti pengujian
 
+**Mulai di sini:** [rekap tetap hasil uji](rekap-tetap.md) dan [Test Results 36 skenario (CSV)](Test-Results-T01-T36.csv). Rekap membedakan tes yang sudah memiliki bukti dari pengecualian yang belum ditutup. [Manifest SHA-256](manifest-bukti.csv) mencatat berkas bukti agar tidak tertukar.
+
 Buka [laporan per skenario T-01–T-36](hasil-uji-T01-T36.md): ketentuan PDF, hasil aktual, hasil backend, tautan bukti dan bagian yang belum lengkap.
 
 Lihat [indeks.csv](./indeks.csv) untuk folder pasangan T-01–T-36. Gambar dan teks disalin dari audit browser QA 18–19 November 2026; catatan aslinya ada pada catatan-browser-20261118-19.json.

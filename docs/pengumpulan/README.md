@@ -29,6 +29,10 @@ Tanggal penataan: 26 November 2026. Dokumen ini menjadi indeks pengumpulan; doku
 
 Lihat [tugas per anggota](tugas-anggota.md). Pembagian sudah disusun; hasil aktual dan persetujuan tim tetap dicatat setelah dilaksanakan.
 
+## Rekap pengujian yang tidak perlu diulang
+
+[Rekap tetap](bukti/rekap-tetap.md) merangkum hasil yang sudah valid. [Test Results T-01–T-36](bukti/Test-Results-T01-T36.csv) memuat harapan, aktual, hasil, metode dan bukti. Backend tercatat 36 PASS/0 FAIL; pengecualian browser tetap dijelaskan. Tes dibuka kembali hanya bila ada perubahan terkait, kegagalan atau bukti bertentangan.
+
 ## Batas bukti
 
 Hasil backend/RPC, pemeriksaan akses HTTP/RLS, screenshot visual dan pengujian klik browser merupakan jenis bukti berbeda. Angka PASS pada satu jenis tidak membuktikan seluruh alur T-01–T-36 melalui browser. File bukti disalin sebagaimana tercatat pada 18–19 November; tidak dinyatakan sebagai pengujian ulang 26 November. Pengulangan baseline dilakukan hanya pada QA, bukan database bersama.
