@@ -1,7 +1,7 @@
 {
   "date": "2026-11-06",
   "project": "tswkkutgqayvxwzepqfs",
-  "role_access": { "passed": 114, "failed": 0, "report": "docs/role-test-results.json" },
+  "role_access": { "passed": 114, "failed": 0, "report": "docs/arsip/hasil-teknis/role-test-results.json" },
   "database_patch": {
     "function": "public.complete_pos_hold(text,jsonb,text)",
     "migration": "202611060008_fix_complete_pos_hold_tender_record.sql",

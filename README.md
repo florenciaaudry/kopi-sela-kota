@@ -1,61 +1,59 @@
-# ERP Coffee Shop — Kopi Sela Kota
+# Kopi Sela Kota — ERP Coffee Shop
 
-Pondasi aplikasi ERP pembelajaran untuk Sales/CRM, Purchase/Inventory, Accounting/Invoicing, dan Point of Sale. Spesifikasi utama adalah PDF tugas yang diberikan.
+Aplikasi ERP pembelajaran Kelompok 04, kelas 24SI3, untuk menghubungkan Sales/CRM, Purchase, Inventory, Invoicing, Accounting dan Point of Sale sesuai skenario tugas.
 
-## Pengumpulan dan bukti
+## Akses aplikasi
 
-Mulai dari [indeks pengumpulan](./docs/pengumpulan/README.md): persyaratan PDF, slide, bukti screenshot, kontribusi, serta bagian yang masih perlu dilengkapi.
+**[Buka aplikasi](https://kopi-sela-kota.vercel.app)** · **[Paket pengumpulan](docs/pengumpulan/README.md)** · **[Dokumentasi utama](docs/README.md)**
 
-## Status
+Pada halaman Login tersedia akun demonstrasi Owner, Sales, Warehouse, Procurement, Finance dan Cashier sesuai konfigurasi server. Akun memakai data bersama; transaksi tersimpan. Password dan key admin tidak disertakan di repositori atau video.
 
-Aplikasi Next.js terhubung ke Supabase Auth dan PostgreSQL. **Web publik: https://kopi-sela-kota.vercel.app**. Deployment dan login Owner melalui browser terverifikasi 18 November 2026; pengujian Auth/HTTP/RLS enam role di URL publik: **180 PASS / 0 FAIL**. Pengujian browser dengan baseline PDF dilanjutkan pada Supabase QA terpisah. Aplikasi **belum dinyatakan lengkap atau siap produksi**: seluruh T-01–T-36 dan state visual belum selesai dibuktikan melalui browser. Lihat [progres](./docs/PROGRESS.md), [hasil akses publik](./docs/public-role-test-results.json), dan [deployment](./docs/deployment.md).
+## Dokumen penyerahan
 
-## Stack sasaran
+| Bagian | Tautan |
+|---|---|
+| Arsitektur dan relasi data | [Architecture](docs/architecture.md) |
+| Keputusan bisnis | [Decision Log](docs/decision-log.md) |
+| Hasil pengujian | [Rekap tetap](docs/pengumpulan/bukti/rekap-tetap.md), [Test Results T-01–T-36](docs/pengumpulan/bukti/Test-Results-T01-T36.csv) |
+| Bukti antarmuka | [Indeks screenshot](docs/pengumpulan/bukti/README.md), [pemeriksaan 29 November](docs/pengumpulan/bukti/audit-akhir-20261129/README.md) |
+| Temuan dan perbaikan | [Defect Log](docs/defect-log.md) |
+| Dokumen kelompok | [Role Assignment](docs/role-assignment.md), [Team Agreement](docs/team-agreement.md), [kontribusi](docs/pengumpulan/kontribusi.csv), [histori Git](docs/pengumpulan/histori-git.csv) |
+| Penggunaan AI | [AI Disclosure](docs/ai-disclosure.md) |
+| Presentasi dan video | [Presentasi](docs/pengumpulan/presentasi/), status video pada [indeks pengumpulan](docs/pengumpulan/README.md) |
 
-- Next.js App Router + TypeScript strict
-- Tailwind CSS
-- Supabase Auth + PostgreSQL/RLS
-- npm; deployment Vercel
+**Status bukti:** 36/36 skenario backend tercatat PASS, dilengkapi pemeriksaan browser dan SQL/RPC dalam cakupan masing-masing. Ini bukan klaim seluruh skenario klik browser atau semua kombinasi layar telah diuji. Identitas/NIM, persetujuan tim, kontribusi aktual dan video yang belum final tercantum pada [checklist penyerahan](docs/pengumpulan/checklist-wajib.md).
 
-## Menjalankan aplikasi di laptop baru
+## Menjalankan aplikasi
 
-Gunakan Node.js `>=20.9` dan npm. Clone branch `main`, jalankan `npm ci`, salin `.env.example` menjadi `.env.local`, lalu isi Project URL dan publishable/anon key. Sesudah itu jalankan `npm run dev` dan buka `http://localhost:3000/login`. Panduan langkah demi langkah, termasuk peringatan agar tidak menjalankan ulang seed pada database bersama, ada di [docs/handoff.md](./docs/handoff.md).
+Gunakan Node.js >=20.9 dan npm.
 
-Mode demo hanya untuk lingkungan lokal tanpa konfigurasi Supabase dan selalu diberi label. Jika Supabase telah dikonfigurasi, error database tidak dialihkan diam-diam ke demo.
+```sh
+git clone https://github.com/florenciaaudry/kopi-sela-kota.git
+cd kopi-sela-kota
+npm ci
+```
 
-## Environment
+Salin `.env.example` menjadi `.env.local`, isi Project URL dan publishable/anon key Supabase, lalu jalankan:
 
-Lihat [.env.example](./.env.example). Aplikasi hanya memerlukan Project URL dan publishable/anon key; akses data dibatasi oleh RLS. Key admin opsional untuk Owner New User hanya boleh dipakai server melalui `SUPABASE_SECRET_KEY`/`SUPABASE_SERVICE_ROLE_KEY`; jangan memakai prefix `NEXT_PUBLIC`, menaruhnya di browser, atau memasukkannya ke Git.
+```sh
+npm run dev
+```
 
-## Dokumentasi
+Buka `http://localhost:3000/login`. Ikuti [panduan laptop baru](docs/panduan/handoff.md) untuk konfigurasi lengkap. File akun lokal tidak ikut clone. Jangan menjalankan seed/setup ulang pada database bersama yang sudah berisi histori.
 
-- [Architecture](./docs/architecture.md)
-- [Decision Log](./docs/decision-log.md)
-- [Requirements traceability](./docs/requirements-traceability.md)
-- [Dataset mapping](./docs/dataset-mapping.md)
-- [Test Results](./docs/test-results.md)
-- [Defect Log](./docs/defect-log.md)
-- [AI disclosure (draft)](./docs/ai-disclosure.md)
-- [Progress](./docs/PROGRESS.md)
-- [Panduan Penggunaan dan Hasil Verifikasi (PDF)](./docs/Panduan-Penggunaan-dan-Verifikasi-Kopi-Sela-Kota.pdf)
-- [Supabase setup checklist](./docs/supabase-setup.md)
-- [Panduan handoff dan laptop baru](./docs/handoff.md)
-- [Role Assignment Sheet (draft)](./docs/role-assignment.md)
-- [Team Agreement (draft)](./docs/team-agreement.md)
+## Teknologi dan konfigurasi
 
-## Seed safety
+Next.js App Router, TypeScript, React, Tailwind CSS, Supabase Auth/PostgreSQL/RLS dan Vercel. Tanpa konfigurasi Supabase, development dapat memakai mode demo lokal berlabel; data localStorage tersebut berbeda dari database bersama.
 
-`supabase/seed.sql` memuat nama dan saldo fiktif dari dataset tugas. Jalankan hanya pada database development/test baru. Jangan gunakan untuk menghapus atau menimpa data produksi.
+Key admin opsional untuk Owner New User hanya dipakai server melalui `SUPABASE_SECRET_KEY`/`SUPABASE_SERVICE_ROLE_KEY`; tidak boleh memakai prefix `NEXT_PUBLIC` atau masuk Git. Login role publik memakai konfigurasi akun server dengan pemeriksaan hostname/proyek. Lihat [deployment](docs/panduan/deployment.md).
 
-### Catatan runtime terbaru
+<details>
+<summary>Panduan teknis dan arsip pengembangan</summary>
 
-Script dev/build menggunakan Webpack untuk menghindari crash child-process Turbopack pada mesin pengembangan saat ini. Cache preview berada di `.next-preview`. Build verifikasi terpisah dapat dijalankan pada PowerShell dengan `$env:ERP_VERIFY_BUILD="1"` lalu `npm run build`; hasilnya berada di `.next-check`. Hapus variabel tersebut dari sesi terminal (`Remove-Item Env:ERP_VERIFY_BUILD`) sebelum kembali menjalankan preview normal. Jangan jalankan build default bersamaan dengan dev pada folder output yang sama.
+- [Panduan pendukung](docs/panduan/README.md)
+- [Arsip hasil teknis dan catatan lama](docs/arsip/README.md)
+- Build: `npm run build`; pemeriksaan kode: `npm run typecheck`, `npm run lint`.
+- Jalankan tes transaksi hanya sesuai cakupan dan lingkungan yang dijelaskan skrip; jangan mengulang tes persisten di data bersama tanpa koordinasi.
+- Dev/build memakai Webpack. Jangan menjalankan build dan dev pada folder output yang sama; lihat panduan untuk `ERP_VERIFY_BUILD`.
 
-Validasi keranjang: `npm run test:pos-cart`. Halaman CRM memiliki Kanban, dan nomor struk pada POS membuka detail yang bisa dicetak melalui browser. Pengujian transaksi live penuh masih harus mengikuti fixture terisolasi dalam PDF.
-
-
-## Masuk cepat untuk pengujian lokal
-
-Buka http://127.0.0.1:3000/login pada development preview. Bagian **Demo Login Accounts** menyediakan Owner, Sales, Warehouse, Procurement, Finance dan Cashier apabila `.env.role-accounts.local` tersedia dan cocok dengan proyek. Klik role untuk masuk memakai QA account yang sudah disiapkan. Akun ini membaca/menulis database bersama; transaksi uji tidak dibuang otomatis.
-
-Password tetap di file lokal yang diabaikan Git. File itu tidak disertakan saat clone; laptop teman dapat memakai login biasa atau menyiapkan akun lokal secara privat. Pada web publik presentasi, shortcut enam role juga tersedia apabila konfigurasi akun server dan hostname yang diizinkan cocok. File lokal tidak ikut saat clone. Pengaturan ini khusus akun demonstrasi, bukan pola akses produksi umum. `npm run test:quick-login` menguji sign-in keenam kartu melalui Server Actions pada server development port 3000.
+</details>

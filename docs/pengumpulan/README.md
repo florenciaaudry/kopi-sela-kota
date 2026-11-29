@@ -13,7 +13,7 @@ Tanggal penataan: 26 November 2026. Dokumen ini menjadi indeks pengumpulan; doku
 
 | Persyaratan halaman 40–41 PDF | Lokasi | Status |
 |---|---|---|
-| Cara menjalankan | [README](../../README.md), [handoff](../handoff.md) | Tersedia |
+| Cara menjalankan | [README](../../README.md), [handoff](../panduan/handoff.md) | Tersedia |
 | Diagram arsitektur dan data | [Architecture](../architecture.md) | Diperbarui sesuai struktur aplikasi |
 | Keputusan konflik | [Decision Log](../decision-log.md) | Tersedia; lengkapi pembelaan seluruh SR di presentasi |
 | T-01–T-36: harapan, aktual, hasil dan bukti | [Test Results](../test-results.md), [traceability](../requirements-traceability.md), [indeks bukti](./bukti/README.md) | Bukti browser lengkap belum terpenuhi |

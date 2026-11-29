@@ -10,9 +10,9 @@ Jangan jalankan ulang setup.sql, seed, apply-transactions.sql, atau apply-pendin
 
 Status diperbarui 7 November 2026. Login enam role, alur browser Sales/Purchase/POS, Reporting dan integritas Hold memiliki bukti pengujian. Navigasi memakai Apps switcher pada topbar dan area kerja lebar penuh; CRM menyediakan List dan Kanban. Seluruh PDF/T-01–T-36 belum lengkap; lihat gap dan hasil terbaru di bawah.
 
-Tes role terbaru mencatat 120 PASS / 0 FAIL untuk login, profil, nama tokoh skenario, akses route, RLS, batas aksi lintas-role, logout, dan redirect. Regresi CRM/Sales/payment/POS lewat RPC dan rollback juga lulus pada data bersama yang sedang berjalan; regresi tersebut bukan fixture PDF bersih atau uji seluruh UI Cashier. Transaksi uji historis telah diposting ke database bersama dan tetap persisten. Jangan mengulang seed atau menghapus transaksi. Rincian ada di [hasil pengujian](./test-results.md) dan [laporan role](./role-test-results.json).
+Tes role terbaru mencatat 120 PASS / 0 FAIL untuk login, profil, nama tokoh skenario, akses route, RLS, batas aksi lintas-role, logout, dan redirect. Regresi CRM/Sales/payment/POS lewat RPC dan rollback juga lulus pada data bersama yang sedang berjalan; regresi tersebut bukan fixture PDF bersih atau uji seluruh UI Cashier. Transaksi uji historis telah diposting ke database bersama dan tetap persisten. Jangan mengulang seed atau menghapus transaksi. Rincian ada di [hasil pengujian](../test-results.md) dan [laporan role](../arsip/hasil-teknis/role-test-results.json).
 
-Satu dokumen gabungan untuk pengguna/klien tersedia di [Panduan Penggunaan dan Hasil Verifikasi](./Panduan-Penggunaan-dan-Verifikasi-Kopi-Sela-Kota.pdf). Panduan tersebut bukan pengganti spesifikasi tugas atau bukti bahwa aplikasi siap produksi.
+Satu dokumen gabungan untuk pengguna/klien tersedia di [Panduan Penggunaan dan Hasil Verifikasi](Panduan-Penggunaan-dan-Verifikasi-Kopi-Sela-Kota.pdf). Panduan tersebut bukan pengganti spesifikasi tugas atau bukti bahwa aplikasi siap produksi.
 
 ## Menjalankan di laptop baru
 

@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/no-require-imports -- Persisted two-SKU QA, native per-line Delivery, full sealed returns; no payment/seed/reset. */
-const fs=require('node:fs'),assert=require('node:assert/strict'),{createServerClient}=require('@supabase/ssr');require('@next/env').loadEnvConfig(process.cwd());const file='docs/multiline-return-live-results.json',base='http://127.0.0.1:3000';
+const fs=require('node:fs'),assert=require('node:assert/strict'),{createServerClient}=require('@supabase/ssr');require('@next/env').loadEnvConfig(process.cwd());const file='docs/arsip/hasil-teknis/multiline-return-live-results.json',base='http://127.0.0.1:3000';
 const report=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):{run:'qa-multi-return-'+Date.now(),references:{},status:'RUNNING'},sessions={};const save=()=>fs.writeFileSync(file,JSON.stringify(report,null,2)+'\n');
 async function rpc(role,name,args){const r=await sessions[role].c.rpc(name,args);assert.ifError(r.error);return r.data;}
 async function step(label,role,name,args){if(report.references[label])return report.references[label];const ref=await rpc(role,name,{...args,p_idempotency_key:report.run+'-'+label});report.references[label]=ref;save();return ref;}

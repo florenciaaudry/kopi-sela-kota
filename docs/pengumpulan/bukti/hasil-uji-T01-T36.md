@@ -2,7 +2,7 @@
 
 Disusun 29 November 2026 dari ketentuan PDF dan bukti yang tersimpan. Ini audit dokumentasi, bukan pelaksanaan tes baru. Setiap ID memiliki berkas bukti; tidak seluruhnya membuktikan semua langkah melalui browser dengan fixture persis. PASS backend hanya berlaku untuk suite terisolasi sesuai laporan sumber.
 
-Sumber: [laporan backend](../../pdf-fixture-results.json), [catatan browser asli](catatan-browser-20261118-19.json), [indeks berkas](indeks.csv). Tanggal/jam dan prasyarat sebagian pengujian browser berbeda dari fixture PDF; beberapa replay dilakukan lewat SQL/RPC, bukan klik browser.
+Sumber: [laporan backend](../../arsip/hasil-teknis/pdf-fixture-results.json), [catatan browser asli](catatan-browser-20261118-19.json), [indeks berkas](indeks.csv). Tanggal/jam dan prasyarat sebagian pengujian browser berbeda dari fixture PDF; beberapa replay dilakukan lewat SQL/RPC, bukan klik browser.
 
 ## Bagian yang masih harus dibuktikan
 

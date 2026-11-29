@@ -3,7 +3,7 @@
 Lakukan ini hanya pada project development Supabase baru. Jangan jalankan setup bundle pada database produksi atau database yang sudah berisi data.
 
 1. **Buat project Supabase** melalui dashboard dan tunggu sampai database siap. Dari Project Settings → API, siapkan Project URL dan publishable key (atau legacy anon key).
-2. Dari folder proyek, jalankan `npm run supabase:prepare`. Masukkan URL dan key saat diminta. Script menulis Project URL ke `NEXT_PUBLIC_SUPABASE_URL` dan publishable/anon key ke `NEXT_PUBLIC_SUPABASE_ANON_KEY`—nama key yang dipakai helper Supabase proyek ini—di `.env.local` lokal (tidak di-commit). Script menghasilkan [`supabase/setup.sql`](../supabase/setup.sql) untuk project baru dan [`supabase/apply-transactions.sql`](../supabase/apply-transactions.sql) sebagai bundle incremental berisi migrasi 002–009; 007 berupa catatan retired/no-op.
+2. Dari folder proyek, jalankan `npm run supabase:prepare`. Masukkan URL dan key saat diminta. Script menulis Project URL ke `NEXT_PUBLIC_SUPABASE_URL` dan publishable/anon key ke `NEXT_PUBLIC_SUPABASE_ANON_KEY`—nama key yang dipakai helper Supabase proyek ini—di `.env.local` lokal (tidak di-commit). Script menghasilkan [`supabase/setup.sql`](../../supabase/setup.sql) untuk project baru dan [`supabase/apply-transactions.sql`](../../supabase/apply-transactions.sql) sebagai bundle incremental berisi migrasi 002–009; 007 berupa catatan retired/no-op.
 3. **Project baru yang kosong:** buka SQL Editor, tinjau seluruh isi `supabase/setup.sql`, lalu jalankan sekali pada project development baru. Jangan gunakan setup bundle pada database yang sudah berisi data.
    **Project bersama Kopi Sela Kota:** setup/seed dan migrasi 002–006, 008–009 telah diterapkan atau dikonfirmasi; migrasi 007 sudah retired dan tidak mengubah data historis. Jangan jalankan setup, seed, apply-transactions, atau migrasi tersebut lagi. Data project bersama bukan baseline seed.
    **Project lain yang sudah terpasang sebagian:** jangan menjalankan bundle penuh. Pastikan migrasi mana yang sudah diterapkan terlebih dahulu, lalu tinjau dan jalankan hanya migrasi yang memang belum diterapkan sesuai urutan dan persetujuan pemilik project.
@@ -34,7 +34,7 @@ Jika Project URL/key sama sekali belum dikonfigurasi, aplikasi lokal berjalan pa
 
 ## Laptop baru untuk database yang sudah ada
 
-Jika project Supabase bersama sudah disiapkan, jangan jalankan `setup.sql`, `seed.sql`, atau `apply-transactions.sql` lagi. Clone repository, jalankan `npm ci`, buat `.env.local` dari `.env.example`, isi URL dan publishable/anon key, lalu jalankan `npm run dev` dan login dengan user yang sudah ada. Detail langkah dan hasil verifikasi tersedia di [panduan handoff](./handoff.md).
+Jika project Supabase bersama sudah disiapkan, jangan jalankan `setup.sql`, `seed.sql`, atau `apply-transactions.sql` lagi. Clone repository, jalankan `npm ci`, buat `.env.local` dari `.env.example`, isi URL dan publishable/anon key, lalu jalankan `npm run dev` dan login dengan user yang sudah ada. Detail langkah dan hasil verifikasi tersedia di [panduan handoff](handoff.md).
 
 ## Upgrade workflow 014–018 — sudah diterapkan 7 November 2026
 

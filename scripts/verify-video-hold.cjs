@@ -19,7 +19,7 @@ async function main(){
   assert.equal(Object.values(deltas).reduce((a,b)=>a+b,0),0);assert.equal(deltas["1101"],3300);assert.equal(deltas["1102"],3300);assert.equal(deltas["1301"],-2000);assert.equal(deltas["5101"],2000);assert.equal(deltas["4101"],-6000);assert.equal(deltas["2102"],-600);assert.equal(deltas["1201"]??0,0);
   const snapshot=await query(client.rpc("get_owner_dashboard",{}));
   const report={status:"PASS",scope:"Actual Owner browser Hold with Customer C06, full mixed tender, receipt and single balanced journal; not all PDF POS fixtures.",references:{hold:hold.number,receipt:receipt.number,session:hold.session_number},tenders,source_account_deltas:deltas,snapshot,verified_at:new Date().toISOString()};
-  fs.writeFileSync("docs/video-hold-browser-results.json",JSON.stringify(report,null,2));
+  fs.writeFileSync("docs/arsip/hasil-teknis/video-hold-browser-results.json",JSON.stringify(report,null,2));
   console.log("PASS: HOLD/00017 -> POSR00022; C06 retained; Cash/Bank 3300 each, PBJT 600; reservation consumed; one balanced journal; AR unchanged by this sale.");
  }finally{await client.auth.signOut({scope:"local"});}
 }

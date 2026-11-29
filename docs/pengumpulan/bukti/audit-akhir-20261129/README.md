@@ -18,6 +18,6 @@ Pemeriksaan tambahan dilakukan pada web QA. Bukti yang sudah valid tidak dijalan
 
 Pemeriksaan tambahan yang tercantum di tabel selesai. Tidak ditemukan kegagalan fungsi aplikasi pada langkah yang berhasil diamati; timeout kontrol browser pada Print bukan bukti tombol gagal, dan pembukaan preview dikonfirmasi pengguna. Tidak ada alasan dari pemeriksaan ini untuk mengulang 36 tes backend yang sudah lulus.
 
-Kesimpulan berlaku pada halaman, data dan ukuran yang dicantumkan. Dokumen ini tidak menyatakan semua kombinasi status, ukuran layar, printer, perangkat atau seluruh skenario klik sudah diperiksa. Audit layar S-01–S-18 terdahulu tetap tersedia pada [laporan audit](../../../browser-audit-2026-11-13.md), dengan bukti transaksi yang lebih baru pada [laporan T-01–T-36](../hasil-uji-T01-T36.md).
+Kesimpulan berlaku pada halaman, data dan ukuran yang dicantumkan. Dokumen ini tidak menyatakan semua kombinasi status, ukuran layar, printer, perangkat atau seluruh skenario klik sudah diperiksa. Audit layar S-01–S-18 terdahulu tetap tersedia pada [laporan audit](../../../arsip/catatan-pengembangan/browser-audit-2026-11-13.md), dengan bukti transaksi yang lebih baru pada [laporan T-01–T-36](../hasil-uji-T01-T36.md).
 
 Untuk pengumpulan, gunakan klaim yang sesuai: **36/36 skenario backend PASS, dilengkapi bukti browser dan SQL/RPC serta pemeriksaan antarmuka dalam cakupan yang dicatat.** Jangan mengubahnya menjadi klaim bebas masalah 100%.

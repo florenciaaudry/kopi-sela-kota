@@ -26,7 +26,7 @@ async function main(){
   const receiptLines=await query(client.from('goods_receipt_lines').select('sku,accepted_quantity,rejected_quantity').eq('receipt_number','GR00003'));
   assert.equal(deliveryLines.length,1);assert.equal(receiptLines.length,1);assert.equal(deliveryLines[0].sku,receiptLines[0].sku);assert.equal(Number(deliveryLines[0].quantity),Number(receiptLines[0].accepted_quantity));assert.equal(Number(receiptLines[0].rejected_quantity),0);
   const report={status:'PASS',checked_at:new Date().toISOString(),scope:'Actual Owner browser submissions for full Sales/Purchase qty 1, independently reconciled read-only against database; separate from six-role RPC rehearsal and PDF fixtures.',references:{sales:'S00008',delivery:'DN00008',invoice:'INV00015',customer_payment:'CP00016',purchase:'PO00004',goods_receipt:'GR00003',vendor_bill:'BILL00005',vendor_payment:'VP00006'},invoice_total:33000,invoice_due:0,bill_total:15000,bill_due:0,balanced_journals:6,bank_delta:18000,company_stock_and_value_unchanged:true,source_account_deltas:deltas,snapshot:after};
-  fs.writeFileSync('docs/video-browser-results.json',JSON.stringify(report,null,2));console.log('PASS: actual Sales/Purchase UI submissions fully paid; six balanced journals; bank +18000; company stock, inventory value, Cash, AR/AP reconciled.');
+  fs.writeFileSync('docs/arsip/hasil-teknis/video-browser-results.json',JSON.stringify(report,null,2));console.log('PASS: actual Sales/Purchase UI submissions fully paid; six balanced journals; bank +18000; company stock, inventory value, Cash, AR/AP reconciled.');
  }finally{await client.auth.signOut({scope:'local'});}
 }
 main().catch(e=>{console.error(e.message);process.exitCode=1;});

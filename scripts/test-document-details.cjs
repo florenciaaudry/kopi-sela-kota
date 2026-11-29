@@ -39,7 +39,7 @@ async function main(){
  const locked=await get('/documents/sales/S00008',owner.cookie);record('Invoiced order offers no second Delivery action',!locked.html.includes('<summary>Validate Delivery</summary>'));
  const customer=await get('/documents/customer/C02',owner.cookie);record('C02 shows NET7, 300000 limit and 220000 exposure',customer.html.includes('NET7')&&customer.html.includes('300.000')&&customer.html.includes('220.000'));
  await owner.client.auth.signOut({scope:'local'});
- const report={scope:'Read-only actual document pages, links, role boundaries and missing records. Not full PDF business fixtures; no transaction posted.',checked_at:new Date().toISOString(),references,results};fs.writeFileSync('docs/document-details-results.json',JSON.stringify(report,null,2));
+ const report={scope:'Read-only actual document pages, links, role boundaries and missing records. Not full PDF business fixtures; no transaction posted.',checked_at:new Date().toISOString(),references,results};fs.writeFileSync('docs/arsip/hasil-teknis/document-details-results.json',JSON.stringify(report,null,2));
  console.log('Results '+results.filter(r=>r.status==='PASS').length+' passed / '+results.filter(r=>r.status==='FAIL').length+' failed');if(results.some(r=>r.status==='FAIL'))process.exitCode=1;
 }
 main().catch(e=>{console.error(e.message);process.exitCode=1;});

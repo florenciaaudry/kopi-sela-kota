@@ -40,7 +40,7 @@ Semua kuantitas stok perusahaan, piutang belum lunas, dan saldo setiap akun jurn
 ## Landasan proyek
 
 - [x] Menelaah PDF spesifikasi 43 halaman, termasuk SR-01–SR-20, F-01–F-21, wireframe, dataset, dan T-01–T-36.
-- [x] Mencatat konflik kebutuhan dan keputusan baseline di [Decision Log](./decision-log.md).
+- [x] Mencatat konflik kebutuhan dan keputusan baseline di [Decision Log](../../decision-log.md).
 - [x] Menyusun dokumentasi arsitektur, matriks keterlacakan, pemetaan dataset, test results, defect log, pengungkapan AI, serta dokumen tim draf.
 - [x] Menyiapkan migrasi pondasi, seed baseline, autentikasi Supabase, RLS baca, role Owner/staf, dan halaman login.
 - [x] Mempertahankan mode demo lokal berlabel jelas hanya jika Supabase sama sekali belum dikonfigurasi; error konfigurasi/database tidak dialihkan ke demo.
@@ -54,8 +54,8 @@ Semua kuantitas stok perusahaan, piutang belum lunas, dan saldo setiap akun jurn
 - [x] Mengunci idempotency key untuk operasi penting, memeriksa replay dengan payload berbeda, menjaga konsistensi stok dan jurnal dalam satu transaksi, serta memperbaiki urutan lock transfer dan penanganan baris jurnal nol.
 - [x] Menghubungkan halaman Sales, CRM, Purchase, Inventory, Accounting, Invoicing, POS, dan Returns ke query Supabase dan RPC; tidak memakai localStorage/fixture saat konfigurasi Supabase aktif.
 - [x] Menambahkan pilihan pelanggan opsional pada penjualan POS langsung lunas, penyimpanan customer pada struk, dan pemeriksaan konsistensi customer saat replay idempotency; jalur ini tidak membuat piutang atau melonggarkan limit kredit.
-- [x] Mengubah generator SQL agar membuat bundle fresh-project [`setup.sql`](../supabase/setup.sql) dan bundle migrasi incremental [`apply-transactions.sql`](../supabase/apply-transactions.sql).
-- [x] Menjalankan TypeScript, ESLint, production build, dan parse semua migrasi/bundle setelah audit navigasi, batas hold, dan customer-link POS; hasil aktual dicatat di [Test Results](./test-results.md).
+- [x] Mengubah generator SQL agar membuat bundle fresh-project [`setup.sql`](../../../supabase/setup.sql) dan bundle migrasi incremental [`apply-transactions.sql`](../../../supabase/apply-transactions.sql).
+- [x] Menjalankan TypeScript, ESLint, production build, dan parse semua migrasi/bundle setelah audit navigasi, batas hold, dan customer-link POS; hasil aktual dicatat di [Test Results](../../test-results.md).
 
 ## Audit spesifikasi dan penyempurnaan
 
@@ -77,12 +77,12 @@ Semua kuantitas stok perusahaan, piutang belum lunas, dan saldo setiap akun jurn
 - [x] Percobaan awal gagal pada `RAISE` di `create_sales_order`; persen literal dikoreksi menjadi `%%` dan semua `RAISE` di migrasi 001–003 diaudit.
 - [x] Dashboard Owner berhasil memanggil `get_owner_dashboard`: AR Rp220.000, AP Rp300.000, Kas Rp500.000, Bank Rp10.000.000; stok 15 SKU, 2 lokasi, 480 unit, 10 reserved/470 available, nilai Rp4.290.000.
 - [x] Modul Sales, CRM, Purchase, Inventory, Accounting, Invoicing, POS, dan Returns berhasil dibaca dari Supabase. Data baseline Sales S00001, Lead L00001, PO00001, POS/00001 dan opening journal tampil.
-- [x] Migrasi 004–006 dan 008–009 pada project bersama telah diterapkan/dikonfirmasi; migrasi 007 dipensiunkan sebelum deployment agar pembayaran/jurnal historis tidak ditulis ulang. Bundle [`apply-transactions.sql`](../supabase/apply-transactions.sql) memuat migrasi lama 002–009 (007 no-op retired); jangan jalankan bundle, seed, atau migrasi lama di DB bersama.
+- [x] Migrasi 004–006 dan 008–009 pada project bersama telah diterapkan/dikonfirmasi; migrasi 007 dipensiunkan sebelum deployment agar pembayaran/jurnal historis tidak ditulis ulang. Bundle [`apply-transactions.sql`](../../../supabase/apply-transactions.sql) memuat migrasi lama 002–009 (007 no-op retired); jangan jalankan bundle, seed, atau migrasi lama di DB bersama.
 - [x] Verifikasi ulang login Owner dan dashboard; sesi Owner bertahan setelah reload.
 - [x] Alur Sales live: S00002 → DN00001 → INV00001 → CP00002, C05, 1 CBW-250, invoice Rp33.000 lunas via Bank. Stok turun 1 saat delivery; jurnal delivery, invoice, dan pembayaran seimbang.
 - [x] Alur Purchase live: PO00002 → GR00001 → BILL00001 → VP00002, V01, 1 CBW-250 seharga Rp15.000, lunas via Bank. Receipt menaikkan stok 1; jurnal receipt, bill, dan pembayaran seimbang.
 - [x] Sesudah kedua alur, dashboard menunjukkan stok kembali ke baseline 480 unit (10 reserved/470 available), nilai Rp4.290.000; AR Rp220.000, AP Rp300.000, Kas Rp500.000, Bank Rp10.018.000. Opening AR/AP tidak berubah.
-- [x] Catatan instalasi laptop baru dan kondisi handoff dibuat di [Panduan Handoff](./handoff.md); README yang sebelumnya stale diperbarui.
+- [x] Catatan instalasi laptop baru dan kondisi handoff dibuat di [Panduan Handoff](../../panduan/handoff.md); README yang sebelumnya stale diperbarui.
 - [x] Mempertahankan penolakan SO Sales untuk C06 (COD, limit Rp0) saat belum dibayar. Jalur penjualan POS langsung lunas kini dapat mengaitkan pelanggan pada struk, tanpa membuat piutang; schema/selector terverifikasi baca-saja, tetapi transaksi struk belum diposting.
 - [ ] T-01–T-36 belum dijalankan penuh. Hasil aktual: T-04 penolakan limit kredit diuji lewat RPC; T-08 Lost tanpa alasan ditolak di server action; T-14 transfer melebihi Available ditolak; T-18 penerimaan melebihi sisa PO ditolak. T-10 belum dapat dipenuhi karena approval diskon >5% belum tersedia.
 - [ ] Tes sukses yang tercatat di atas menulis data persisten pada Supabase bersama atas permintaan pengguna. Jangan ulangi seed, reset, atau hapus transaksi; alur sukses lain harus diuji di project/fixture terisolasi atau dengan persetujuan yang sesuai.
@@ -100,7 +100,7 @@ Semua kuantitas stok perusahaan, piutang belum lunas, dan saldo setiap akun jurn
 ## Langkah manual minimum
 
 1. Migrasi 004–006 dan 008–009 telah diterapkan/dikonfirmasi pada Supabase bersama; 007 retired/no-op. Jangan menjalankan ulang seed, migrasi, atau bundle transaksi.
-2. Laptop baru mengikuti [Panduan Handoff](./handoff.md). Jangan menjalankan SQL/seed pada project bersama yang sudah dipakai.
+2. Laptop baru mengikuti [Panduan Handoff](../../panduan/handoff.md). Jangan menjalankan SQL/seed pada project bersama yang sudah dipakai.
 3. Login dan akses enam role telah diuji; sisa tes mutasi sebaiknya dilakukan pada project uji terisolasi agar saldo database bersama tidak tercampur.
 
 ## Checkpoint sesi — 6 Nov 2026
@@ -217,7 +217,7 @@ Semua kuantitas stok perusahaan, piutang belum lunas, dan saldo setiap akun jurn
 
 ## Panduan pengguna untuk demo/klien — 6 November 2026
 
-- Dibuat satu dokumen gabungan [Panduan Penggunaan dan Hasil Verifikasi (PDF)](./Panduan-Penggunaan-dan-Verifikasi-Kopi-Sela-Kota.pdf), berisi navigasi tujuh aplikasi/empat kelompok, batas akses enam role, alur yang tersedia, instruksi aman, hasil uji, status migrasi, dan gap yang tersisa.
+- Dibuat satu dokumen gabungan [Panduan Penggunaan dan Hasil Verifikasi (PDF)](../../panduan/Panduan-Penggunaan-dan-Verifikasi-Kopi-Sela-Kota.pdf), berisi navigasi tujuh aplikasi/empat kelompok, batas akses enam role, alur yang tersedia, instruksi aman, hasil uji, status migrasi, dan gap yang tersisa.
 - Panduan menandai prototipe belum lengkap/siap produksi; secara eksplisit membedakan 120 pemeriksaan akses role, regresi RPC rollback, smoke/visual browser, dan T-01–T-36 yang belum lulus fixture penuh.
 - File PDF diekspor dengan Microsoft Edge dan diperiksa jumlah halaman serta ekstraksi teks; layout cover, isi, dan halaman akhir juga diperiksa visual. Tidak menyertakan kredensial.
 - Pemeriksaan teknis lokal pada workspace ini: `npm run typecheck`, `npm run lint`, `npm run test:pos-cart`, `npm run test:rupiah-format`, `npm run test:role-policy`, dan production build Webpack lulus. Build menggunakan `ERP_VERIFY_BUILD=1` sehingga output berada di `.next-check` dan tidak menimpa cache preview.

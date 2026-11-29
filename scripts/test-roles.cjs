@@ -14,7 +14,7 @@ roleModule._compile(ts.transpileModule(fs.readFileSync("src/lib/roles.ts", "utf8
 const { routeAccess } = roleModule.exports;
 const results = [];
 const documentRoutes = {};
-const rehearsalFile = "docs/video-rehearsal-results.json";
+const rehearsalFile = "docs/arsip/hasil-teknis/video-rehearsal-results.json";
 const rehearsalInvoice = fs.existsSync(rehearsalFile) ? JSON.parse(fs.readFileSync(rehearsalFile,"utf8")).references?.invoice : null;
 if (rehearsalInvoice) documentRoutes["/documents/invoice/"+encodeURIComponent(rehearsalInvoice)] = ["finance","owner"];
 const termModule = new Module("erp-terminology");
@@ -96,7 +96,7 @@ async function main() {
     record(role, "URL internal setelah logout diarahkan ke login", [302, 303, 307, 308].includes(afterLogout.status) && (afterLogout.headers.get("location") || "").includes("/login"), `HTTP ${afterLogout.status}`);
   }
   const report = { checkedAt: new Date().toISOString(), base, project, scope: "Login Auth, profile, SSR URL access, RLS reads, direct profile grant, logout. No business transactions posted.", results };
-  fs.writeFileSync(publicDeployment ? "docs/public-role-test-results.json" : "docs/role-test-results.json", JSON.stringify(report, null, 2));
+  fs.writeFileSync(publicDeployment ? "docs/arsip/hasil-teknis/public-role-test-results.json" : "docs/arsip/hasil-teknis/role-test-results.json", JSON.stringify(report, null, 2));
   console.log(`Hasil: ${results.filter((item) => item.status === "PASS").length} lulus; ${results.filter((item) => item.status === "FAIL").length} gagal. Laporan tidak memuat password/token.`);
   if (results.some((item) => item.status === "FAIL")) process.exitCode = 1;
 }

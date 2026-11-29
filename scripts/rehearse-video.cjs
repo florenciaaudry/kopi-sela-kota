@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/no-require-imports -- Explicit, resumable integration rehearsal using local QA credentials. */
 const fs=require("node:fs"),assert=require("node:assert/strict"),{createClient}=require("@supabase/supabase-js");
 require("@next/env").loadEnvConfig(process.cwd());
-const file="docs/video-rehearsal-results.json";
+const file="docs/arsip/hasil-teknis/video-rehearsal-results.json";
 const live=process.argv.includes("--run-live-rehearsal");
 const report=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,"utf8")):{prefix:"video-rehearsal-20261106-v1",references:{},scope:"Persistent non-production QA rehearsal; not clean PDF T-01-T-36 fixtures."};
 const clients={};const ids={};

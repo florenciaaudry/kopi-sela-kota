@@ -111,4 +111,4 @@ $lines += $otherLines
 Set-Content -Path $envPath -Value $lines -Encoding UTF8
 Write-Output "Local configuration saved: $envPath"
 Write-Output "Next: run supabase/setup.sql once in the new project's Supabase SQL Editor."
-Write-Output "Create an Auth user and assign its owner profile using docs/supabase-setup.md."
+Write-Output "Create an Auth user and assign its owner profile using docs/panduan/supabase-setup.md."

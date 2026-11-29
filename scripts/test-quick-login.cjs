@@ -27,6 +27,6 @@ async function main(){
  assert.equal((html.match(/class="test-account-card"/g)??[]).length,6);
  const remoteHtml=await new Promise((resolve,reject)=>{http.get(base+'/login',{headers:{Host:'example.invalid'}},res=>{let body='';res.on('data',c=>body+=c);res.on('end',()=>resolve(body));}).on('error',reject);});assert.ok(!remoteHtml.includes('Demo Login Accounts'),'Quick login exposed for remote hostname');
  console.log('PASS six cards, no passwords in HTML; external hostname has no quick login. No business transactions posted.');
- fs.writeFileSync('docs/quick-login-results.json',JSON.stringify({scope:'Development localhost native-form sign-in for six QA accounts, expected profile, role-scoped Apps switcher and no sidebar; no business mutations.',results,passwords_in_html:false,external_hostname_quick_login:false,verified_at:new Date().toISOString()},null,2));
+ fs.writeFileSync('docs/arsip/hasil-teknis/quick-login-results.json',JSON.stringify({scope:'Development localhost native-form sign-in for six QA accounts, expected profile, role-scoped Apps switcher and no sidebar; no business mutations.',results,passwords_in_html:false,external_hostname_quick_login:false,verified_at:new Date().toISOString()},null,2));
 }
 main().catch(e=>{console.error(e.message);process.exitCode=1;});
