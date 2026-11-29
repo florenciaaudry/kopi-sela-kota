@@ -50,6 +50,7 @@ Key admin opsional untuk Owner New User hanya dipakai server melalui `SUPABASE_S
 <details>
 <summary>Panduan teknis dan arsip pengembangan</summary>
 
+- [Peta folder kode dan dokumen](docs/pengumpulan/struktur-repositori.md)
 - [Panduan pendukung](docs/panduan/README.md)
 - [Arsip hasil teknis dan catatan lama](docs/arsip/README.md)
 - Build: `npm run build`; pemeriksaan kode: `npm run typecheck`, `npm run lint`.
