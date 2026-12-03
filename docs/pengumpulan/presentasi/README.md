@@ -15,7 +15,7 @@ Gunakan Kelompok04_24SI3_CoffeeShop_Presentasi.pptx. Nama dan NIM tiga anggota s
 
 Slide 19–22 adalah pendukung untuk tanya jawab. Slot tanya jawab individual 10 menit berada di luar 15 menit presentasi.
 
-Demo transaksi dilakukan pada web; slide menampilkan peta integrasinya. Siapkan dokumen Sales dan Purchase sampai Payment sebelum presentasi. Video demo merupakan artefak pengumpulan tersendiri: [tonton di YouTube](https://youtu.be/IBhg49SyM5E). PDF menetapkan durasi maksimal 10 menit; penambahan tautan ini tidak merupakan verifikasi ulang durasi atau isi video.
+Demo transaksi dilakukan pada web; slide menampilkan peta integrasinya. Siapkan dokumen Sales dan Purchase sampai Payment sebelum presentasi. Video demo merupakan artefak pengumpulan tersendiri: [tonton di YouTube](https://youtu.be/IBhg49SyM5E). Durasi pada pemutar YouTube diperiksa 3 Desember 2026: 8 menit 19 detik, di bawah batas 10 menit. Pemeriksaan durasi ini tidak menyatakan seluruh isi video telah ditinjau ulang.
 
 ## Anggota
 
