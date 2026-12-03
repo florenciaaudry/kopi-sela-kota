@@ -17,7 +17,7 @@ Akun uji tersedia melalui enam pilihan role pada halaman Login: Owner, Sales, Wa
 | Role Assignment Sheet | [Pembagian peran](../Kelompok04_24SI3_CoffeeShop_RoleAssignment.md) |
 | Team Agreement | [Kesepakatan tim](../Kelompok04_24SI3_CoffeeShop_TeamAgreement.md), disetujui 29 November 2026 |
 | Kontribusi dan histori | [Kontribusi](Kelompok04_24SI3_CoffeeShop_KontribusiTim.csv), [histori Git](Kelompok04_24SI3_CoffeeShop_HistoriGit.csv) |
-| Slide dan Decision Defense | [Presentasi kelompok](presentasi/Kelompok04_24SI3_CoffeeShop_Presentasi.pptx) |
+| Slide dan Decision Defense | [Presentasi kelompok](presentasi/Kelompok04_24SI3_CoffeeShop_Presentasi.pdf) |
 | Video demo | [Tonton di YouTube](https://youtu.be/IBhg49SyM5E), durasi teramati 8:19 (3 Desember 2026) |
 
 ## Status penyerahan

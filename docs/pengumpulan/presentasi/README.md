@@ -1,6 +1,6 @@
 # Presentasi ERP Kopi Sela Kota
 
-Gunakan Kelompok04_24SI3_CoffeeShop_Presentasi.pptx. Nama dan NIM tiga anggota sudah tercantum pada cover. Catatan pembicara tersedia di Notes tiap slide.
+Gunakan Kelompok04_24SI3_CoffeeShop_Presentasi.pdf. Nama dan NIM tiga anggota sudah tercantum pada cover. PDF dapat dibuka langsung di GitHub.
 
 ## Susunan mengikuti panduan halaman 41
 
@@ -23,4 +23,4 @@ Demo transaksi dilakukan pada web; slide menampilkan peta integrasinya. Siapkan 
 - Roger Taiman — 03081240049
 - Fanny Anggata — 03081240045
 
-Pembagian bicara tertera pada Notes; seluruh anggota tetap perlu memahami keputusan lintas modul. Hasil 36/36 adalah pengujian backend, tidak diubah menjadi klaim semua alur klik browser.
+Seluruh anggota tetap perlu memahami keputusan lintas modul. Hasil 36/36 adalah pengujian backend, tidak diubah menjadi klaim semua alur klik browser.

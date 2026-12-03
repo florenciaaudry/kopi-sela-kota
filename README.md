@@ -20,7 +20,7 @@ Pembagian kepemilikan diperbarui 3 Desember 2026 mengikuti M1–M3 pada PDF: Flo
 
 | Berkas | Tautan |
 |---|---|
-| Presentasi dan Decision Defense | [PPT kelompok](docs/pengumpulan/presentasi/Kelompok04_24SI3_CoffeeShop_Presentasi.pptx) |
+| Presentasi dan Decision Defense | [PPT kelompok](docs/pengumpulan/presentasi/Kelompok04_24SI3_CoffeeShop_Presentasi.pdf) |
 | Diagram arsitektur dan data | [Arsitektur](docs/Kelompok04_24SI3_CoffeeShop_Arsitektur_Data.md) |
 | Keputusan aturan bisnis | [Decision Log](docs/Kelompok04_24SI3_CoffeeShop_DecisionLog.md) |
 | Hasil dan bukti pengujian | [Test Results T-01–T-36](docs/pengumpulan/bukti/Kelompok04_24SI3_CoffeeShop_TestResults_T01-T36.csv), [screenshot](docs/pengumpulan/bukti/README.md) |
