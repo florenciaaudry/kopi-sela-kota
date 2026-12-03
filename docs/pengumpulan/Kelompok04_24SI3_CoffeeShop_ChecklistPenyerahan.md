@@ -32,6 +32,6 @@ Diperbarui 3 Desember 2026 terhadap Paket Penyerahan, checkpoint mingguan, prese
 | Presentasi 15 menit, Decision Defense 5 menit, empat aspek rekomendasi | PPT dan Notes tersedia; pembelaan utama slide 9–15 |
 | Video maksimal 10 menit, kedua alur sampai Payment dan kontrol SR | Link final belum diterima; belum dapat ditandai selesai |
 | Kontribusi setiap anggota, termasuk histori pembangunan | Kontribusi kode Florencia/Fanny tercatat; pemetaan pekerjaan Roger serta tes/demo per anggota belum lengkap |
-| Ritme pertemuan dan kanal koordinasi | Kesepakatan umum ada; jadwal/kanal spesifik belum dicatat, perlu data tim |
+| Ritme pertemuan dan kanal koordinasi | WhatsApp; review mengikuti capaian mingguan, sesuai konfirmasi kelompok 3 Desember 2026 |
 
 Tidak ada klaim dokumen baru telah tersedia pada checkpoint lampau. Tidak ada tes transaksi yang diulang saat menyiapkan dokumen ini.

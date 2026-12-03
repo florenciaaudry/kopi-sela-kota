@@ -6,7 +6,7 @@ Disiapkan 26 November 2026. Seluruh anggota menyetujui kesepakatan ini pada 29 N
 |---|---|
 | Anggota | Florencia Audry (03081240032), Roger Taiman (03081240049), Fanny Anggata (03081240045) |
 | Pembagian | Mengikuti Role Assignment Sheet dan Kelompok04_24SI3_CoffeeShop_PembagianTugas.md; pekerjaan aktual dicatat dengan bukti |
-| Koordinasi | Melaporkan kemajuan, kendala dan pekerjaan berikutnya di kanal kelompok; jadwal dan kanal final dikonfirmasi anggota |
+| Koordinasi | Koordinasi melalui WhatsApp; review kemajuan, kendala dan tugas berikutnya mengikuti capaian mingguan proyek. Tidak ditetapkan hari/jam pertemuan tetap. |
 | Perubahan | Menjelaskan alasan dan dampak; perubahan aturan bisnis ditinjau bersama terhadap PDF, perubahan kode ditinjau sebelum digabung |
 | Pengujian | Tiap penanggung jawab menguji bagian sendiri, anggota lain memeriksa bukti; tidak menandai PASS tanpa hasil aktual |
 | Data bersama | Latihan fixture memakai QA; tidak mereset, menghapus histori atau mengubah transaksi anggota lain tanpa koordinasi |
