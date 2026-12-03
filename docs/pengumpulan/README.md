@@ -10,6 +10,8 @@ Akun uji tersedia melalui enam pilihan role pada halaman Login: Owner, Sales, Wa
 | Diagram arsitektur/data | [Arsitektur](../Kelompok04_24SI3_CoffeeShop_Arsitektur_Data.md) |
 | Decision Log | [Keputusan bisnis](../Kelompok04_24SI3_CoffeeShop_DecisionLog.md) |
 | Test Results dan bukti | [T-01–T-36](bukti/Kelompok04_24SI3_CoffeeShop_TestResults_T01-T36.csv), [screenshot](bukti/README.md), [rekap](bukti/Kelompok04_24SI3_CoffeeShop_RekapPengujian.md) |
+| Refleksi 1 dan 2 | [Refleksi kelompok](Kelompok04_24SI3_CoffeeShop_Refleksi.md) |
+| Rancangan dan prioritas | [S-01–S-18](Kelompok04_24SI3_CoffeeShop_RancanganLayar.md), [F-01–F-21](Kelompok04_24SI3_CoffeeShop_PrioritasFitur.md) |
 | Defect log | [Temuan dan perbaikan](../Kelompok04_24SI3_CoffeeShop_DefectLog.md) |
 | Pengungkapan alat bantu | [Penggunaan AI](../Kelompok04_24SI3_CoffeeShop_PengungkapanAI.md) |
 | Role Assignment Sheet | [Pembagian peran](../Kelompok04_24SI3_CoffeeShop_RoleAssignment.md) |

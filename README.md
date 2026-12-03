@@ -22,6 +22,8 @@ Pada halaman Login, pilih akun Owner, Sales, Warehouse, Procurement, Finance ata
 | Diagram arsitektur dan data | [Arsitektur](docs/Kelompok04_24SI3_CoffeeShop_Arsitektur_Data.md) |
 | Keputusan aturan bisnis | [Decision Log](docs/Kelompok04_24SI3_CoffeeShop_DecisionLog.md) |
 | Hasil dan bukti pengujian | [Test Results T-01–T-36](docs/pengumpulan/bukti/Kelompok04_24SI3_CoffeeShop_TestResults_T01-T36.csv), [screenshot](docs/pengumpulan/bukti/README.md) |
+| Refleksi kelompok | [Jawaban dua pertanyaan refleksi](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_Refleksi.md) |
+| Rancangan dan prioritas | [18 rancangan layar](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_RancanganLayar.md), [prioritas F-01–F-21](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_PrioritasFitur.md) |
 | Temuan dan perbaikan | [Defect Log](docs/Kelompok04_24SI3_CoffeeShop_DefectLog.md) |
 | Pembagian peran dan kesepakatan | [Role Assignment](docs/Kelompok04_24SI3_CoffeeShop_RoleAssignment.md), [Team Agreement](docs/Kelompok04_24SI3_CoffeeShop_TeamAgreement.md) |
 | Kontribusi dan histori anggota | [Tabel kontribusi](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_KontribusiTim.csv), [histori Git](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_HistoriGit.csv) |
