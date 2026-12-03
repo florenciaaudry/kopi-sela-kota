@@ -31,7 +31,7 @@ Pembagian kepemilikan diperbarui 3 Desember 2026 mengikuti M1–M3 pada PDF: Flo
 | Kontribusi dan histori anggota | [Tabel kontribusi](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_KontribusiTim.csv), [histori Git](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_HistoriGit.csv) |
 | Penggunaan alat bantu | [Keterangan penggunaan AI](docs/Kelompok04_24SI3_CoffeeShop_PengungkapanAI.md) |
 
-Video demo: **tautan final belum dicantumkan**. Status kelengkapan terdapat pada [indeks pengumpulan](docs/pengumpulan/README.md).
+**[Tonton video demo](https://youtu.be/IBhg49SyM5E)**. Berkas pendukung tersedia pada [indeks pengumpulan](docs/pengumpulan/README.md).
 
 Hasil tercatat: **36/36 tes backend PASS**, dengan bukti browser dan SQL/RPC sesuai cakupan pada Test Results. Hasil tersebut tidak menyatakan seluruh skenario sudah diuji penuh melalui klik browser. Kontribusi aktual anggota masih perlu dilengkapi sesuai pekerjaan dan bukti.
 

@@ -18,11 +18,11 @@ Akun uji tersedia melalui enam pilihan role pada halaman Login: Owner, Sales, Wa
 | Team Agreement | [Kesepakatan tim](../Kelompok04_24SI3_CoffeeShop_TeamAgreement.md), disetujui 29 November 2026 |
 | Kontribusi dan histori | [Kontribusi](Kelompok04_24SI3_CoffeeShop_KontribusiTim.csv), [histori Git](Kelompok04_24SI3_CoffeeShop_HistoriGit.csv) |
 | Slide dan Decision Defense | [Presentasi kelompok](presentasi/Kelompok04_24SI3_CoffeeShop_Presentasi.pptx) |
-| Video demo maksimal 10 menit | Tautan final belum dicantumkan |
+| Video demo | [Tonton di YouTube](https://youtu.be/IBhg49SyM5E) |
 
 ## Status penyerahan
 
-Nama dan NIM tiga anggota, pembagian tanggung jawab, persetujuan Team Agreement, presentasi serta laporan tes sudah tersedia. Kontribusi kode Florencia dan Fanny sudah memiliki rujukan Git. Pemetaan pekerjaan Roger, pelaksanaan tes/demo tiap anggota dan link video final masih perlu dilengkapi.
+Nama dan NIM tiga anggota, pembagian tanggung jawab, persetujuan Team Agreement, presentasi serta laporan tes sudah tersedia. Kontribusi kode Florencia dan Fanny sudah memiliki rujukan Git. Link video demo sudah dicantumkan. Pemetaan pekerjaan Roger serta pelaksanaan tes/demo tiap anggota masih perlu dilengkapi.
 
 Laporan mencatat 36/36 tes backend PASS. Bukti browser dan SQL/RPC dijelaskan menurut metode dan cakupannya; bukan klaim 36 skenario seluruhnya melalui klik browser. Rincian ada pada [rekap pengujian](bukti/Kelompok04_24SI3_CoffeeShop_RekapPengujian.md).
 
