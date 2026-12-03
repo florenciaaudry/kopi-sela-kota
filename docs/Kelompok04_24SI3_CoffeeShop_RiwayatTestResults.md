@@ -1,6 +1,6 @@
 # Test Results
 
-> **Indeks status penyerahan — 26 November 2026:** bukti deployment dan akses publik setelah audit 13 November tersedia pada [deployment](panduan/deployment.md) dan [hasil akses publik](arsip/hasil-teknis/public-role-test-results.json). Catatan bertanggal di bawah tetap historis. Bukti klik browser 18–19 November ada pada [indeks pengumpulan](pengumpulan/bukti/README.md); belum seluruh langkah T-01–T-36 dinyatakan lengkap. Lihat [checklist wajib](pengumpulan/Kelompok04_24SI3_CoffeeShop_ChecklistPenyerahan.md).
+> **Indeks status penyerahan — 26 November 2026:** bukti deployment dan akses publik setelah audit 13 November tersedia pada [deployment](panduan/deployment.md) dan [hasil akses publik](arsip/hasil-teknis/public-role-test-results.json). Catatan bertanggal di bawah tetap historis. Bukti klik browser 18–19 November ada pada [indeks pengumpulan](pengumpulan/bukti/README.md); belum seluruh langkah T-01–T-36 dinyatakan lengkap.
 
 
 ## Audit browser terbaru — 13 November 2026

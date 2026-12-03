@@ -17,4 +17,4 @@ Mulai dari [paket pengumpulan](pengumpulan/README.md) untuk tautan aplikasi, pre
 
 Panduan menjalankan dan konfigurasi ada di [panduan](panduan/README.md). Laporan mentah dan catatan lama ada di [arsip teknis](arsip/README.md); tanggal setiap laporan menentukan cakupannya, bukan tanggal perapian folder.
 
-Bagian yang belum final tetap terlihat dalam [checklist wajib](pengumpulan/Kelompok04_24SI3_CoffeeShop_ChecklistPenyerahan.md), termasuk identitas, persetujuan tim, video dan keterbatasan pengujian.
+Status dokumen, video dan cakupan pengujian tercantum pada [indeks pengumpulan](pengumpulan/README.md).
