@@ -33,7 +33,7 @@ Pembagian kepemilikan diperbarui 3 Desember 2026 mengikuti M1–M3 pada PDF: Flo
 
 **[Tonton video demo](https://youtu.be/IBhg49SyM5E)**. Berkas pendukung tersedia pada [indeks pengumpulan](docs/pengumpulan/README.md).
 
-Hasil tercatat: **36/36 tes backend PASS**, dengan bukti browser dan SQL/RPC sesuai cakupan pada Test Results. Hasil tersebut tidak menyatakan seluruh skenario sudah diuji penuh melalui klik browser. Kontribusi aktual anggota masih perlu dilengkapi sesuai pekerjaan dan bukti.
+Hasil tercatat: **36/36 tes backend PASS**, dengan bukti browser dan SQL/RPC sesuai cakupan pada Test Results. Hasil tersebut tidak menyatakan seluruh skenario sudah diuji penuh melalui klik browser.
 
 ## Cara menjalankan
 

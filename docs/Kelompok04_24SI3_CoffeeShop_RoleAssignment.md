@@ -35,7 +35,7 @@ R = pelaksana, A = pemilik keputusan, C = dimintai pertimbangan. Setiap aktivita
 
 ## Bukti kontribusi
 
-Implementasi/integrasi Florencia mengikuti keterangan kelompok dan histori author `florenciaaudry`. Histori juga mencatat perubahan author `Fannyanggata`, termasuk commit 77ca12e; rincian ada pada tabel kontribusi. Pemetaan author atau artefak pembangunan Roger belum diterima. Ini tidak menyimpulkan bahwa Roger tidak berkontribusi, tetapi buktinya belum dipetakan.
+Implementasi/integrasi Florencia mengikuti keterangan kelompok dan histori author `florenciaaudry`. Histori juga mencatat perubahan author `Fannyanggata`, termasuk commit 77ca12e; rincian ada pada tabel kontribusi. Pelaksanaan pengujian/demo Roger pada bagian I–J dicatat berdasarkan konfirmasi kelompok.
 
 Kontribusi pada modul bersama harus menunjukkan pekerjaan berbeda dari kedua pemilik. Penugasan tidak menggantikan bukti implementasi, pengujian dan segmen demo.
 
