@@ -14,6 +14,8 @@ Proyek Kelompok 04, kelas 24SI3. Aplikasi menghubungkan Sales/CRM, Purchase, Inv
 
 Pada halaman Login, pilih akun Owner, Sales, Warehouse, Procurement, Finance atau Cashier. Akun uji menggunakan data bersama dan transaksi tersimpan setelah refresh.
 
+Pembagian kepemilikan diperbarui 3 Desember 2026 mengikuti M1–M3 pada PDF: Florencia menangani Komersial/Keuangan, Roger Rantai pasok/Keuangan, dan Fanny Kasir/Komersial. Rincian tanggung jawab dan RACI tersedia pada Role Assignment di bawah.
+
 ## Berkas pengumpulan
 
 | Berkas | Tautan |

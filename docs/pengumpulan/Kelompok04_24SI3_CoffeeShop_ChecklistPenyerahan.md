@@ -13,10 +13,10 @@ Diperbarui 3 Desember 2026 terhadap Paket Penyerahan, checkpoint mingguan, prese
 | Test Results T-01–T-36 | [Test Results](../Kelompok04_24SI3_CoffeeShop_RiwayatTestResults.md), [fixture backend](../arsip/hasil-teknis/pdf-fixture-results.json), [indeks bukti](bukti/Kelompok04_24SI3_CoffeeShop_IndeksScreenshot.csv) | 36 ID backend tersedia; hasil harapan/aktual/bukti lengkap per langkah browser belum seluruhnya dibuktikan |
 | Defect log | [Defect Log](../Kelompok04_24SI3_CoffeeShop_DefectLog.md) | Ada; status mengikuti bukti/tanggal masing-masing |
 | Pengungkapan alat AI | [AI disclosure](../Kelompok04_24SI3_CoffeeShop_PengungkapanAI.md) | Keterangan alat bantu tersedia; perumusan umum mengikuti arahan terbaru yang disampaikan kelompok |
-| Role Assignment Sheet | [Pembagian peran](../Kelompok04_24SI3_CoffeeShop_RoleAssignment.md) | Nama lengkap/NIM dan penugasan tersedia; kontribusi aktual tetap mengikuti bukti |
+| Role Assignment Sheet | [Pembagian peran](../Kelompok04_24SI3_CoffeeShop_RoleAssignment.md) | Identitas, dua modul per anggota dan RACI sesuai PDF tersedia; kontribusi aktual mengikuti bukti |
 | Team Agreement | [Kesepakatan](../Kelompok04_24SI3_CoffeeShop_TeamAgreement.md) | Disetujui seluruh anggota pada 29 November 2026 |
 | Kontribusi: anggota, peran, modul, F-xx, T-xx, perubahan utama | [Kontribusi](Kelompok04_24SI3_CoffeeShop_KontribusiTim.csv) | Struktur tersedia; pemetaan aktual belum lengkap |
-| Histori setiap anggota | [Histori Git](Kelompok04_24SI3_CoffeeShop_HistoriGit.csv) | Ekspor 28 commit sebelum penataan tersedia; pemetaan author dan bukti kontribusi non-kode perlu konfirmasi |
+| Histori setiap anggota | [Histori Git](Kelompok04_24SI3_CoffeeShop_HistoriGit.csv) | Ekspor 48 commit hingga sebelum pembaruan ini tersedia; author Florencia dan Fanny tercatat; pemetaan Roger dan bukti non-kode belum lengkap |
 
 **Kesimpulan:** berkas pokok tersedia, tetapi syarat penyerahan belum sepenuhnya lengkap. Lengkapi bagian bertanda draf/belum lengkap sebelum menyebut paket final. Tidak ada data bisnis atau hasil tes baru dibuat saat pemeriksaan dokumen ini.
 
@@ -31,7 +31,7 @@ Diperbarui 3 Desember 2026 terhadap Paket Penyerahan, checkpoint mingguan, prese
 | Refleksi hasil AI | [Refleksi 2](Kelompok04_24SI3_CoffeeShop_Refleksi.md#refleksi-2--hasil-ai-dan-aturan-bisnis); DEF-004, dampak stok dan bukti T-29/T-30 |
 | Presentasi 15 menit, Decision Defense 5 menit, empat aspek rekomendasi | PPT dan Notes tersedia; pembelaan utama slide 9–15 |
 | Video maksimal 10 menit, kedua alur sampai Payment dan kontrol SR | Link final belum diterima; belum dapat ditandai selesai |
-| Kontribusi setiap anggota, termasuk histori pembangunan | Penugasan tersedia; pemetaan kontribusi aktual dan bukti setiap anggota belum lengkap |
+| Kontribusi setiap anggota, termasuk histori pembangunan | Kontribusi kode Florencia/Fanny tercatat; pemetaan pekerjaan Roger serta tes/demo per anggota belum lengkap |
 | Ritme pertemuan dan kanal koordinasi | Kesepakatan umum ada; jadwal/kanal spesifik belum dicatat, perlu data tim |
 
 Tidak ada klaim dokumen baru telah tersedia pada checkpoint lampau. Tidak ada tes transaksi yang diulang saat menyiapkan dokumen ini.
