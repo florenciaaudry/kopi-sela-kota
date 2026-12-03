@@ -22,7 +22,7 @@ Akun uji tersedia melalui enam pilihan role pada halaman Login: Owner, Sales, Wa
 
 ## Status penyerahan
 
-Nama dan NIM tiga anggota, pembagian tanggung jawab, persetujuan Team Agreement, presentasi serta laporan tes sudah tersedia. Kontribusi kode Florencia dan Fanny sudah memiliki rujukan Git. Link video demo sudah dicantumkan. Pelaksanaan tes/demo sudah dikonfirmasi: Florencia A–D, Fanny E–H, Roger I–K pada panduan demo. Pemetaan kontribusi pembangunan kode Roger masih perlu dilengkapi.
+Nama dan NIM tiga anggota, pembagian tanggung jawab, persetujuan Team Agreement, presentasi serta laporan tes sudah tersedia. Kontribusi kode Florencia dan Fanny sudah memiliki rujukan Git. Link video demo sudah dicantumkan. Pelaksanaan tes/demo sudah dikonfirmasi: Florencia A–D dan K, Fanny E–H, Roger I–J pada panduan demo. Pemetaan kontribusi pembangunan kode Roger masih perlu dilengkapi.
 
 Laporan mencatat 36/36 tes backend PASS. Bukti browser dan SQL/RPC dijelaskan menurut metode dan cakupannya; bukan klaim 36 skenario seluruhnya melalui klik browser. Rincian ada pada [rekap pengujian](bukti/Kelompok04_24SI3_CoffeeShop_RekapPengujian.md).
 

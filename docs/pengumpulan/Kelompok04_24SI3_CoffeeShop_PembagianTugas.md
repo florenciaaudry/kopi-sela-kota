@@ -14,9 +14,9 @@ Pembagian berikut dicatat berdasarkan konfirmasi kelompok pada 3 Desember 2026 d
 
 | Pelaksana | Bagian panduan | Alur yang ditangani |
 |---|---|---|
-| Florencia Audry | A–D | A: persiapan; B: Sales dari Quotation sampai Customer Payment; C: Purchase dari RFQ sampai Vendor Payment; D: Inventory dan Internal Transfer |
+| Florencia Audry | A–D dan K | A: persiapan; B: Sales dari Quotation sampai Customer Payment; C: Purchase dari RFQ sampai Vendor Payment; D: Inventory dan Internal Transfer; K: urutan penyajian demo/presentasi |
 | Fanny Anggata | E–H | E: POS Session, penjualan, Receipt dan Close Session; F: Hold Order; G: Return Inspection, Return Move dan Credit Note; H: Discount Approval |
-| Roger Taiman | I–K | I: CRM Lead/Opportunity menjadi Quotation; J: Master Data, Accounting dan Audit; K: urutan penyajian demo/presentasi |
+| Roger Taiman | I–J | I: CRM Lead/Opportunity menjadi Quotation; J: Master Data, Accounting dan Audit |
 
 Bagian A adalah persiapan dan K adalah urutan penyajian, bukan skenario transaksi tersendiri. Pelaksanaan panduan tidak otomatis menyatakan setiap fixture T-01–T-36 dijalankan ulang oleh anggota; hasil dan metode setiap T tetap mengikuti Test Results. Pencatatan ini tidak memindahkan authorship kode antaranggota.
 
