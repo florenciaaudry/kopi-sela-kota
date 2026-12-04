@@ -37,4 +37,4 @@ R = pelaksana, A = pemilik keputusan, C = dimintai pertimbangan. Setiap aktivita
 
 Rincian pekerjaan setiap anggota tercantum pada tabel kontribusi. Perubahan kode dapat ditelusuri melalui histori Git, sedangkan pembagian pengujian dan presentasi tercantum pada pembagian tugas.
 
-Lihat [tabel kontribusi](pengumpulan/Kelompok04_24SI3_CoffeeShop_KontribusiTim.csv), [histori Git](pengumpulan/Kelompok04_24SI3_CoffeeShop_HistoriGit.csv) dan [rencana kerja](pengumpulan/Kelompok04_24SI3_CoffeeShop_PembagianTugas.md).
+Lihat [tabel kontribusi](pengumpulan/Kelompok04_24SI3_CoffeeShop_KontribusiTim.md), [histori Git](pengumpulan/Kelompok04_24SI3_CoffeeShop_HistoriGit.csv) dan [rencana kerja](pengumpulan/Kelompok04_24SI3_CoffeeShop_PembagianTugas.md).

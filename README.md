@@ -28,7 +28,7 @@ Pembagian kepemilikan diperbarui 3 Desember 2026 mengikuti M1–M3 pada PDF: Flo
 | Rancangan dan prioritas | [18 rancangan layar](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_RancanganLayar.md), [prioritas F-01–F-21](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_PrioritasFitur.md) |
 | Temuan dan perbaikan | [Defect Log](docs/Kelompok04_24SI3_CoffeeShop_DefectLog.md) |
 | Pembagian peran dan kesepakatan | [Role Assignment](docs/Kelompok04_24SI3_CoffeeShop_RoleAssignment.md), [Team Agreement](docs/Kelompok04_24SI3_CoffeeShop_TeamAgreement.md) |
-| Kontribusi dan histori anggota | [Tabel kontribusi](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_KontribusiTim.csv), [histori Git](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_HistoriGit.csv) |
+| Kontribusi dan histori anggota | [Tabel kontribusi](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_KontribusiTim.md), [histori Git](docs/pengumpulan/Kelompok04_24SI3_CoffeeShop_HistoriGit.csv) |
 | Penggunaan alat bantu | [Keterangan penggunaan AI](docs/Kelompok04_24SI3_CoffeeShop_PengungkapanAI.md) |
 
 **[Tonton video demo](https://youtu.be/IBhg49SyM5E)**. Berkas pendukung tersedia pada [indeks pengumpulan](docs/pengumpulan/README.md).

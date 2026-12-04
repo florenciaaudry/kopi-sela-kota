@@ -13,7 +13,7 @@ Mulai dari [paket pengumpulan](pengumpulan/README.md) untuk tautan aplikasi, pre
 | [AI Disclosure](Kelompok04_24SI3_CoffeeShop_PengungkapanAI.md) | Alat AI dan lingkup penggunaannya |
 | [Role Assignment](Kelompok04_24SI3_CoffeeShop_RoleAssignment.md) | Tanggung jawab masing-masing anggota |
 | [Team Agreement](Kelompok04_24SI3_CoffeeShop_TeamAgreement.md) | Usulan kesepakatan dan status persetujuan |
-| [Kontribusi dan histori](pengumpulan/Kelompok04_24SI3_CoffeeShop_KontribusiTim.csv) | Kontribusi aktual/penugasan dan referensi bukti |
+| [Kontribusi dan histori](pengumpulan/Kelompok04_24SI3_CoffeeShop_KontribusiTim.md) | Kontribusi aktual/penugasan dan referensi bukti |
 
 Panduan menjalankan dan konfigurasi ada di [panduan](panduan/README.md). Laporan mentah dan catatan lama ada di [arsip teknis](arsip/README.md); tanggal setiap laporan menentukan cakupannya, bukan tanggal perapian folder.
 
