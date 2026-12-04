@@ -14,13 +14,13 @@ Proyek Kelompok 04, kelas 24SI3. Aplikasi menghubungkan Sales/CRM, Purchase, Inv
 
 Pada halaman Login, pilih akun Owner, Sales, Warehouse, Procurement, Finance atau Cashier. Akun uji menggunakan data bersama dan transaksi tersimpan setelah refresh.
 
-Pembagian kepemilikan diperbarui 3 Desember 2026 mengikuti M1–M3 pada PDF: Florencia menangani Komersial/Keuangan, Roger Rantai pasok/Keuangan, dan Fanny Kasir/Komersial. Rincian tanggung jawab dan RACI tersedia pada Role Assignment di bawah.
+Pembagian peran, kontribusi anggota dan kesepakatan tim tersedia pada tautan dokumen di bawah.
 
 ## Berkas pengumpulan
 
 | Berkas | Tautan |
 |---|---|
-| Presentasi dan Decision Defense | [PPT kelompok](docs/pengumpulan/presentasi/Kelompok04_24SI3_CoffeeShop_Presentasi.pdf) |
+| Presentasi dan Decision Defense | [Presentasi PDF](docs/pengumpulan/presentasi/Kelompok04_24SI3_CoffeeShop_Presentasi.pdf) |
 | Diagram arsitektur dan data | [Arsitektur](docs/Kelompok04_24SI3_CoffeeShop_Arsitektur_Data.md) |
 | Keputusan aturan bisnis | [Decision Log](docs/Kelompok04_24SI3_CoffeeShop_DecisionLog.md) |
 | Hasil dan bukti pengujian | [Test Results T-01–T-36](docs/pengumpulan/bukti/Kelompok04_24SI3_CoffeeShop_TestResults_T01-T36.csv), [screenshot](docs/pengumpulan/bukti/README.md) |

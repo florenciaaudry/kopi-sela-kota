@@ -18,12 +18,8 @@ Akun uji tersedia melalui enam pilihan role pada halaman Login: Owner, Sales, Wa
 | Team Agreement | [Kesepakatan tim](../Kelompok04_24SI3_CoffeeShop_TeamAgreement.md), disetujui 29 November 2026 |
 | Kontribusi dan histori | [Kontribusi](Kelompok04_24SI3_CoffeeShop_KontribusiTim.md), [histori Git](Kelompok04_24SI3_CoffeeShop_HistoriGit.csv) |
 | Slide dan Decision Defense | [Presentasi kelompok](presentasi/Kelompok04_24SI3_CoffeeShop_Presentasi.pdf) |
-| Video demo | [Tonton di YouTube](https://youtu.be/IBhg49SyM5E), durasi teramati 8:19 (3 Desember 2026) |
+| Video demo | [Tonton di YouTube](https://youtu.be/IBhg49SyM5E), durasi 8 menit 19 detik |
 
-## Status penyerahan
+## Hasil pengujian
 
-Nama dan NIM tiga anggota, pembagian tanggung jawab, persetujuan Team Agreement, presentasi serta laporan tes sudah tersedia. Kontribusi kode Florencia dan Fanny sudah memiliki rujukan Git. Link video demo sudah dicantumkan. Pengujian persiapan dan pembagian presentasi: Florencia menangani Sales, Purchase dan Inventory; Fanny POS, Hold, retur dan Discount Approval; Roger CRM hingga Quotation, Master Data, Accounting dan Audit History.
-
-Laporan mencatat 36/36 tes backend PASS. Bukti browser dan SQL/RPC dijelaskan menurut metode dan cakupannya; bukan klaim 36 skenario seluruhnya melalui klik browser. Rincian ada pada [rekap pengujian](bukti/Kelompok04_24SI3_CoffeeShop_RekapPengujian.md).
-
-Berkas penyerahan memakai pola `Kelompok04_24SI3_CoffeeShop_NamaItem`. README.md tetap menjadi indeks folder agar dapat langsung dibaca di GitHub.
+Laporan mencatat **36/36 tes backend PASS**. Metode, hasil aktual dan cakupan bukti browser tersedia pada [rekap pengujian](bukti/Kelompok04_24SI3_CoffeeShop_RekapPengujian.md).

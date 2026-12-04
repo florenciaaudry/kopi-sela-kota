@@ -10,14 +10,8 @@ Tabel pertama adalah rencana penugasan awal. F/T menunjukkan lingkup rencana, bu
 
 ## Pengujian persiapan dan pembagian presentasi
 
-Pembagian berikut dicatat berdasarkan konfirmasi kelompok pada 3 Desember 2026 dan judul bagian dalam panduan demo A–J. Ini pembagian pengujian persiapan dan tanggung jawab penyaji; berbeda dari rencana kepemilikan modul pada Role Assignment dan bukan pernyataan bahwa presentasi sudah dilaksanakan.
-
-| Pelaksana | Bagian panduan | Alur yang ditangani |
-|---|---|---|
-| Florencia Audry | A–D | A: persiapan; B: Sales dari Quotation sampai Customer Payment; C: Purchase dari RFQ sampai Vendor Payment; D: Inventory dan Internal Transfer |
-| Fanny Anggata | E–H | E: POS Session, penjualan, Receipt dan Close Session; F: Hold Order; G: Return Inspection, Return Move dan Credit Note; H: Discount Approval |
-| Roger Taiman | I–J | Menguji CRM hingga Quotation, Master Data, Accounting dan Audit History sebagai persiapan bagian presentasinya |
-
-## Penyelesaian paket
-
-Florencia menggabungkan dokumen dan tautan final. Roger menguji CRM hingga Quotation, Master Data, Accounting dan Audit History untuk bagian presentasinya. Fanny memeriksa keterbacaan bukti, materi presentasi dan konsistensi navigasi. Ketiganya meninjau keputusan, keterbatasan dan pengungkapan AI sebelum penyerahan.
+| Pelaksana | Alur yang ditangani |
+|---|---|
+| Florencia Audry | Sales dari Quotation sampai Customer Payment; Purchase dari RFQ sampai Vendor Payment; Inventory dan Internal Transfer |
+| Fanny Anggata | POS Session, penjualan, Receipt dan Close Session; Hold Order; Return Inspection, Return Move dan Credit Note; Discount Approval |
+| Roger Taiman | Menguji CRM hingga Quotation, Master Data, Accounting dan Audit History sebagai persiapan bagian presentasinya |

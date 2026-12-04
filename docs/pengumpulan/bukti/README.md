@@ -10,4 +10,4 @@ Folder pasangan skenario di bawah berisi **screenshot PNG**. Gunakan laporan has
 
 Hasil backend tercatat 36 PASS/0 FAIL. Bukti browser dan SQL/RPC memiliki cakupan berbeda sebagaimana dijelaskan dalam laporan. Jumlah gambar bukan ukuran kelulusan skenario.
 
-Catatan teknis pendamping disimpan di [arsip bukti](../../arsip/catatan-bukti/README.md). Catatan tersebut bukan tambahan berkas yang diwajibkan PDF, tetapi dipertahankan untuk penelusuran. Data dan hasil pengujian tidak diubah saat penataan.
+Catatan pemeriksaan pendamping tersedia pada [arsip bukti](../../arsip/catatan-bukti/README.md).

@@ -15,12 +15,10 @@ Gunakan Kelompok04_24SI3_CoffeeShop_Presentasi.pdf. Nama dan NIM tiga anggota su
 
 Slide 19–22 adalah pendukung untuk tanya jawab. Slot tanya jawab individual 10 menit berada di luar 15 menit presentasi.
 
-Demo transaksi dilakukan pada web; slide menampilkan peta integrasinya. Siapkan dokumen Sales dan Purchase sampai Payment sebelum presentasi. Video demo merupakan artefak pengumpulan tersendiri: [tonton di YouTube](https://youtu.be/IBhg49SyM5E). Durasi pada pemutar YouTube diperiksa 3 Desember 2026: 8 menit 19 detik, di bawah batas 10 menit. Pemeriksaan durasi ini tidak menyatakan seluruh isi video telah ditinjau ulang.
+Demo transaksi dilakukan langsung pada [aplikasi ERP](https://kopi-sela-kota.vercel.app). [Video demo](https://youtu.be/IBhg49SyM5E) berdurasi 8 menit 19 detik.
 
 ## Anggota
 
 - Florencia Audry — 03081240032
 - Roger Taiman — 03081240049
 - Fanny Anggata — 03081240045
-
-Seluruh anggota tetap perlu memahami keputusan lintas modul. Hasil 36/36 adalah pengujian backend, tidak diubah menjadi klaim semua alur klik browser.
