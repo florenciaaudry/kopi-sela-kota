@@ -35,8 +35,6 @@ R = pelaksana, A = pemilik keputusan, C = dimintai pertimbangan. Setiap aktivita
 
 ## Bukti kontribusi
 
-Implementasi/integrasi Florencia mengikuti keterangan kelompok dan histori author `florenciaaudry`. Histori juga mencatat perubahan author `Fannyanggata`, termasuk commit 77ca12e; rincian ada pada tabel kontribusi. Roger melakukan pengujian alur CRM hingga Quotation, Master Data, Accounting, dan Audit History sebagai persiapan bagian presentasinya.
-
-Kontribusi pada modul bersama harus menunjukkan pekerjaan berbeda dari kedua pemilik. Penugasan tidak menggantikan bukti implementasi, pengujian dan segmen demo.
+Rincian pekerjaan setiap anggota tercantum pada tabel kontribusi. Perubahan kode dapat ditelusuri melalui histori Git, sedangkan pembagian pengujian dan presentasi tercantum pada pembagian tugas.
 
 Lihat [tabel kontribusi](pengumpulan/Kelompok04_24SI3_CoffeeShop_KontribusiTim.csv), [histori Git](pengumpulan/Kelompok04_24SI3_CoffeeShop_HistoriGit.csv) dan [rencana kerja](pengumpulan/Kelompok04_24SI3_CoffeeShop_PembagianTugas.md).
