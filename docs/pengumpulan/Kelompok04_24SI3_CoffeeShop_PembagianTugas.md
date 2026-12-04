@@ -31,5 +31,3 @@ Bagian A adalah persiapan, bukan skenario transaksi tersendiri. Pelaksanaan pand
 ## Penyelesaian paket
 
 Florencia menggabungkan dokumen dan tautan final. Roger menguji CRM hingga Quotation, Master Data, Accounting dan Audit History untuk bagian presentasinya. Fanny memeriksa keterbacaan bukti, materi presentasi dan konsistensi navigasi. Ketiganya meninjau keputusan, keterbatasan dan pengungkapan AI sebelum penyerahan.
-
-F-21 ekspor adalah Optional dan tidak diklaim selesai. Tugas bersama tetap dicatat atas pelaksana sebenarnya; tidak perlu membuat commit kosong atau memindahkan identitas commit untuk meratakan histori.
