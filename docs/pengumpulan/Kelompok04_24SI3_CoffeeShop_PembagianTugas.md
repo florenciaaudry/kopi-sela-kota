@@ -18,16 +18,6 @@ Pembagian berikut dicatat berdasarkan konfirmasi kelompok pada 3 Desember 2026 d
 | Fanny Anggata | E–H | E: POS Session, penjualan, Receipt dan Close Session; F: Hold Order; G: Return Inspection, Return Move dan Credit Note; H: Discount Approval |
 | Roger Taiman | I–J | Menguji CRM hingga Quotation, Master Data, Accounting dan Audit History sebagai persiapan bagian presentasinya |
 
-Bagian A adalah persiapan, bukan skenario transaksi tersendiri. Pelaksanaan panduan tidak otomatis menyatakan setiap fixture T-01–T-36 dijalankan ulang oleh anggota; hasil dan metode setiap T tetap mengikuti Test Results. Pencatatan ini tidak memindahkan authorship kode antaranggota.
-
-## Cara mencatat pekerjaan
-
-1. Gunakan QA yang terpisah dan pastikan database yang terhubung sebelum transaksi. Jangan reset database bersama.
-2. Ikuti fixture dan hasil yang diminta PDF; jangan mengganti langkah dengan contoh yang hanya mirip.
-3. Simpan screenshot di folder pasangan skenario yang sesuai, sertakan nomor dokumen dan kondisi sebelum/sesudah.
-4. Tambahkan tanggal, nama penguji, hasil aktual, PASS/FAIL/NOT TESTED dan tautan bukti. Jika belum selesai, tulis batasnya.
-5. Setelah selesai, perbarui Kelompok04_24SI3_CoffeeShop_KontribusiTim.csv dengan perubahan utama yang benar-benar dibuat, referensi F/T dan bukti review/commit.
-
 ## Penyelesaian paket
 
 Florencia menggabungkan dokumen dan tautan final. Roger menguji CRM hingga Quotation, Master Data, Accounting dan Audit History untuk bagian presentasinya. Fanny memeriksa keterbacaan bukti, materi presentasi dan konsistensi navigasi. Ketiganya meninjau keputusan, keterbatasan dan pengungkapan AI sebelum penyerahan.
