@@ -1,6 +1,6 @@
 # Role Assignment Sheet — Kelompok 04, 24SI3
 
-Pembagian kepemilikan diselaraskan dengan peran M1–M3 pada PDF halaman 3–4, diperbarui 3 Desember 2026. Ini pembagian tanggung jawab; kontribusi aktual dicatat terpisah pada tabel kontribusi dan histori Git.
+Pembagian kepemilikan diselaraskan dengan peran M1–M3 pada PDF halaman 3–4, diperbarui 3 Desember 2026. Tabel peran dan RACI merupakan rencana tanggung jawab, bukan laporan pekerjaan aktual. Kontribusi aktual dicatat terpisah pada tabel kontribusi dan histori Git.
 
 | Anggota dan NIM | Peran fungsional | Kepemilikan modul | Tanggung jawab |
 |---|---|---|---|
@@ -8,7 +8,7 @@ Pembagian kepemilikan diselaraskan dengan peran M1–M3 pada PDF halaman 3–4, 
 | M2 — Roger Taiman (03081240049) | Lead AI Developer | Rantai pasok: Purchase/Inventory, pemilik utama; Keuangan: Accounting/Invoicing, bersama M1 | Model data, review integrasi; RFQ/PO, Receipt, stok, Transfer, Vendor Bill, jurnal/COGS dan retur |
 | M3 — Fanny Anggata (03081240045) | UI/UX, QA dan Deployment Lead | Kasir: POS, pemilik utama; Komersial: Sales/CRM, bersama M1 | Wireframe/navigasi/akses, antarmuka komersial dan diskon; POS, Hold, tender, Closing; koordinasi pengujian, bukti dan deployment |
 
-Tujuh aplikasi dikelompokkan menjadi empat modul fungsional. Setiap anggota memiliki dua modul; review lintas bagian tidak menambah kepemilikan modul. Semua anggota tetap harus memahami keseluruhan alur. Tidak ada anggota yang hanya bertanggung jawab atas slide atau menjalankan tes milik orang lain.
+Tujuh aplikasi dikelompokkan menjadi empat modul fungsional. Setiap anggota memiliki dua modul; review lintas bagian tidak menambah kepemilikan modul. Semua anggota tetap harus memahami keseluruhan alur. Pelaksanaan aktual mengikuti konfirmasi anggota pada tabel kontribusi.
 
 ## Pembagian fitur dan uji
 
@@ -35,7 +35,7 @@ R = pelaksana, A = pemilik keputusan, C = dimintai pertimbangan. Setiap aktivita
 
 ## Bukti kontribusi
 
-Implementasi/integrasi Florencia mengikuti keterangan kelompok dan histori author `florenciaaudry`. Histori juga mencatat perubahan author `Fannyanggata`, termasuk commit 77ca12e; rincian ada pada tabel kontribusi. Pelaksanaan pengujian/demo Roger pada bagian I–J dicatat berdasarkan konfirmasi kelompok.
+Implementasi/integrasi Florencia mengikuti keterangan kelompok dan histori author `florenciaaudry`. Histori juga mencatat perubahan author `Fannyanggata`, termasuk commit 77ca12e; rincian ada pada tabel kontribusi. Roger melakukan pengujian alur CRM hingga Quotation, Master Data, Accounting, dan Audit History sebagai persiapan bagian presentasinya.
 
 Kontribusi pada modul bersama harus menunjukkan pekerjaan berbeda dari kedua pemilik. Penugasan tidak menggantikan bukti implementasi, pengujian dan segmen demo.
 

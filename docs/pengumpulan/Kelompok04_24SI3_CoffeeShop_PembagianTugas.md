@@ -1,6 +1,6 @@
 # Pembagian pekerjaan dan bukti per anggota
 
-Status: penugasan, bukan laporan kelulusan baru. F/T di bawah adalah cakupan yang ditinjau dan diuji; bukan klaim semua implementasinya ditulis anggota tersebut.
+Tabel pertama adalah rencana penugasan awal. F/T menunjukkan lingkup rencana, bukan laporan bahwa setiap anggota telah melaksanakan seluruh cakupan tersebut. Pengujian persiapan dan pembagian presentasi dijelaskan terpisah di bawah.
 
 | Anggota | Fitur yang ditinjau | Skenario utama | Langkah dan keluaran |
 |---|---|---|---|
@@ -8,15 +8,15 @@ Status: penugasan, bukan laporan kelulusan baru. F/T di bawah adalah cakupan yan
 | Roger | F-03, F-07–F-08, F-11–F-14, F-18–F-19 | T-05–T-06, T-11–T-18, T-21–T-22, T-25–T-26, T-33–T-34 | Periksa SKU/harga; uji Delivery/Backorder, Transfer, RFQ/PO, Receipt, Bill, Vendor Payment dan retur. Buktikan kuantitas accepted/rejected, stok, GRNI, utang dan penolakan berlebih. |
 | Fanny | F-01, F-06, F-16–F-17, F-20 | T-01–T-02, T-09–T-10 bersama Florencia, T-27–T-32, T-35–T-36 | Periksa akses role, antarmuka komersial/diskon, POS/Hold, expiry, tender, selisih kas, Reporting/drilldown dan tampilan. Catat stok/saldo/jurnal sebelum-sesudah serta penolakan. Bedakan bukti backend dan klik browser. |
 
-## Pelaksanaan pengujian dan segmen demo
+## Pengujian persiapan dan pembagian presentasi
 
-Pembagian berikut dicatat berdasarkan konfirmasi kelompok pada 3 Desember 2026 dan judul bagian dalam panduan demo A–J. Ini pembagian pelaksana latihan/pemeriksaan aplikasi dan segmen demo; berbeda dari kepemilikan modul pada Role Assignment.
+Pembagian berikut dicatat berdasarkan konfirmasi kelompok pada 3 Desember 2026 dan judul bagian dalam panduan demo A–J. Ini pembagian pengujian persiapan dan tanggung jawab penyaji; berbeda dari rencana kepemilikan modul pada Role Assignment dan bukan pernyataan bahwa presentasi sudah dilaksanakan.
 
 | Pelaksana | Bagian panduan | Alur yang ditangani |
 |---|---|---|
 | Florencia Audry | A–D | A: persiapan; B: Sales dari Quotation sampai Customer Payment; C: Purchase dari RFQ sampai Vendor Payment; D: Inventory dan Internal Transfer |
 | Fanny Anggata | E–H | E: POS Session, penjualan, Receipt dan Close Session; F: Hold Order; G: Return Inspection, Return Move dan Credit Note; H: Discount Approval |
-| Roger Taiman | I–J | I: CRM Lead/Opportunity menjadi Quotation; J: Master Data, Accounting dan Audit |
+| Roger Taiman | I–J | Menguji CRM hingga Quotation, Master Data, Accounting dan Audit History sebagai persiapan bagian presentasinya |
 
 Bagian A adalah persiapan, bukan skenario transaksi tersendiri. Pelaksanaan panduan tidak otomatis menyatakan setiap fixture T-01–T-36 dijalankan ulang oleh anggota; hasil dan metode setiap T tetap mengikuti Test Results. Pencatatan ini tidak memindahkan authorship kode antaranggota.
 
@@ -30,6 +30,6 @@ Bagian A adalah persiapan, bukan skenario transaksi tersendiri. Pelaksanaan pand
 
 ## Penyelesaian paket
 
-Florencia menggabungkan dokumen dan tautan final. Roger memeriksa ketepatan stok dan alur Purchase. Fanny memeriksa keterbacaan bukti, materi presentasi dan konsistensi navigasi. Ketiganya meninjau keputusan, keterbatasan dan pengungkapan AI sebelum penyerahan.
+Florencia menggabungkan dokumen dan tautan final. Roger menguji CRM hingga Quotation, Master Data, Accounting dan Audit History untuk bagian presentasinya. Fanny memeriksa keterbacaan bukti, materi presentasi dan konsistensi navigasi. Ketiganya meninjau keputusan, keterbatasan dan pengungkapan AI sebelum penyerahan.
 
 F-21 ekspor adalah Optional dan tidak diklaim selesai. Tugas bersama tetap dicatat atas pelaksana sebenarnya; tidak perlu membuat commit kosong atau memindahkan identitas commit untuk meratakan histori.
